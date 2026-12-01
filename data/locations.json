@@ -4319,7 +4319,7 @@
         "Jambastion - Eastern Wall",
         "Picture Piece"
       ],
-      "requires": "(|@Zap| AND (|@Long| OR |Bomb| OR |Sword| OR |Hammer| OR |Ninja|)) OR |Plasma| OR |ESP| OR |Beam| OR |Adeleine & Ribbon| OR |Daroach| OR |Taranza|"
+      "requires": "(|@Zap| AND (|@Long| OR |Bomb| OR |Sword| OR |Hammer| OR |Ninja| OR |Meta Knight| OR |King Dedede|)) OR |Plasma| OR |ESP| OR |Beam| OR |Adeleine & Ribbon| OR |Daroach| OR |Taranza|"
     },
     {
       "name": "Eastern Wall - Room 4 (Piece 1) - Post Mid-Boss Friend Throw",
@@ -7011,7 +7011,7 @@
       "category": [
         "FFSH - Extra Planet Delta"
       ],
-      "requires": "|@Zap| AND ((|@Long| AND |@Sizzle|) OR |Daroach| OR |Cook|)"
+      "requires": "|@Zap| AND (((|@Long| OR |Meta Knight|) AND |@Sizzle|) OR |Daroach| OR |Cook|)"
     },
     {
       "name": "Extra Planet Delta - Ally Room 3 (Piece 1) - Beneath the Switch Gate",
@@ -7074,7 +7074,7 @@
         "FFSH - Extra Planet Delta",
         "Extra Life"
       ],
-      "requires": "|@Zap| AND ((|@Long| AND |@Sizzle|) OR |Daroach| OR |Cook|)"
+      "requires": "|@Zap| AND (((|@Long| OR |Meta Knight|) AND |@Sizzle|) OR |Daroach| OR |Cook|)"
     },
     {
       "name": "Extra Planet Delta - Room 3 (1up 2) - Dynamite Puzzle Right Chest",
@@ -7083,7 +7083,7 @@
         "FFSH - Extra Planet Delta",
         "Extra Life"
       ],
-      "requires": "|@Zap| AND ((|@Long| AND |@Sizzle|) OR |Daroach| OR |Cook|)"
+      "requires": "|@Zap| AND (((|@Long| OR |Meta Knight|) AND |@Sizzle|) OR |Daroach| OR |Cook|)"
     },
     {
       "name": "Extra Planet Delta - Room 4 (Piece 1) - Twin Bonkers Reward",
