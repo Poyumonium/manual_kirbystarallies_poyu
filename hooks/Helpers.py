@@ -1,3 +1,4 @@
+from ast import Or
 from typing import Optional, Any
 from BaseClasses import MultiWorld
 
@@ -6,6 +7,9 @@ from BaseClasses import MultiWorld
 # Return True to enable the category, False to disable it, or None to use the default behavior
 def before_is_category_enabled(multiworld: MultiWorld, player: int, category_name: str) -> Optional[bool]:
     from ..Helpers import get_option_value
+
+    if category_name == "Extraordinary Device":
+        return (get_option_value(multiworld, player, "enable_ultimate_choice") >= 3) or (get_option_value(multiworld, player, "goal") == 3)
 
     if category_name == "Blocked Ultimate Choice":
         # If fishsanity == 0, all fish are disabled
