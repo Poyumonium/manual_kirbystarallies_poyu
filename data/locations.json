@@ -5519,7 +5519,7 @@
       "category": [
         "FFSH - Misteen"
       ],
-      "requires": "(|@Geo| AND |ESP|) OR (|@Zap| AND (|@Side Stake| OR ((|Stone| OR |Gooey|) AND |Susie|)))"
+      "requires": "((|Stone| OR |Gooey|) AND |ESP|) OR (|@Zap| AND (|@Side Stake| OR ((|Stone| OR |Gooey|) AND |Susie|)))"
     },
     {
       "name": "Planet Misteen - Rare Picture Piece",
