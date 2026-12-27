@@ -5590,7 +5590,7 @@
         "FFSH - Misteen",
         "Extra Life"
       ],
-      "requires": "(|@Geo| AND |ESP|) OR (|@Zap| AND (|@Side Stake| OR ((|Stone| OR |Gooey|) AND |Susie|)))"
+      "requires": "((|Stone| OR |Gooey|) AND |ESP|) OR (|@Zap| AND (|@Side Stake| OR ((|Stone| OR |Gooey|) AND |Susie|)))"
     },
     {
       "name": "Planet Misteen - Room 4b (Piece 1) - Big Switch 1",
@@ -5599,7 +5599,7 @@
         "FFSH - Misteen",
         "Picture Piece"
       ],
-      "requires": "(|@Geo| AND |ESP|) OR (|@Zap| AND (|@Side Stake| OR ((|Stone| OR |Gooey|) AND |Susie|)))"
+      "requires": "((|Stone| OR |Gooey|) AND |ESP|) OR (|@Zap| AND (|@Side Stake| OR ((|Stone| OR |Gooey|) AND |Susie|)))"
     },
     {
       "name": "Planet Misteen - Room 4b (Piece 2) - Big Switch 2",
@@ -5608,7 +5608,7 @@
         "FFSH - Misteen",
         "Picture Piece"
       ],
-      "requires": "(|@Geo| AND |ESP|) OR (|@Zap| AND (|@Side Stake| OR ((|Stone| OR |Gooey|) AND |Susie|)))"
+      "requires": "((|Stone| OR |Gooey|) AND |ESP|) OR (|@Zap| AND (|@Side Stake| OR ((|Stone| OR |Gooey|) AND |Susie|)))"
     },
     {
       "name": "Planet Misteen - Room 5 (Piece 1) - Glunk Crate",
