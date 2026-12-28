@@ -8517,6 +8517,1102 @@
         "Ally Unlock List"
       ],
       "requires": "{friendHeartBalance(40)}"
+    },
+    {
+      "name": "Punished Waddle Dee",
+      "region": "Story Mode",
+      "category": [
+        "Enemy Sanity"
+      ],
+      "requires": "|Green Gardens| OR |Donut Dome| OR (|Honey Hill| AND |@Ally|) OR |Fruity Forest| OR |Clash at Castle Dedede| OR |Extra Eclair| OR (|Friendly Field| AND |Friend Circle|) OR |Inside Islands| OR |Echo's Edge| OR |Duplex Dream| OR (|Sacred Square| AND |Friend Star|)"
+    },
+    {
+      "name": "Punished Big Waddle Dee",
+      "region": "Story Mode",
+      "category": [
+        "Enemy Sanity"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "Punished Key Dee",
+      "region": "Story Mode",
+      "category": [
+        "Enemy Sanity"
+      ],
+      "requires": "|Echo's Edge|"
+    },
+    {
+      "name": "Punished Bronto Burt",
+      "region": "Story Mode",
+      "category": [
+        "Enemy Sanity"
+      ],
+      "requires": "|Green Gardens| OR (|Honey Hill| AND |@Ally|) OR |Extra Eclair| OR |Friendly Field| OR |Reef Resort| OR |Duplex Dream| OR (|Sacred Square| AND |Friend Star|)"
+    },
+    {
+      "name": "Punished Cappy",
+      "region": "Story Mode",
+      "category": [
+        "Enemy Sanity"
+      ],
+      "requires": "|Green Gardens| OR |Donut Dome| OR |Friendly Field| OR |Inside Islands|"
+    },
+    {
+      "name": "Punished Scarfy",
+      "region": "Story Mode",
+      "category": [
+        "Enemy Sanity"
+      ],
+      "requires": "|Clash at Castle Dedede| OR |Extra Eclair| OR |Friendly Field| OR |Inside Islands| OR |Echo's Edge|"
+    },
+    {
+      "name": "Punished Kabu",
+      "region": "Story Mode",
+      "category": [
+        "Enemy Sanity"
+      ],
+      "requires": "|Donut Dome| OR |Nature's Navel| OR |Sacred Square|"
+    },
+    {
+      "name": "Punished Dekabu",
+      "region": "Story Mode",
+      "category": [
+        "Enemy Sanity"
+      ],
+      "requires": "|Nature's Navel| OR (|Sacred Square| AND |Friend Star|)"
+    },
+    {
+      "name": "Punished Bouncy",
+      "region": "Story Mode",
+      "category": [
+        "Enemy Sanity"
+      ],
+      "requires": "(|Clash at Castle Dedede| AND |@Ally|) OR |Extra Eclair| OR |Echo's Edge|"
+    },
+    {
+      "name": "Punished Big Bouncy",
+      "region": "Story Mode",
+      "category": [
+        "Enemy Sanity"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "Punished Chip",
+      "region": "Story Mode",
+      "category": [
+        "Enemy Sanity"
+      ],
+      "requires": "|Extra Eclair| OR |Friendly Field|"
+    },
+    {
+      "name": "Punished Nruff",
+      "region": "Story Mode",
+      "category": [
+        "Enemy Sanity"
+      ],
+      "requires": "|Honey Hill| OR |Fruity Forest| OR |Clash at Castle Dedede| OR |Extra Eclair| OR |Inside Islands|"
+    },
+    {
+      "name": "Punished Grizzo",
+      "region": "Story Mode",
+      "category": [
+        "Enemy Sanity"
+      ],
+      "requires": "|Clash at Castle Dedede| OR |Friendly Field| OR |Inside Islands| OR (|Echo's Edge| AND |Friend Bridge|)"
+    },
+    {
+      "name": "Punished Blipper",
+      "region": "Story Mode",
+      "category": [
+        "Enemy Sanity"
+      ],
+      "requires": "|Reef Resort| OR |Inside Islands|"
+    },
+    {
+      "name": "Punished Mamati",
+      "region": "Story Mode",
+      "category": [
+        "Enemy Sanity"
+      ],
+      "requires": "|Reef Resort| OR |Inside Islands|"
+    },
+    {
+      "name": "Punished Squishy",
+      "region": "Story Mode",
+      "category": [
+        "Enemy Sanity"
+      ],
+      "requires": "|Reef Resort| OR |Inside Islands|"
+    },
+    {
+      "name": "Punished Glunk",
+      "region": "Story Mode",
+      "category": [
+        "Enemy Sanity"
+      ],
+      "requires": "|Reef Resort| OR |Inside Islands| OR (|Sacred Square| AND |Friend Star| AND |@Star Cold| AND |@Star Cut|)"
+    },
+    {
+      "name": "Punished Coner",
+      "region": "Story Mode",
+      "category": [
+        "Enemy Sanity"
+      ],
+      "requires": "|Reef Resort| OR |Inside Islands|"
+    },
+    {
+      "name": "Punished Jambeliever",
+      "region": "Story Mode",
+      "category": [
+        "Enemy Sanity"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "Punished Gabon",
+      "region": "Story Mode",
+      "category": [
+        "Enemy Sanity"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "Punished Propeller",
+      "region": "Story Mode",
+      "category": [
+        "Enemy Sanity"
+      ],
+      "requires": "|Reef Resort| OR |Nature's Navel| OR |Duplex Dream| OR |Sacred Square|"
+    },
+    {
+      "name": "Punished Two Face",
+      "region": "Story Mode",
+      "category": [
+        "Enemy Sanity"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "Punished Puppet Waddle Dee",
+      "region": "Story Mode",
+      "category": [
+        "Enemy Sanity"
+      ],
+      "requires": "|Green Gardens| OR (|Extra Eclair| AND ({ropeCommon()})) OR |Echo's Edge|"
+    },
+    {
+      "name": "Punished Anger Masker",
+      "region": "Story Mode",
+      "category": [
+        "Enemy Sanity"
+      ],
+      "requires": "|Friendly Field| OR |Duplex Dream| OR (|Sacred Square| AND |Friend Star| AND |@Star Cold| AND |@Star Cut|)"
+    },
+    {
+      "name": "Punished Shield Guard",
+      "region": "Story Mode",
+      "category": [
+        "Enemy Sanity"
+      ],
+      "requires": "|Donut Dome| OR |Nature's Navel| OR (|Sacred Square| AND |Friend Star| AND |@Star Cold| AND |@Star Cut|)"
+    },
+    {
+      "name": "Punished Floaty the Cell Core",
+      "region": "Story Mode",
+      "category": [
+        "Enemy Sanity"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "Punished Blade Knight",
+      "region": "Story Mode",
+      "category": [
+        "Enemy Sanity"
+      ],
+      "requires": "|Green Gardens| OR |Donut Dome| OR |Fruity Forest| OR |Extra Eclair| OR |Friendly Field| OR |Reef Resort| OR (|Echo's Edge| AND |Friend Bridge|)"
+    },
+    {
+      "name": "Punished Poppy Bros. Jr",
+      "region": "Story Mode",
+      "category": [
+        "Enemy Sanity"
+      ],
+      "requires": "(|Green Gardens| AND |@Ally|) OR |Donut Dome| OR |Fruity Forest| OR |Friendly Field| OR |Inside Islands| OR |Sacred Square|"
+    },
+    {
+      "name": "Punished Sir Kibble",
+      "region": "Story Mode",
+      "category": [
+        "Enemy Sanity"
+      ],
+      "requires": "|Green Gardens| OR |Donut Dome| OR |Clash at Castle Dedede| OR |Friendly Field| OR |Echo's Edge| OR |Nature's Navel| OR (|Sacred Square| AND |Friend Star|)"
+    },
+    {
+      "name": "Punished Rocky",
+      "region": "Story Mode",
+      "category": [
+        "Enemy Sanity"
+      ],
+      "requires": "|Donut Dome| OR |Nature's Navel| OR |Sacred Square|"
+    },
+    {
+      "name": "Punished Wester",
+      "region": "Story Mode",
+      "category": [
+        "Enemy Sanity"
+      ],
+      "requires": "(|Honey Hill| AND |@Ally|) OR |Fruity Forest| OR |Inside Islands| OR |Duplex Dream| OR |Sacred Square|"
+    },
+    {
+      "name": "Punished Bio Spark",
+      "region": "Story Mode",
+      "category": [
+        "Enemy Sanity"
+      ],
+      "requires": "|Extra Eclair| OR |Nature's Navel| OR |Duplex Dream|"
+    },
+    {
+      "name": "Punished Gim",
+      "region": "Story Mode",
+      "category": [
+        "Enemy Sanity"
+      ],
+      "requires": "|Honey Hill| OR |Fruity Forest| OR |Echo's Edge|"
+    },
+    {
+      "name": "Punished Jammer Jab",
+      "region": "Story Mode",
+      "category": [
+        "Enemy Sanity"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "Punished Burning Leo",
+      "region": "Story Mode",
+      "category": [
+        "Enemy Sanity"
+      ],
+      "requires": "(|Green Gardens| AND |@Ally|) OR |Honey Hill| OR |Fruity Forest| OR (|Clash at Castle Dedede| AND |@Ally|) OR |Extra Eclair| OR |Reef Resort| OR |Echo's Edge| OR |Duplex Dream| OR (|Sacred Square| AND |Friend Star|)"
+    },
+    {
+      "name": "Punished Chilly",
+      "region": "Story Mode",
+      "category": [
+        "Enemy Sanity"
+      ],
+      "requires": "(|Green Gardens| AND |@Ally|) OR |Donut Dome| OR |Fruity Forest| OR (|Echo's Edge| AND |Friend Bridge|) OR |Nature's Navel| OR (|Sacred Square| AND |Friend Star|)"
+    },
+    {
+      "name": "Punished Waddle Doo",
+      "region": "Story Mode",
+      "category": [
+        "Enemy Sanity"
+      ],
+      "requires": "(|Green Gardens| AND |@Ally|) OR (|Fruity Forest| AND |Trip Ticket No. 86|) OR |Clash at Castle Dedede| OR |Echo's Edge| OR |Duplex Dream| OR (|Sacred Square| AND |Friend Star|)"
+    },
+    {
+      "name": "Punished Plugg",
+      "region": "Story Mode",
+      "category": [
+        "Enemy Sanity"
+      ],
+      "requires": "|Clash at Castle Dedede| OR (|Reef Resort| AND |@Ally|) OR |Inside Islands| OR (|Sacred Square| AND |Friend Star| AND |@Star Cold| AND |@Star Cut|)"
+    },
+    {
+      "name": "Punished Driblee",
+      "region": "Story Mode",
+      "category": [
+        "Enemy Sanity"
+      ],
+      "requires": "|Donut Dome| OR (|Clash at Castle Dedede| AND |@Ally|) OR |Extra Eclair| OR |Reef Resort| OR |Inside Islands| OR |Nature's Navel| OR (|Sacred Square| AND |Friend Star| AND |@Star Cold| AND |@Star Cut|)"
+    },
+    {
+      "name": "Punished NESP",
+      "region": "Story Mode",
+      "category": [
+        "Enemy Sanity"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "Punished Birdon",
+      "region": "Story Mode",
+      "category": [
+        "Enemy Sanity"
+      ],
+      "requires": "|Nature's Navel| OR (|Sacred Square| AND |Friend Star| AND |@Star Cold| AND |@Star Cut|)"
+    },
+    {
+      "name": "Punished Broom Hatter",
+      "region": "Story Mode",
+      "category": [
+        "Enemy Sanity"
+      ],
+      "requires": "(|Fruity Forest| AND |Trip Ticket No. 86|) OR |Friendly Field| OR |Echo's Edge| OR |Nature's Navel| OR |Duplex Dream|"
+    },
+    {
+      "name": "Punished Knuckle Joe",
+      "region": "Story Mode",
+      "category": [
+        "Enemy Sanity"
+      ],
+      "requires": "|Clash at Castle Dedede| OR |Nature's Navel|"
+    },
+    {
+      "name": "Punished Beetley",
+      "region": "Story Mode",
+      "category": [
+        "Enemy Sanity"
+      ],
+      "requires": "|Sacred Square|"
+    },
+    {
+      "name": "Punished Como",
+      "region": "Story Mode",
+      "category": [
+        "Enemy Sanity"
+      ],
+      "requires": "|Inside Islands| OR (|Echo's Edge| AND |Friend Bridge|)"
+    },
+    {
+      "name": "Punished Parasol Waddle Dee",
+      "region": "Story Mode",
+      "category": [
+        "Enemy Sanity"
+      ],
+      "requires": "|Fruity Forest| OR |Extra Eclair| OR |Reef Resort|"
+    },
+    {
+      "name": "Punished Noddy",
+      "region": "Story Mode",
+      "category": [
+        "Enemy Sanity"
+      ],
+      "requires": "(|Clash at Castle Dedede| AND |@Ally|) OR |Friendly Field| OR |Inside Islands| OR |Echo's Edge|"
+    },
+    {
+      "name": "Punished Bomber",
+      "region": "Story Mode",
+      "category": [
+        "Enemy Sanity"
+      ],
+      "requires": "|Inside Islands|"
+    },
+    {
+      "name": "Punished Walky",
+      "region": "Story Mode",
+      "category": [
+        "Enemy Sanity"
+      ],
+      "requires": "(|Echo's Edge| AND (|@Sizzle| OR |@Screen Clear|))"
+    },
+    {
+      "name": "Punished Tootlebam",
+      "region": "Story Mode",
+      "category": [
+        "Enemy Sanity"
+      ],
+      "requires": "|Donut Dome| OR (|Clash at Castle Dedede| AND |@Ally|) OR (|Duplex Dream| AND (|@Sizzle| OR |Cook|))"
+    },
+    {
+      "name": "Punished Mr. Frosty",
+      "region": "Story Mode",
+      "category": [
+        "Enemy Sanity"
+      ],
+      "requires": "(|Green Gardens| AND |@Ally|) OR |Inside Islands|"
+    },
+    {
+      "name": "Punished Far-Flung Mr. Frosty",
+      "region": "Story Mode",
+      "category": [
+        "Enemy Sanity"
+      ],
+      "requires": "(|Echo's Edge| AND |Friend Bridge|)"
+    },
+    {
+      "name": "Punished Bonkers",
+      "region": "Story Mode",
+      "category": [
+        "Enemy Sanity"
+      ],
+      "requires": "|Extra Eclair| OR |Echo's Edge|"
+    },
+    {
+      "name": "Punished Far-Flung Bonkers",
+      "region": "Story Mode",
+      "category": [
+        "Enemy Sanity"
+      ],
+      "requires": "(|Clash at Castle Dedede| AND |@Ally|)"
+    },
+    {
+      "name": "Punished Chef Kawasaki",
+      "region": "Story Mode",
+      "category": [
+        "Enemy Sanity"
+      ],
+      "requires": "(|Reef Resort| AND |@Ally|) OR |Duplex Dream|"
+    },
+    {
+      "name": "Punished Far-Flung Chef Kawasaki",
+      "region": "Story Mode",
+      "category": [
+        "Enemy Sanity"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "Punished Bugzzy",
+      "region": "Story Mode",
+      "category": [
+        "Enemy Sanity"
+      ],
+      "requires": "|Clash at Castle Dedede| OR |Inside Islands|"
+    },
+    {
+      "name": "Punished Far-Flung Bugzzy",
+      "region": "Story Mode",
+      "category": [
+        "Enemy Sanity"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "Punished Vividria",
+      "region": "Story Mode",
+      "category": [
+        "Enemy Sanity"
+      ],
+      "requires": "|Extra Eclair| OR |Duplex Dream|"
+    },
+    {
+      "name": "Punished Far-Flung Vividria",
+      "region": "Story Mode",
+      "category": [
+        "Enemy Sanity"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "Punished Whispy Woods",
+      "region": "Story Mode",
+      "category": [
+        "Enemy Sanity"
+      ],
+      "requires": "|Fruity Forest| OR |Falluna Moon| OR |Ultimate Spice Level UP:1|"
+    },
+    {
+      "name": "Punished King Dedede",
+      "region": "Story Mode",
+      "category": [
+        "Enemy Sanity"
+      ],
+      "requires": "(|Clash at Castle Dedede| AND |@Ally|) OR |Ultimate Spice Level UP:1|"
+    },
+    {
+      "name": "Punished Meta Knight",
+      "region": "Story Mode",
+      "category": [
+        "Enemy Sanity"
+      ],
+      "requires": "|Sacred Square| OR |Ultimate Spice Level UP:1|"
+    },
+    {
+      "name": "Punished Pon",
+      "region": "Story Mode",
+      "category": [
+        "Enemy Sanity"
+      ],
+      "requires": "|Gatehouse Road| OR |Ultimate Spice Level UP:2|"
+    },
+    {
+      "name": "Punished Con",
+      "region": "Story Mode",
+      "category": [
+        "Enemy Sanity"
+      ],
+      "requires": "|Gatehouse Road| OR |Ultimate Spice Level UP:2|"
+    },
+    {
+      "name": "Punished Francisca",
+      "region": "Story Mode",
+      "category": [
+        "Enemy Sanity"
+      ],
+      "requires": "|Longview Corridor| OR |Blizzno Moon| OR |Ultimate Spice Level UP:3|"
+    },
+    {
+      "name": "Punished Flamberge",
+      "region": "Story Mode",
+      "category": [
+        "Enemy Sanity"
+      ],
+      "requires": "|Inner Sanctum| OR |Sizzlai Moon| OR |Ultimate Spice Level UP:4|"
+    },
+    {
+      "name": "Punished Zan Partizanne",
+      "region": "Story Mode",
+      "category": [
+        "Enemy Sanity"
+      ],
+      "requires": "|Heavenly Hall| OR |The Divine Terminus| OR |Ultimate Spice Level UP:5|"
+    },
+    {
+      "name": "Punished Yggy Woods",
+      "region": "Story Mode",
+      "category": [
+        "Enemy Sanity"
+      ],
+      "requires": "|Falluna Moon| OR |Ultimate Spice Level UP:6| OR (|Extra Planet Delta| AND |Friend Star| AND |@Ally|)"
+    },
+    {
+      "name": "Punished Goldon",
+      "region": "Story Mode",
+      "category": [
+        "Enemy Sanity"
+      ],
+      "requires": "|Mareen Moon| OR |Ultimate Spice Level UP:6|"
+    },
+    {
+      "name": "Punished Silvox",
+      "region": "Story Mode",
+      "category": [
+        "Enemy Sanity"
+      ],
+      "requires": "|Mareen Moon| OR |Ultimate Spice Level UP:6|"
+    },
+    {
+      "name": "Punished Grand Mam",
+      "region": "Story Mode",
+      "category": [
+        "Enemy Sanity"
+      ],
+      "requires": "|Grott Moon|"
+    },
+    {
+      "name": "Punished Kracko",
+      "region": "Story Mode",
+      "category": [
+        "Enemy Sanity"
+      ],
+      "requires": "|Gabbel Moon| OR |Ultimate Spice Level UP:2|"
+    },
+    {
+      "name": "Punished Twin Kracko",
+      "region": "Story Mode",
+      "category": [
+        "Enemy Sanity"
+      ],
+      "requires": "|Gabbel Moon| OR |Ultimate Spice Level UP:2|"
+    },
+    {
+      "name": "Punished Hyness",
+      "region": "Story Mode",
+      "category": [
+        "Enemy Sanity"
+      ],
+      "requires": "|The Divine Terminus| OR |Ultimate Spice Level UP:5|"
+    },
+    {
+      "name": "Punished Void Termina (First Movement)",
+      "region": "Story Mode",
+      "category": [
+        "Enemy Sanity"
+      ],
+      "requires": "|The Divine Terminus| AND |Star Allies Sparkler|"
+    },
+    {
+      "name": "Punished Void Termina (Second Movement)",
+      "region": "Story Mode",
+      "category": [
+        "Enemy Sanity"
+      ],
+      "requires": "|The Divine Terminus| AND |Star Allies Sparkler|"
+    },
+    {
+      "name": "Punished Void Termina (Third Movement)",
+      "region": "Story Mode",
+      "category": [
+        "Enemy Sanity"
+      ],
+      "requires": "|The Divine Terminus| AND |Star Allies Sparkler|"
+    },
+    {
+      "name": "Punished Void Termina (Fourth Movement)",
+      "region": "Story Mode",
+      "category": [
+        "Enemy Sanity"
+      ],
+      "requires": "|The Divine Terminus| AND |Star Allies Sparkler|"
+    },
+    {
+      "name": "Punished Morpho Knight",
+      "region": "Story Mode",
+      "category": [
+        "Enemy Sanity"
+      ],
+      "requires": "|Ultimate Spice Level UP:6|"
+    },
+    {
+      "name": "Punished Void Soul (First Movement)",
+      "region": "Story Mode",
+      "category": [
+        "Enemy Sanity"
+      ],
+      "requires": "|Ultimate Spice Level UP:8| AND |Star Allies Sparkler|"
+    },
+    {
+      "name": "Punished Void Soul (Second Movement)",
+      "region": "Story Mode",
+      "category": [
+        "Enemy Sanity"
+      ],
+      "requires": "|Ultimate Spice Level UP:8| AND |Star Allies Sparkler|"
+    },
+    {
+      "name": "Punished Void Soul (Third Movement)",
+      "region": "Story Mode",
+      "category": [
+        "Enemy Sanity"
+      ],
+      "requires": "|Ultimate Spice Level UP:8| AND |Star Allies Sparkler|"
+    },
+    {
+      "name": "Punished Void Soul (Fourth Movement)",
+      "region": "Story Mode",
+      "category": [
+        "Enemy Sanity"
+      ],
+      "requires": "|Ultimate Spice Level UP:8| AND |Star Allies Sparkler|"
+    },
+    {
+      "name": "Punished Parallel Woods",
+      "region": "Story Mode",
+      "category": [
+        "Enemy Sanity"
+      ],
+      "requires": "(({dimensionOneAccess(5)}) AND ({hiadOkZap()})) OR (|Ultimate Spice Level UP:9| AND ({completeExDevice()}))"
+    },
+    {
+      "name": "Punished Parallel Twin Kracko",
+      "region": "Story Mode",
+      "category": [
+        "Enemy Sanity"
+      ],
+      "requires": "({dimensionTwoAccess(6)}) OR (|Ultimate Spice Level UP:9| AND ({completeExDevice()}))"
+    },
+    {
+      "name": "Punished Parallel Big Kracko",
+      "region": "Story Mode",
+      "category": [
+        "Enemy Sanity"
+      ],
+      "requires": "({dimensionTwoAccess(6)}) OR (|Ultimate Spice Level UP:9| AND ({completeExDevice()}))"
+    },
+    {
+      "name": "Punished Parallel Meta Knight",
+      "region": "Story Mode",
+      "category": [
+        "Enemy Sanity"
+      ],
+      "requires": "({dimensionThreeAccess(6)}) OR (|Ultimate Spice Level UP:9| AND ({completeExDevice()}))"
+    },
+    {
+      "name": "Punished Parallel King Dedede",
+      "region": "Story Mode",
+      "category": [
+        "Enemy Sanity"
+      ],
+      "requires": "({dimensionFourAccess(6)}) OR (|Ultimate Spice Level UP:9| AND ({completeExDevice()}))"
+    },
+    {
+      "name": "Punished Corrupt Hyness",
+      "region": "Story Mode",
+      "category": [
+        "Enemy Sanity"
+      ],
+      "requires": "(({allSpearsAssembled()}) AND ({OptionCount(Friend Heart, friend_heart_amount)}) AND ({heartPiercer()})) OR (|Ultimate Spice Level UP:9| AND ({completeExDevice()}))"
+    },
+    {
+      "name": "Punished The Three Mage-Sisters",
+      "region": "Story Mode",
+      "category": [
+        "Enemy Sanity"
+      ],
+      "requires": "(({allSpearsAssembled()}) AND ({OptionCount(Friend Heart, friend_heart_amount)}) AND ({heartPiercer()})) OR (|Ultimate Spice Level UP:9| AND ({completeExDevice()}))"
+    },
+    {
+      "name": "Punished Francisca (Ultimate)",
+      "region": "Story Mode",
+      "category": [
+        "Enemy Sanity"
+      ],
+      "requires": "(|Ultimate Spice Level UP:9| AND ({completeExDevice()}))"
+    },
+    {
+      "name": "Punished Flamberge (Ultimate)",
+      "region": "Story Mode",
+      "category": [
+        "Enemy Sanity"
+      ],
+      "requires": "(|Ultimate Spice Level UP:9| AND ({completeExDevice()}))"
+    },
+    {
+      "name": "Punished Zan Partizanne (Ultimate)",
+      "region": "Story Mode",
+      "category": [
+        "Enemy Sanity"
+      ],
+      "requires": "(|Ultimate Spice Level UP:9| AND ({completeExDevice()}))"
+    },
+    {
+      "name": "Punished Morpho Knight EX",
+      "region": "Story Mode",
+      "category": [
+        "Enemy Sanity"
+      ],
+      "requires": "(|Ultimate Spice Level UP:9| AND ({completeExDevice()}))"
+    },
+    {
+      "name": "Punished The True Destroyer of Worlds (First Movement)",
+      "region": "Story Mode",
+      "category": [
+        "Enemy Sanity"
+      ],
+      "requires": "(|Ultimate Spice Level UP:9| AND ({completeExDevice()})) AND |Star Allies Sparkler|"
+    },
+    {
+      "name": "Punished The True Destroyer of Worlds (Second Movement)",
+      "region": "Story Mode",
+      "category": [
+        "Enemy Sanity"
+      ],
+      "requires": "(|Ultimate Spice Level UP:9| AND ({completeExDevice()})) AND |Star Allies Sparkler|"
+    },
+    {
+      "name": "Punished The True Destroyer of Worlds (Third Movement)",
+      "region": "Story Mode",
+      "category": [
+        "Enemy Sanity"
+      ],
+      "requires": "(|Ultimate Spice Level UP:9| AND ({completeExDevice()})) AND |Star Allies Sparkler|"
+    },
+    {
+      "name": "Punished Void (Final Movement)",
+      "region": "Story Mode",
+      "category": [
+        "Enemy Sanity"
+      ],
+      "requires": "(|Ultimate Spice Level UP:9| AND ({completeExDevice()})) AND |Star Allies Sparkler|"
+    },
+    {
+      "name": "Banana Bunch",
+      "region": "Story Mode",
+      "category": [
+        "Gourmet Sanity"
+      ],
+      "requires": "|Green Gardens| AND |@Ally| AND (|@Cut| OR (|@Bluster| AND |Marx|) OR (|@Blizzard| AND |Water|)) OR |Fruity Forest| OR (|Clash at Castle Dedede| AND |@Ally|) OR |Inside Islands|"
+    },
+    {
+      "name": "Carrot",
+      "region": "Story Mode",
+      "category": [
+        "Gourmet Sanity"
+      ],
+      "requires": "(|Honey Hill| AND (({tallGrassCommon()}) OR |Artist|) OR |Friendly Field|"
+    },
+    {
+      "name": "Cheeseburger",
+      "region": "Story Mode",
+      "category": [
+        "Gourmet Sanity"
+      ],
+      "requires": "|Donut Dome| AND (|@Cold| OR |@Side Stake|) OR |Nature's Navel|"
+    },
+    {
+      "name": "Cherries",
+      "region": "Story Mode",
+      "category": [
+        "Gourmet Sanity"
+      ],
+      "requires": "(|Green Gardens| AND (({tallGrassCommon()}) OR |Artist|)) OR |Donut Dome| OR |Fruity Forest| OR (|Clash at Castle Dedede| AND |@Ally|) OR |Reef Resort| OR (|Sacred Square| AND |Friend Star|)"
+    },
+    {
+      "name": "Coffee",
+      "region": "Story Mode",
+      "category": [
+        "Gourmet Sanity"
+      ],
+      "requires": "(|Echo's Edge| AND (|@Sizzle| OR |Cook|) AND |@Stake|)"
+    },
+    {
+      "name": "Corn on the Cob",
+      "region": "Story Mode",
+      "category": [
+        "Gourmet Sanity"
+      ],
+      "requires": "|Donut Dome| OR (|Honey Hill| AND |@Ally|) OR |Inside Islands|"
+    },
+    {
+      "name": "Melon Cream Soda",
+      "region": "Story Mode",
+      "category": [
+        "Gourmet Sanity"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "Energy Drink",
+      "region": "Story Mode",
+      "category": [
+        "Gourmet Sanity"
+      ],
+      "requires": "(|Honey Hill| AND (({tallGrassCommon()}) OR |Artist|) OR |Fruity Forest| OR (|Friendly Field| AND |@Bluster|) OR (|Nature's Navel| AND ({burningChain()})) OR (|Duplex Dream| AND (|@Sizzle| OR |Cook|)) OR (|Sacred Square| AND |Friend Star|)"
+    },
+    {
+      "name": "Flan",
+      "region": "Story Mode",
+      "category": [
+        "Gourmet Sanity"
+      ],
+      "requires": "|Extra Eclair| OR |Echo's Edge| OR (|Duplex Dream| AND (|@Sizzle| OR |Cook|))"
+    },
+    {
+      "name": "Mochi Doughnut",
+      "region": "Story Mode",
+      "category": [
+        "Gourmet Sanity"
+      ],
+      "requires": "(|Green Gardens| AND |@Ally|) OR |Extra Eclair|"
+    },
+    {
+      "name": "Baguette",
+      "region": "Story Mode",
+      "category": [
+        "Gourmet Sanity"
+      ],
+      "requires": "|Sacred Square|"
+    },
+    {
+      "name": "Fried Eggs",
+      "region": "Story Mode",
+      "category": [
+        "Gourmet Sanity"
+      ],
+      "requires": "(|Sacred Square| AND |Friend Star| AND |@Star Cold|)"
+    },
+    {
+      "name": "Green Pepper",
+      "region": "Story Mode",
+      "category": [
+        "Gourmet Sanity"
+      ],
+      "requires": "(|Honey Hill| AND |@Ally|) OR (|Friendly Field| AND |Friend Circle|) OR |Inside Islands|"
+    },
+    {
+      "name": "Hot Dog",
+      "region": "Story Mode",
+      "category": [
+        "Gourmet Sanity"
+      ],
+      "requires": "|Donut Dome| AND (|@Cold| OR |@Side Stake|) OR |Nature's Navel|"
+    },
+    {
+      "name": "Ice Cream Bar",
+      "region": "Story Mode",
+      "category": [
+        "Gourmet Sanity"
+      ],
+      "requires": "(|Donut Dome| AND ({geoCurling()}) OR (({throwBlockCommon()}) AND |@Side Stake|)) OR |Extra Eclair| OR |Echo's Edge|"
+    },
+    {
+      "name": "Soft-Serve Ice Cream Cone",
+      "region": "Story Mode",
+      "category": [
+        "Gourmet Sanity"
+      ],
+      "requires": "(|Donut Dome| AND ({geoCurling()}) OR (({throwBlockCommon()}) AND |@Side Stake|)) OR |Extra Eclair| OR |Echo's Edge| OR (|Duplex Dream| AND (|@Sizzle| OR |Cook|))"
+    },
+    {
+      "name": "Green Punpkin",
+      "region": "Story Mode",
+      "category": [
+        "Gourmet Sanity"
+      ],
+      "requires": "(|Honey Hill| AND (({tallGrassCommon()}) OR |Artist|) OR (|Friendly Field| AND (|@Sizzle| OR |@Bluster|)) OR (|Sacred Square| AND |Friend Star|)"
+    },
+    {
+      "name": "Macaron",
+      "region": "Story Mode",
+      "category": [
+        "Gourmet Sanity"
+      ],
+      "requires": "(|Green Gardens| AND |@Ally|) OR |Extra Eclair|"
+    },
+    {
+      "name": "Maxim Tomato",
+      "region": "Story Mode",
+      "category": [
+        "Gourmet Sanity"
+      ],
+      "requires": "(|Green Gardens| AND |@Ally|) OR (|Fruity Forest| AND |Trip Ticket No. 86|) OR (|Clash at Castle Dedede| AND |@Ally|) OR (|Friendly Field| AND |Friend Circle|) OR (|Echo's Edge| AND |Friend Bridge|) OR |Nature's Navel|"
+    },
+    {
+      "name": "Melon",
+      "region": "Story Mode",
+      "category": [
+        "Gourmet Sanity"
+      ],
+      "requires": "|Green Gardens| AND |@Ally| AND (|@Cut| OR (|@Bluster| AND |Marx|) OR (|@Blizzard| AND |Water|)) OR |Fruity Forest| OR (|Clash at Castle Dedede| AND (({throwBlockClean()}) OR |@Cold|)) OR |Inside Islands| OR |Duplex Dream|"
+    },
+    {
+      "name": "Milk Bottle",
+      "region": "Story Mode",
+      "category": [
+        "Gourmet Sanity"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "Milk Carton",
+      "region": "Story Mode",
+      "category": [
+        "Gourmet Sanity"
+      ],
+      "requires": "|Inside Islands| OR |Sacred Square|"
+    },
+    {
+      "name": "Omurice",
+      "region": "Story Mode",
+      "category": [
+        "Gourmet Sanity"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "Onigiri",
+      "region": "Story Mode",
+      "category": [
+        "Gourmet Sanity"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "Orange",
+      "region": "Story Mode",
+      "category": [
+        "Gourmet Sanity"
+      ],
+      "requires": "|Green Gardens| AND (|@Cut| OR (|@Bluster| AND |Marx|) OR (|@Blizzard| AND |Water|)) OR |Fruity Forest| OR (|Clash at Castle Dedede| AND (({throwBlockClean()}) OR |@Cold|)) OR (|Extra Eclair| AND ({ropeCommon()})) OR (|Sacred Square| AND |Friend Star|)"
+    },
+    {
+      "name": "Peach",
+      "region": "Story Mode",
+      "category": [
+        "Gourmet Sanity"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "Pineapple",
+      "region": "Story Mode",
+      "category": [
+        "Gourmet Sanity"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "Roast Chicken",
+      "region": "Story Mode",
+      "category": [
+        "Gourmet Sanity"
+      ],
+      "requires": "|Fruity Forest| OR (|Friendly Field| AND |@Bluster|)"
+    },
+    {
+      "name": "Short Rib",
+      "region": "Story Mode",
+      "category": [
+        "Gourmet Sanity"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "Strawberry Shortcake",
+      "region": "Story Mode",
+      "category": [
+        "Gourmet Sanity"
+      ],
+      "requires": "(|Clash at Castle Dedede| AND |@Ally|) OR |Extra Eclair|"
+    },
+    {
+      "name": "Sushi",
+      "region": "Story Mode",
+      "category": [
+        "Gourmet Sanity"
+      ],
+      "requires": "(|Sacred Square| AND |Friend Star| AND |@Star Cold| AND |@Star Cut|)"
+    },
+    {
+      "name": "Takoyaki",
+      "region": "Story Mode",
+      "category": [
+        "Gourmet Sanity"
+      ],
+      "requires": "|Nature's Navel| OR |Duplex Dream|"
+    },
+    {
+      "name": "Tomato",
+      "region": "Story Mode",
+      "category": [
+        "Gourmet Sanity"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "Watermelon Slice",
+      "region": "Story Mode",
+      "category": [
+        "Gourmet Sanity"
+      ],
+      "requires": "|Fruity Forest| OR (|Clash at Castle Dedede| AND |@Ally|) OR |Reef Resort|"
+    },
+    {
+      "name": "Sandwich",
+      "region": "Story Mode",
+      "category": [
+        "Gourmet Sanity"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "Gem Apple Sherbet",
+      "region": "Story Mode",
+      "category": [
+        "Gourmet Sanity"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "Deluxe Strawberry Shortcake",
+      "region": "Story Mode",
+      "category": [
+        "Gourmet Sanity"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "Invincible Candy",
+      "region": "Story Mode",
+      "category": [
+        "Gourmet Sanity"
+      ],
+      "requires": "|Fruity Forest| OR (|Reef Resort| AND |@Ally|)"
     }
   ]
 }

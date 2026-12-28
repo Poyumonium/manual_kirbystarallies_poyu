@@ -5,6 +5,11 @@
     "connects_to": [],
     "requires": ""
   },
+  "Story Mode": {
+    "starting": true,
+    "connects_to": [],
+    "requires": ""
+  },
   "Level 1 (Dreamland)": {
     "starting": true,
     "connects_to": [
