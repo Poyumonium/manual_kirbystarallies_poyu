@@ -4504,7 +4504,7 @@
       "category": [
         "Jambastion - Longview Corridor"
       ],
-      "requires": "|@Zap| AND (|ESP| OR |@Side Stake| OR |Susie|)"
+      "requires": "|@Zap| AND (({geoKinesis()}) OR |@Side Stake| OR |Susie|)"
     },
     {
       "name": "Longview Corridor - Rare Picture Piece",
@@ -4531,7 +4531,7 @@
         "Jambastion - Longview Corridor",
         "Picture Piece"
       ],
-      "requires": "|@Zap| AND (|ESP| OR |@Side Stake| OR |Susie|)"
+      "requires": "|@Zap| AND (({geoKinesis()}) OR |@Side Stake| OR |Susie|)"
     },
     {
       "name": "Longview Corridor - Room 3b (Piece 2) - Geokinesis Tutorial 2",
@@ -4540,7 +4540,7 @@
         "Jambastion - Longview Corridor",
         "Picture Piece"
       ],
-      "requires": "|@Zap| AND (|ESP| OR |@Side Stake| OR |Susie|)"
+      "requires": "|@Zap| AND (({geoKinesis()}) OR |@Side Stake| OR |Susie|)"
     },
     {
       "name": "Longview Corridor - Room 3b (Piece 3) - Geokinesis Tutorial 3",
@@ -4549,7 +4549,7 @@
         "Jambastion - Longview Corridor",
         "Picture Piece"
       ],
-      "requires": "|@Zap| AND (|ESP| OR |@Side Stake| OR |Susie|)"
+      "requires": "|@Zap| AND (({geoKinesis()}) OR |@Side Stake| OR |Susie|)"
     },
     {
       "name": "Longview Corridor - Room 3 (Piece 1) - Exit Crates 1",
@@ -4594,7 +4594,7 @@
         "Jambastion - Longview Corridor",
         "Extra Life"
       ],
-      "requires": "|@Zap| AND (|ESP| OR |@Side Stake| OR |Susie|)"
+      "requires": "|@Zap| AND (({geoKinesis()}) OR |@Side Stake| OR |Susie|)"
     },
     {
       "name": "Longview Corridor - Room 4b (Piece 1) - Big Switch 1",
@@ -4603,7 +4603,7 @@
         "Jambastion - Longview Corridor",
         "Picture Piece"
       ],
-      "requires": "|@Zap| AND (|ESP| OR |@Side Stake| OR |Susie|)"
+      "requires": "|@Zap| AND (({geoKinesis()}) OR |@Side Stake| OR |Susie|)"
     },
     {
       "name": "Longview Corridor - Room 4b (Piece 2) - Big Switch 2",
@@ -4612,7 +4612,7 @@
         "Jambastion - Longview Corridor",
         "Picture Piece"
       ],
-      "requires": "|@Zap| AND (|ESP| OR |@Side Stake| OR |Susie|)"
+      "requires": "|@Zap| AND (({geoKinesis()}) OR |@Side Stake| OR |Susie|)"
     },
     {
       "name": "Longview Corridor - Room 4b (Piece 3) - On Your Way Out",
@@ -4621,7 +4621,7 @@
         "Jambastion - Longview Corridor",
         "Picture Piece"
       ],
-      "requires": "|@Zap| AND (|ESP| OR |@Side Stake| OR |Susie|)"
+      "requires": "|@Zap| AND (({geoKinesis()}) OR |@Side Stake| OR |Susie|)"
     },
     {
       "name": "Longview Corridor - Clear",
