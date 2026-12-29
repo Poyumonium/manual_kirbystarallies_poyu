@@ -8540,7 +8540,7 @@
       "category": [
         "Enemy Sanity"
       ],
-      "requires": "|Echo's Edge|"
+      "requires": "|Echo's Edge| OR |Eastern Wall| OR (|Heavenly Hall| AND |Friend Circle| AND |Friend Bridge|)"
     },
     {
       "name": "Punished Bronto Burt",
@@ -8556,7 +8556,7 @@
       "category": [
         "Enemy Sanity"
       ],
-      "requires": "|Green Gardens| OR |Donut Dome| OR |Friendly Field| OR |Inside Islands|"
+      "requires": "|Green Gardens| OR |Donut Dome| OR |Friendly Field| OR |Inside Islands| OR (|Sector B| AND |Friend Train| AND ({sectorBRangers()}))"
     },
     {
       "name": "Punished Scarfy",
@@ -8564,7 +8564,7 @@
       "category": [
         "Enemy Sanity"
       ],
-      "requires": "|Clash at Castle Dedede| OR |Extra Eclair| OR |Friendly Field| OR |Inside Islands| OR |Echo's Edge|"
+      "requires": "|Clash at Castle Dedede| OR |Extra Eclair| OR |Friendly Field| OR |Inside Islands| OR |Echo's Edge| OR |Gatehouse Road| OR |Sector A| OR |Longview Corridor| OR |Sector C|"
     },
     {
       "name": "Punished Kabu",
@@ -8572,7 +8572,7 @@
       "category": [
         "Enemy Sanity"
       ],
-      "requires": "|Donut Dome| OR |Nature's Navel| OR |Sacred Square|"
+      "requires": "|Donut Dome| OR |Nature's Navel| OR |Sacred Square| OR |Sector A| OR |Longview Corridor| OR (|Western Outer Wall| AND |@Ally|) OR (|Sector B| AND |Friend Train| AND ({sectorBRangers()})) OR (|Heavenly Hall| AND |Friend Circle|)"
     },
     {
       "name": "Punished Dekabu",
@@ -8580,7 +8580,7 @@
       "category": [
         "Enemy Sanity"
       ],
-      "requires": "|Nature's Navel| OR (|Sacred Square| AND |Friend Star|)"
+      "requires": "|Nature's Navel| OR (|Sacred Square| AND |Friend Star|) OR |Longview Corridor| OR (|Western Outer Wall| AND |@Ally|) OR |Inner Sanctum| OR (|Heavenly Hall| AND |Friend Circle|)"
     },
     {
       "name": "Punished Bouncy",
@@ -8588,7 +8588,7 @@
       "category": [
         "Enemy Sanity"
       ],
-      "requires": "(|Clash at Castle Dedede| AND |@Ally|) OR |Extra Eclair| OR |Echo's Edge|"
+      "requires": "(|Clash at Castle Dedede| AND |@Ally|) OR |Extra Eclair| OR |Echo's Edge| OR |Sector A|"
     },
     {
       "name": "Punished Big Bouncy",
@@ -8596,7 +8596,7 @@
       "category": [
         "Enemy Sanity"
       ],
-      "requires": ""
+      "requires": "{dimensionFourAccess(2)}"
     },
     {
       "name": "Punished Chip",
@@ -8620,7 +8620,7 @@
       "category": [
         "Enemy Sanity"
       ],
-      "requires": "|Clash at Castle Dedede| OR |Friendly Field| OR |Inside Islands| OR (|Echo's Edge| AND |Friend Bridge|)"
+      "requires": "|Clash at Castle Dedede| OR |Friendly Field| OR |Inside Islands| OR (|Echo's Edge| AND |Friend Bridge|) OR (|Sector B| AND |Friend Train| AND ({sectorBRangers()}))"
     },
     {
       "name": "Punished Blipper",
@@ -8660,7 +8660,7 @@
       "category": [
         "Enemy Sanity"
       ],
-      "requires": "|Reef Resort| OR |Inside Islands|"
+      "requires": "|Reef Resort| OR |Inside Islands| OR (|Sector B| AND |Friend Train| AND ({sectorBRangers()}))"
     },
     {
       "name": "Punished Jambeliever",
@@ -8668,7 +8668,7 @@
       "category": [
         "Enemy Sanity"
       ],
-      "requires": ""
+      "requires": "|Eastern Wall| OR |Sector A| OR |Longview Corridor| OR (|Western Outer Wall| AND |@Ally|) OR |Sector B| OR |Inner Sanctum| OR |Sector C| OR |Heavenly Hall|"
     },
     {
       "name": "Punished Gabon",
@@ -8676,7 +8676,7 @@
       "category": [
         "Enemy Sanity"
       ],
-      "requires": ""
+      "requires": "|Gatehouse Road|"
     },
     {
       "name": "Punished Propeller",
@@ -8684,7 +8684,7 @@
       "category": [
         "Enemy Sanity"
       ],
-      "requires": "|Reef Resort| OR |Nature's Navel| OR |Duplex Dream| OR |Sacred Square|"
+      "requires": "|Reef Resort| OR |Nature's Navel| OR |Duplex Dream| OR |Sacred Square| OR |Sector A| OR (|Sector B| AND |Friend Train|) OR |Sector C|"
     },
     {
       "name": "Punished Two Face",
@@ -8692,7 +8692,7 @@
       "category": [
         "Enemy Sanity"
       ],
-      "requires": ""
+      "requires": "|Eastern Wall| OR |Longview Corridor| OR |Western Outer Wall| OR (|Heavenly Hall| AND |Friend Circle| AND |Friend Bridge| AND |Friend Star|)"
     },
     {
       "name": "Punished Puppet Waddle Dee",
@@ -8708,7 +8708,7 @@
       "category": [
         "Enemy Sanity"
       ],
-      "requires": "|Friendly Field| OR |Duplex Dream| OR (|Sacred Square| AND |Friend Star| AND |@Star Cold| AND |@Star Cut|)"
+      "requires": "|Friendly Field| OR |Duplex Dream| OR (|Sacred Square| AND |Friend Star| AND |@Star Cold| AND |@Star Cut|) OR |Sector A| OR |Heavenly Hall|"
     },
     {
       "name": "Punished Shield Guard",
@@ -8716,7 +8716,7 @@
       "category": [
         "Enemy Sanity"
       ],
-      "requires": "|Donut Dome| OR |Nature's Navel| OR (|Sacred Square| AND |Friend Star| AND |@Star Cold| AND |@Star Cut|)"
+      "requires": "|Donut Dome| OR |Nature's Navel| OR (|Sacred Square| AND |Friend Star| AND |@Star Cold| AND |@Star Cut|) OR |Sector A| OR |Heavenly Hall|"
     },
     {
       "name": "Punished Floaty the Cell Core",
@@ -8724,7 +8724,7 @@
       "category": [
         "Enemy Sanity"
       ],
-      "requires": ""
+      "requires": "|Eastern Wall| OR |Sector A| OR |Longview Corridor| OR |Inner Sanctum| OR |Sector C| OR |Heavenly Hall|"
     },
     {
       "name": "Punished Blade Knight",
@@ -8732,7 +8732,7 @@
       "category": [
         "Enemy Sanity"
       ],
-      "requires": "|Green Gardens| OR |Donut Dome| OR |Fruity Forest| OR |Extra Eclair| OR |Friendly Field| OR |Reef Resort| OR (|Echo's Edge| AND |Friend Bridge|)"
+      "requires": "|Green Gardens| OR |Donut Dome| OR |Fruity Forest| OR |Extra Eclair| OR |Friendly Field| OR |Reef Resort| OR (|Echo's Edge| AND |Friend Bridge|) OR (|Sector B| AND |Friend Train| AND ({sectorBRangers()})) OR |Inner Sanctum| OR (|Heavenly Hall| AND |Friend Circle|)"
     },
     {
       "name": "Punished Poppy Bros. Jr",
@@ -8740,7 +8740,7 @@
       "category": [
         "Enemy Sanity"
       ],
-      "requires": "(|Green Gardens| AND |@Ally|) OR |Donut Dome| OR |Fruity Forest| OR |Friendly Field| OR |Inside Islands| OR |Sacred Square|"
+      "requires": "(|Green Gardens| AND |@Ally|) OR |Donut Dome| OR |Fruity Forest| OR |Friendly Field| OR |Inside Islands| OR |Sacred Square| OR |Inner Sanctum| OR |Heavenly Hall|"
     },
     {
       "name": "Punished Sir Kibble",
@@ -8748,7 +8748,7 @@
       "category": [
         "Enemy Sanity"
       ],
-      "requires": "|Green Gardens| OR |Donut Dome| OR |Clash at Castle Dedede| OR |Friendly Field| OR |Echo's Edge| OR |Nature's Navel| OR (|Sacred Square| AND |Friend Star|)"
+      "requires": "|Green Gardens| OR |Donut Dome| OR |Clash at Castle Dedede| OR |Friendly Field| OR |Echo's Edge| OR |Nature's Navel| OR (|Sacred Square| AND |Friend Star|) OR (|Sector B| AND |Friend Train| AND ({sectorBRangers()}))"
     },
     {
       "name": "Punished Rocky",
@@ -8756,7 +8756,7 @@
       "category": [
         "Enemy Sanity"
       ],
-      "requires": "|Donut Dome| OR |Nature's Navel| OR |Sacred Square|"
+      "requires": "|Donut Dome| OR |Nature's Navel| OR |Sacred Square| OR |Longview Corridor| OR (|Sector B| AND |Friend Train|) OR |Sector C|"
     },
     {
       "name": "Punished Wester",
@@ -8764,7 +8764,7 @@
       "category": [
         "Enemy Sanity"
       ],
-      "requires": "(|Honey Hill| AND |@Ally|) OR |Fruity Forest| OR |Inside Islands| OR |Duplex Dream| OR |Sacred Square|"
+      "requires": "(|Honey Hill| AND |@Ally|) OR |Fruity Forest| OR |Inside Islands| OR |Duplex Dream| OR |Sacred Square| OR |Gatehouse Road| OR |Eastern Wall| OR |Western Outer Wall|"
     },
     {
       "name": "Punished Bio Spark",
@@ -8772,7 +8772,7 @@
       "category": [
         "Enemy Sanity"
       ],
-      "requires": "|Extra Eclair| OR |Nature's Navel| OR |Duplex Dream|"
+      "requires": "|Extra Eclair| OR |Nature's Navel| OR |Duplex Dream| OR |Heavenly Hall|"
     },
     {
       "name": "Punished Gim",
@@ -8780,7 +8780,7 @@
       "category": [
         "Enemy Sanity"
       ],
-      "requires": "|Honey Hill| OR |Fruity Forest| OR |Echo's Edge|"
+      "requires": "|Honey Hill| OR |Fruity Forest| OR |Echo's Edge| OR |Gatehouse Road| OR |Eastern Wall| OR |Sector C|"
     },
     {
       "name": "Punished Jammer Jab",
@@ -8788,7 +8788,7 @@
       "category": [
         "Enemy Sanity"
       ],
-      "requires": ""
+      "requires": "|Eastern Wall| OR |Sector A| OR |Longview Corridor| OR |Western Outer Wall| OR |Sector B| OR |Sector C| OR |Heavenly Hall|"
     },
     {
       "name": "Punished Burning Leo",
@@ -8796,7 +8796,7 @@
       "category": [
         "Enemy Sanity"
       ],
-      "requires": "(|Green Gardens| AND |@Ally|) OR |Honey Hill| OR |Fruity Forest| OR (|Clash at Castle Dedede| AND |@Ally|) OR |Extra Eclair| OR |Reef Resort| OR |Echo's Edge| OR |Duplex Dream| OR (|Sacred Square| AND |Friend Star|)"
+      "requires": "(|Green Gardens| AND |@Ally|) OR |Honey Hill| OR |Fruity Forest| OR (|Clash at Castle Dedede| AND |@Ally|) OR |Extra Eclair| OR |Reef Resort| OR |Echo's Edge| OR |Duplex Dream| OR (|Sacred Square| AND |Friend Star|) OR |Sector A| OR |Longview Corridor| OR |Heavenly Hall|"
     },
     {
       "name": "Punished Chilly",
@@ -8804,7 +8804,7 @@
       "category": [
         "Enemy Sanity"
       ],
-      "requires": "(|Green Gardens| AND |@Ally|) OR |Donut Dome| OR |Fruity Forest| OR (|Echo's Edge| AND |Friend Bridge|) OR |Nature's Navel| OR (|Sacred Square| AND |Friend Star|)"
+      "requires": "(|Green Gardens| AND |@Ally|) OR |Donut Dome| OR |Fruity Forest| OR (|Echo's Edge| AND |Friend Bridge|) OR |Nature's Navel| OR (|Sacred Square| AND |Friend Star|) OR |Gatehouse Road| OR |Sector A| OR |Inner Sanctum| OR (|Heavenly Hall| AND |Friend Circle|)"
     },
     {
       "name": "Punished Waddle Doo",
@@ -8812,7 +8812,7 @@
       "category": [
         "Enemy Sanity"
       ],
-      "requires": "(|Green Gardens| AND |@Ally|) OR (|Fruity Forest| AND |Trip Ticket No. 86|) OR |Clash at Castle Dedede| OR |Echo's Edge| OR |Duplex Dream| OR (|Sacred Square| AND |Friend Star|)"
+      "requires": "(|Green Gardens| AND |@Ally|) OR (|Fruity Forest| AND |Trip Ticket No. 86|) OR |Clash at Castle Dedede| OR |Echo's Edge| OR |Duplex Dream| OR (|Sacred Square| AND |Friend Star|) OR |Gatehouse Road| OR |Eastern Wall| OR |Sector C| OR |Heavenly Hall|"
     },
     {
       "name": "Punished Plugg",
@@ -8820,7 +8820,7 @@
       "category": [
         "Enemy Sanity"
       ],
-      "requires": "|Clash at Castle Dedede| OR (|Reef Resort| AND |@Ally|) OR |Inside Islands| OR (|Sacred Square| AND |Friend Star| AND |@Star Cold| AND |@Star Cut|)"
+      "requires": "|Clash at Castle Dedede| OR (|Reef Resort| AND |@Ally|) OR |Inside Islands| OR (|Sacred Square| AND |Friend Star| AND |@Star Cold| AND |@Star Cut|) OR |Eastern Wall| OR |Longview Corridor| OR (|Sector B| AND |Friend Train|) OR |Inner Sanctum| OR |Sector C| OR (|Heavenly Hall| AND |Friend Circle|)"
     },
     {
       "name": "Punished Driblee",
@@ -8828,7 +8828,7 @@
       "category": [
         "Enemy Sanity"
       ],
-      "requires": "|Donut Dome| OR (|Clash at Castle Dedede| AND |@Ally|) OR |Extra Eclair| OR |Reef Resort| OR |Inside Islands| OR |Nature's Navel| OR (|Sacred Square| AND |Friend Star| AND |@Star Cold| AND |@Star Cut|)"
+      "requires": "|Donut Dome| OR (|Clash at Castle Dedede| AND |@Ally|) OR |Extra Eclair| OR |Reef Resort| OR |Inside Islands| OR |Nature's Navel| OR (|Sacred Square| AND |Friend Star| AND |@Star Cold| AND |@Star Cut|) OR |Sector A| OR |Sector C| OR |Heavenly Hall|"
     },
     {
       "name": "Punished NESP",
@@ -8836,7 +8836,7 @@
       "category": [
         "Enemy Sanity"
       ],
-      "requires": ""
+      "requires": "|Gatehouse Road| OR |Longview Corridor| OR |Sector C|"
     },
     {
       "name": "Punished Birdon",
@@ -8844,7 +8844,7 @@
       "category": [
         "Enemy Sanity"
       ],
-      "requires": "|Nature's Navel| OR (|Sacred Square| AND |Friend Star| AND |@Star Cold| AND |@Star Cut|)"
+      "requires": "|Nature's Navel| OR (|Sacred Square| AND |Friend Star| AND |@Star Cold| AND |@Star Cut|) OR |Sector A| OR |Western Outer Wall|"
     },
     {
       "name": "Punished Broom Hatter",
@@ -8852,7 +8852,7 @@
       "category": [
         "Enemy Sanity"
       ],
-      "requires": "(|Fruity Forest| AND |Trip Ticket No. 86|) OR |Friendly Field| OR |Echo's Edge| OR |Nature's Navel| OR |Duplex Dream|"
+      "requires": "(|Fruity Forest| AND |Trip Ticket No. 86|) OR |Friendly Field| OR |Echo's Edge| OR |Nature's Navel| OR |Duplex Dream| OR |Sector B|"
     },
     {
       "name": "Punished Knuckle Joe",
@@ -8860,7 +8860,7 @@
       "category": [
         "Enemy Sanity"
       ],
-      "requires": "|Clash at Castle Dedede| OR |Nature's Navel|"
+      "requires": "|Clash at Castle Dedede| OR |Nature's Navel| OR (|Eastern Wall| AND |Friend Bridge|) OR (|Sector B| AND |Friend Train|)"
     },
     {
       "name": "Punished Beetley",
@@ -8868,7 +8868,7 @@
       "category": [
         "Enemy Sanity"
       ],
-      "requires": "|Sacred Square|"
+      "requires": "|Sacred Square| OR |Eastern Wall| OR |Heavenly Hall|"
     },
     {
       "name": "Punished Como",
@@ -8876,7 +8876,7 @@
       "category": [
         "Enemy Sanity"
       ],
-      "requires": "|Inside Islands| OR (|Echo's Edge| AND |Friend Bridge|)"
+      "requires": "|Inside Islands| OR (|Echo's Edge| AND |Friend Bridge|) OR |Gatehouse Road| OR |Inner Sanctum| OR (|Heavenly Hall| AND |Friend Circle|)"
     },
     {
       "name": "Punished Parasol Waddle Dee",
@@ -8884,7 +8884,7 @@
       "category": [
         "Enemy Sanity"
       ],
-      "requires": "|Fruity Forest| OR |Extra Eclair| OR |Reef Resort|"
+      "requires": "|Fruity Forest| OR |Extra Eclair| OR |Reef Resort| OR (|Sector B| AND |Friend Train|)"
     },
     {
       "name": "Punished Noddy",
@@ -8892,7 +8892,7 @@
       "category": [
         "Enemy Sanity"
       ],
-      "requires": "(|Clash at Castle Dedede| AND |@Ally|) OR |Friendly Field| OR |Inside Islands| OR |Echo's Edge|"
+      "requires": "(|Clash at Castle Dedede| AND |@Ally|) OR |Friendly Field| OR |Inside Islands| OR |Echo's Edge| OR (|Sector B| AND |Friend Train| AND ({sectorBRangers()}))"
     },
     {
       "name": "Punished Bomber",
@@ -8900,7 +8900,7 @@
       "category": [
         "Enemy Sanity"
       ],
-      "requires": "|Inside Islands|"
+      "requires": "|Inside Islands| OR |Western Outer Wall|"
     },
     {
       "name": "Punished Walky",
@@ -8908,7 +8908,7 @@
       "category": [
         "Enemy Sanity"
       ],
-      "requires": "(|Echo's Edge| AND (|@Sizzle| OR |@Screen Clear|))"
+      "requires": "(|Echo's Edge| AND (|@Sizzle| OR |@Screen Clear|)) OR |Gatehouse Road| OR (|Heavenly Hall| AND |Friend Circle|)"
     },
     {
       "name": "Punished Tootlebam",
@@ -8924,7 +8924,7 @@
       "category": [
         "Enemy Sanity"
       ],
-      "requires": "(|Green Gardens| AND |@Ally|) OR |Inside Islands|"
+      "requires": "(|Green Gardens| AND |@Ally|) OR |Inside Islands| OR |Sector A|"
     },
     {
       "name": "Punished Far-Flung Mr. Frosty",
@@ -8956,7 +8956,7 @@
       "category": [
         "Enemy Sanity"
       ],
-      "requires": "(|Reef Resort| AND |@Ally|) OR |Duplex Dream|"
+      "requires": "(|Reef Resort| AND |@Ally|) OR |Duplex Dream| OR (|Sector B| AND |Friend Train|)"
     },
     {
       "name": "Punished Far-Flung Chef Kawasaki",
@@ -8972,7 +8972,7 @@
       "category": [
         "Enemy Sanity"
       ],
-      "requires": "|Clash at Castle Dedede| OR |Inside Islands|"
+      "requires": "|Clash at Castle Dedede| OR |Inside Islands| OR |Eastern Wall|"
     },
     {
       "name": "Punished Far-Flung Bugzzy",
@@ -8988,7 +8988,7 @@
       "category": [
         "Enemy Sanity"
       ],
-      "requires": "|Extra Eclair| OR |Duplex Dream|"
+      "requires": "|Extra Eclair| OR |Duplex Dream| OR |Western Outer Wall| OR |Sector C|"
     },
     {
       "name": "Punished Far-Flung Vividria",
@@ -9348,7 +9348,7 @@
       "category": [
         "Gourmet Sanity"
       ],
-      "requires": "(|Echo's Edge| AND (|@Sizzle| OR |Cook|) AND |@Stake|)"
+      "requires": "(|Echo's Edge| AND (|@Sizzle| OR |Cook|) AND |@Stake|) OR (|Eastern Wall| AND ({throwBlockCommon()})) OR (|Longview Corridor| AND (|@Sizzle| OR |Cook|)) OR (|Heavenly Hall| AND |Friend Circle| AND |Friend Bridge| AND |Friend Star|)"
     },
     {
       "name": "Corn on the Cob",
@@ -9364,7 +9364,7 @@
       "category": [
         "Gourmet Sanity"
       ],
-      "requires": ""
+      "requires": "|Gatehouse Road| OR |Sector A| OR (|Longview Corridor| AND (|@Sizzle| OR |Cook|))"
     },
     {
       "name": "Energy Drink",
@@ -9372,7 +9372,7 @@
       "category": [
         "Gourmet Sanity"
       ],
-      "requires": "(|Honey Hill| AND (({tallGrassCommon()}) OR |Artist|) OR |Fruity Forest| OR (|Friendly Field| AND |@Bluster|) OR (|Nature's Navel| AND ({burningChain()})) OR (|Duplex Dream| AND (|@Sizzle| OR |Cook|)) OR (|Sacred Square| AND |Friend Star|)"
+      "requires": "(|Honey Hill| AND (({tallGrassCommon()}) OR |Artist|) OR |Fruity Forest| OR (|Friendly Field| AND |@Bluster|) OR (|Nature's Navel| AND ({burningChain()})) OR (|Duplex Dream| AND (|@Sizzle| OR |Cook|)) OR (|Sacred Square| AND |Friend Star|) OR (|Western Outer Wall| AND |@Paint|) OR (|Sector B| AND |Friend Train|) OR |Sector C| OR (|Heavenly Hall| AND |Friend Circle| AND |Friend Bridge| AND |Friend Star|)"
     },
     {
       "name": "Flan",
@@ -9380,7 +9380,7 @@
       "category": [
         "Gourmet Sanity"
       ],
-      "requires": "|Extra Eclair| OR |Echo's Edge| OR (|Duplex Dream| AND (|@Sizzle| OR |Cook|))"
+      "requires": "|Extra Eclair| OR |Echo's Edge| OR (|Duplex Dream| AND (|@Sizzle| OR |Cook|)) OR |Sector A| OR |Sector C| OR (|Heavenly Hall| AND |Friend Circle| AND |Friend Bridge| AND |Friend Star|)"
     },
     {
       "name": "Mochi Doughnut",
@@ -9388,7 +9388,7 @@
       "category": [
         "Gourmet Sanity"
       ],
-      "requires": "(|Green Gardens| AND |@Ally|) OR |Extra Eclair|"
+      "requires": "(|Green Gardens| AND |@Ally|) OR |Extra Eclair| OR (|Eastern Wall| AND ({throwBlockCommon()})) OR (|Western Outer Wall| AND |@Ally|)"
     },
     {
       "name": "Baguette",
@@ -9396,7 +9396,7 @@
       "category": [
         "Gourmet Sanity"
       ],
-      "requires": "|Sacred Square|"
+      "requires": "|Sacred Square| OR |Gatehouse Road| OR (|Sector B| AND |Friend Train|)"
     },
     {
       "name": "Fried Eggs",
@@ -9404,7 +9404,7 @@
       "category": [
         "Gourmet Sanity"
       ],
-      "requires": "(|Sacred Square| AND |Friend Star| AND |@Star Cold|)"
+      "requires": "(|Sacred Square| AND |Friend Star| AND |@Star Cold|) OR |Gatehouse Road|"
     },
     {
       "name": "Green Pepper",
@@ -9436,7 +9436,7 @@
       "category": [
         "Gourmet Sanity"
       ],
-      "requires": "(|Donut Dome| AND ({geoCurling()}) OR (({throwBlockCommon()}) AND |@Side Stake|)) OR |Extra Eclair| OR |Echo's Edge| OR (|Duplex Dream| AND (|@Sizzle| OR |Cook|))"
+      "requires": "(|Donut Dome| AND ({geoCurling()}) OR (({throwBlockCommon()}) AND |@Side Stake|)) OR |Extra Eclair| OR |Echo's Edge| OR (|Duplex Dream| AND (|@Sizzle| OR |Cook|)) OR |Sector A|"
     },
     {
       "name": "Green Punpkin",
@@ -9452,7 +9452,7 @@
       "category": [
         "Gourmet Sanity"
       ],
-      "requires": "(|Green Gardens| AND |@Ally|) OR |Extra Eclair|"
+      "requires": "(|Green Gardens| AND |@Ally|) OR |Extra Eclair| OR |Eastern Wall| OR |Sector A| OR |Longview Corridor|"
     },
     {
       "name": "Maxim Tomato",
@@ -9460,7 +9460,7 @@
       "category": [
         "Gourmet Sanity"
       ],
-      "requires": "(|Green Gardens| AND |@Ally|) OR (|Fruity Forest| AND |Trip Ticket No. 86|) OR (|Clash at Castle Dedede| AND |@Ally|) OR (|Friendly Field| AND |Friend Circle|) OR (|Echo's Edge| AND |Friend Bridge|) OR |Nature's Navel|"
+      "requires": "(|Green Gardens| AND |@Ally|) OR (|Fruity Forest| AND |Trip Ticket No. 86|) OR (|Clash at Castle Dedede| AND |@Ally|) OR (|Friendly Field| AND |Friend Circle|) OR (|Echo's Edge| AND |Friend Bridge|) OR |Nature's Navel| OR (|Heavenly Hall| AND |Friend Circle|)"
     },
     {
       "name": "Melon",
@@ -9476,7 +9476,7 @@
       "category": [
         "Gourmet Sanity"
       ],
-      "requires": ""
+      "requires": "(|Longview Corridor| AND (|@Sizzle| OR |Cook|)) OR (|Sector B| AND |Friend Train|)"
     },
     {
       "name": "Milk Carton",
@@ -9484,7 +9484,7 @@
       "category": [
         "Gourmet Sanity"
       ],
-      "requires": "|Inside Islands| OR |Sacred Square|"
+      "requires": "|Inside Islands| OR |Sacred Square| OR (|Longview Corridor| AND (|@Sizzle| OR |Cook|))"
     },
     {
       "name": "Omurice",
@@ -9492,7 +9492,7 @@
       "category": [
         "Gourmet Sanity"
       ],
-      "requires": ""
+      "requires": "(|Eastern Wall| AND |Friend Bridge|) OR (|Longview Corridor| AND ({throwBlockCommon()})) OR |Inner Sanctum| OR (|Heavenly Hall| AND |Friend Circle| AND |Friend Bridge| AND |Friend Star|)"
     },
     {
       "name": "Onigiri",
@@ -9532,7 +9532,7 @@
       "category": [
         "Gourmet Sanity"
       ],
-      "requires": "|Fruity Forest| OR (|Friendly Field| AND |@Bluster|)"
+      "requires": "|Fruity Forest| OR (|Friendly Field| AND |@Bluster|) OR (|Eastern Wall| AND |Friend Bridge|)"
     },
     {
       "name": "Short Rib",
@@ -9548,7 +9548,7 @@
       "category": [
         "Gourmet Sanity"
       ],
-      "requires": "(|Clash at Castle Dedede| AND |@Ally|) OR |Extra Eclair|"
+      "requires": "(|Clash at Castle Dedede| AND |@Ally|) OR |Extra Eclair| OR |Gatehouse Road| OR (|Eastern Wall| AND |Friend Bridge|) OR (|Western Outer Wall| AND |@Ally|) OR (|Sector C| AND |@Paint|)"
     },
     {
       "name": "Sushi",
@@ -9556,7 +9556,7 @@
       "category": [
         "Gourmet Sanity"
       ],
-      "requires": "(|Sacred Square| AND |Friend Star| AND |@Star Cold| AND |@Star Cut|)"
+      "requires": "(|Sacred Square| AND |Friend Star| AND |@Star Cold| AND |@Star Cut|) OR (|Longview Corridor| AND (|@Zap| AND (({geoKinesis()}) OR |@Side Stake| OR |Susie|)))"
     },
     {
       "name": "Takoyaki",
@@ -9564,7 +9564,7 @@
       "category": [
         "Gourmet Sanity"
       ],
-      "requires": "|Nature's Navel| OR |Duplex Dream|"
+      "requires": "|Nature's Navel| OR |Duplex Dream| OR (|Longview Corridor| AND (|@Zap| AND (({geoKinesis()}) OR |@Side Stake| OR |Susie|)))"
     },
     {
       "name": "Tomato",

@@ -248,6 +248,9 @@ def ropeCommon():
 def burningChain():
     return "(|@Elemental Cut| AND |@Cold|) OR (|@Bluster| AND |Marx|) OR (|Water| AND |@Blizzard|)"
 
+def sectorBRangers():
+    return "|ESP| OR |Taranza| OR |@Screen Clear|"
+
 def hasMain(world: World, state: CollectionState, player: int):
     mainReqString = ""
     mainList = world.options.uc_ensure_strong_ally.value
