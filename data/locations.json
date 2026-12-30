@@ -9311,6 +9311,14 @@
       "requires": "(|Ultimate Spice Level UP:9| AND ({completeExDevice()})) AND |Star Allies Sparkler|"
     },
     {
+      "name": "Baguette",
+      "region": "Story Mode",
+      "category": [
+        "Gourmet Sanity"
+      ],
+      "requires": "|Sacred Square| OR |Gatehouse Road| OR (|Sector B| AND |Friend Train|)"
+    },
+    {
       "name": "Banana Bunch",
       "region": "Story Mode",
       "category": [
@@ -9359,14 +9367,6 @@
       "requires": "|Donut Dome| OR (|Honey Hill| AND |@Ally|) OR |Inside Islands|"
     },
     {
-      "name": "Melon Cream Soda",
-      "region": "Story Mode",
-      "category": [
-        "Gourmet Sanity"
-      ],
-      "requires": "|Gatehouse Road| OR |Sector A| OR (|Longview Corridor| AND (|@Sizzle| OR |Cook|))"
-    },
-    {
       "name": "Energy Drink",
       "region": "Story Mode",
       "category": [
@@ -9381,22 +9381,6 @@
         "Gourmet Sanity"
       ],
       "requires": "|Extra Eclair| OR |Echo's Edge| OR (|Duplex Dream| AND (|@Sizzle| OR |Cook|)) OR |Sector A| OR |Sector C| OR (|Heavenly Hall| AND |Friend Circle| AND |Friend Bridge| AND |Friend Star|)"
-    },
-    {
-      "name": "Mochi Doughnut",
-      "region": "Story Mode",
-      "category": [
-        "Gourmet Sanity"
-      ],
-      "requires": "(|Green Gardens| AND |@Ally|) OR |Extra Eclair| OR (|Eastern Wall| AND ({throwBlockCommon()})) OR (|Western Outer Wall| AND |@Ally|)"
-    },
-    {
-      "name": "Baguette",
-      "region": "Story Mode",
-      "category": [
-        "Gourmet Sanity"
-      ],
-      "requires": "|Sacred Square| OR |Gatehouse Road| OR (|Sector B| AND |Friend Train|)"
     },
     {
       "name": "Fried Eggs",
@@ -9415,6 +9399,14 @@
       "requires": "(|Honey Hill| AND |@Ally|) OR (|Friendly Field| AND |Friend Circle|) OR |Inside Islands|"
     },
     {
+      "name": "Green Punpkin",
+      "region": "Story Mode",
+      "category": [
+        "Gourmet Sanity"
+      ],
+      "requires": "(|Honey Hill| AND (({tallGrassCommon()}) OR |Artist|) OR (|Friendly Field| AND (|@Sizzle| OR |@Bluster|)) OR (|Sacred Square| AND |Friend Star|)"
+    },
+    {
       "name": "Hot Dog",
       "region": "Story Mode",
       "category": [
@@ -9429,22 +9421,6 @@
         "Gourmet Sanity"
       ],
       "requires": "(|Donut Dome| AND ({geoCurling()}) OR (({throwBlockCommon()}) AND |@Side Stake|)) OR |Extra Eclair| OR |Echo's Edge|"
-    },
-    {
-      "name": "Soft-Serve Ice Cream Cone",
-      "region": "Story Mode",
-      "category": [
-        "Gourmet Sanity"
-      ],
-      "requires": "(|Donut Dome| AND ({geoCurling()}) OR (({throwBlockCommon()}) AND |@Side Stake|)) OR |Extra Eclair| OR |Echo's Edge| OR (|Duplex Dream| AND (|@Sizzle| OR |Cook|)) OR |Sector A|"
-    },
-    {
-      "name": "Green Punpkin",
-      "region": "Story Mode",
-      "category": [
-        "Gourmet Sanity"
-      ],
-      "requires": "(|Honey Hill| AND (({tallGrassCommon()}) OR |Artist|) OR (|Friendly Field| AND (|@Sizzle| OR |@Bluster|)) OR (|Sacred Square| AND |Friend Star|)"
     },
     {
       "name": "Macaron",
@@ -9471,6 +9447,14 @@
       "requires": "|Green Gardens| AND |@Ally| AND (|@Cut| OR (|@Bluster| AND |Marx|) OR (|@Blizzard| AND |Water|)) OR |Fruity Forest| OR (|Clash at Castle Dedede| AND (({throwBlockClean()}) OR |@Cold|)) OR |Inside Islands| OR |Duplex Dream|"
     },
     {
+      "name": "Melon Cream Soda",
+      "region": "Story Mode",
+      "category": [
+        "Gourmet Sanity"
+      ],
+      "requires": "|Gatehouse Road| OR |Sector A| OR (|Longview Corridor| AND (|@Sizzle| OR |Cook|))"
+    },
+    {
       "name": "Milk Bottle",
       "region": "Story Mode",
       "category": [
@@ -9487,20 +9471,20 @@
       "requires": "|Inside Islands| OR |Sacred Square| OR (|Longview Corridor| AND (|@Sizzle| OR |Cook|))"
     },
     {
+      "name": "Mochi Doughnut",
+      "region": "Story Mode",
+      "category": [
+        "Gourmet Sanity"
+      ],
+      "requires": "(|Green Gardens| AND |@Ally|) OR |Extra Eclair| OR (|Eastern Wall| AND ({throwBlockCommon()})) OR (|Western Outer Wall| AND |@Ally|)"
+    },
+    {
       "name": "Omurice",
       "region": "Story Mode",
       "category": [
         "Gourmet Sanity"
       ],
       "requires": "(|Eastern Wall| AND |Friend Bridge|) OR (|Longview Corridor| AND ({throwBlockCommon()})) OR |Inner Sanctum| OR (|Heavenly Hall| AND |Friend Circle| AND |Friend Bridge| AND |Friend Star|)"
-    },
-    {
-      "name": "Onigiri",
-      "region": "Story Mode",
-      "category": [
-        "Gourmet Sanity"
-      ],
-      "requires": ""
     },
     {
       "name": "Orange",
@@ -9511,22 +9495,6 @@
       "requires": "|Green Gardens| AND (|@Cut| OR (|@Bluster| AND |Marx|) OR (|@Blizzard| AND |Water|)) OR |Fruity Forest| OR (|Clash at Castle Dedede| AND (({throwBlockClean()}) OR |@Cold|)) OR (|Extra Eclair| AND ({ropeCommon()})) OR (|Sacred Square| AND |Friend Star|)"
     },
     {
-      "name": "Peach",
-      "region": "Story Mode",
-      "category": [
-        "Gourmet Sanity"
-      ],
-      "requires": ""
-    },
-    {
-      "name": "Pineapple",
-      "region": "Story Mode",
-      "category": [
-        "Gourmet Sanity"
-      ],
-      "requires": ""
-    },
-    {
       "name": "Roast Chicken",
       "region": "Story Mode",
       "category": [
@@ -9535,12 +9503,12 @@
       "requires": "|Fruity Forest| OR (|Friendly Field| AND |@Bluster|) OR (|Eastern Wall| AND |Friend Bridge|)"
     },
     {
-      "name": "Short Rib",
+      "name": "Soft-Serve Ice Cream Cone",
       "region": "Story Mode",
       "category": [
         "Gourmet Sanity"
       ],
-      "requires": ""
+      "requires": "(|Donut Dome| AND ({geoCurling()}) OR (({throwBlockCommon()}) AND |@Side Stake|)) OR |Extra Eclair| OR |Echo's Edge| OR (|Duplex Dream| AND (|@Sizzle| OR |Cook|)) OR |Sector A|"
     },
     {
       "name": "Strawberry Shortcake",
@@ -9583,10 +9551,29 @@
       "requires": "|Fruity Forest| OR (|Clash at Castle Dedede| AND |@Ally|) OR |Reef Resort|"
     },
     {
+      "name": "Onigiri",
+      "region": "Story Mode",
+      "category": [
+        "Gourmet Sanity",
+        "Al Fresco"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "Short Rib",
+      "region": "Story Mode",
+      "category": [
+        "Gourmet Sanity",
+        "Al Fresco"
+      ],
+      "requires": ""
+    },
+    {
       "name": "Sandwich",
       "region": "Story Mode",
       "category": [
-        "Gourmet Sanity"
+        "Gourmet Sanity",
+        "Al Fresco"
       ],
       "requires": ""
     },
@@ -9594,7 +9581,8 @@
       "name": "Gem Apple Sherbet",
       "region": "Story Mode",
       "category": [
-        "Gourmet Sanity"
+        "Gourmet Sanity",
+        "Character Snack"
       ],
       "requires": ""
     },
@@ -9602,7 +9590,8 @@
       "name": "Deluxe Strawberry Shortcake",
       "region": "Story Mode",
       "category": [
-        "Gourmet Sanity"
+        "Gourmet Sanity",
+        "Character Snack"
       ],
       "requires": ""
     },
