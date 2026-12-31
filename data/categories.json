@@ -163,5 +163,18 @@
     },
     "Ally Unlock List": {
         "yaml_option": ["unlock_allies_with_hearts"]
+    },
+    "Enemy Sanity": {
+        "yaml_option": ["enemy_sanity"]
+    },
+    "Gourmet Sanity": {
+        "yaml_option": ["gourmet_sanity"]
+    },
+    "Al Fresco": {
+        "yaml_option": ["gourmet_include_ally_foods"],
+        "hidden": true
+    },
+    "Character Snack": {
+        "hidden": true
     }
 }

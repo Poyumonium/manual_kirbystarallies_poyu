@@ -19,6 +19,9 @@ def before_is_category_enabled(multiworld: MultiWorld, player: int, category_nam
         return get_option_value(multiworld, player, "enable_ultimate_choice") >= 2
     if category_name == "Blocked Soul Melter EX":
         return get_option_value(multiworld, player, "enable_ultimate_choice") >= 3
+
+    if category_name == "Character Snack":
+        return get_option_value(multiworld, player, "gourmet_include_ally_foods") == True or get_option_value(multiworld, player, "enable_heroes_in_another_dimension") == True
     return None
 
 # Use this if you want to override the default behavior of is_option_enabled
