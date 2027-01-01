@@ -8524,7 +8524,7 @@
       "category": [
         "Enemy Sanity"
       ],
-      "requires": "|Green Gardens| OR |Donut Dome| OR (|Honey Hill| AND |@Ally|) OR |Fruity Forest| OR |Clash at Castle Dedede| OR |Extra Eclair| OR (|Friendly Field| AND |Friend Circle|) OR |Inside Islands| OR |Echo's Edge| OR |Duplex Dream| OR (|Sacred Square| AND |Friend Star|) OR |Planet Earthfall| OR |Falluna Moon| OR |Planet Caverna| OR |Blizzno Moon|"
+      "requires": "|Green Gardens| OR |Donut Dome| OR (|Honey Hill| AND |@Ally|) OR |Fruity Forest| OR |Clash at Castle Dedede| OR |Extra Eclair| OR (|Friendly Field| AND |Friend Circle|) OR |Inside Islands| OR |Echo's Edge| OR |Duplex Dream| OR (|Sacred Square| AND |Friend Star|) OR |Planet Earthfall| OR |Falluna Moon| OR |Planet Caverna| OR |Blizzno Moon| OR |Extra Planet Alpha| OR |Extra Planet Beta| OR (|Extra Planet Delta| AND |@Ally| AND |Friend Star|)"
     },
     {
       "name": "Punished Key Dee",
@@ -8540,7 +8540,7 @@
       "category": [
         "Enemy Sanity"
       ],
-      "requires": "|Green Gardens| OR (|Honey Hill| AND |@Ally|) OR |Extra Eclair| OR |Friendly Field| OR |Reef Resort| OR |Duplex Dream| OR (|Sacred Square| AND |Friend Star|) OR |Planet Earthfall| OR (|Grott Moon| AND |Friend Star| AND |@Star Cut|) OR |Star Lavadom| OR |Sizzlai Moon|"
+      "requires": "|Green Gardens| OR (|Honey Hill| AND |@Ally|) OR |Extra Eclair| OR |Friendly Field| OR |Reef Resort| OR |Duplex Dream| OR (|Sacred Square| AND |Friend Star|) OR |Planet Earthfall| OR (|Grott Moon| AND |Friend Star| AND |@Star Cut|) OR |Star Lavadom| OR |Sizzlai Moon| OR |Extra Planet Alpha| OR (|Extra Planet Delta| AND |@Ally| AND |Friend Star|)"
     },
     {
       "name": "Punished Cappy",
@@ -8548,7 +8548,7 @@
       "category": [
         "Enemy Sanity"
       ],
-      "requires": "|Green Gardens| OR |Donut Dome| OR |Friendly Field| OR |Inside Islands| OR (|Sector B| AND |Friend Train| AND ({sectorBRangers()})) OR |Planet Earthfall|"
+      "requires": "|Green Gardens| OR |Donut Dome| OR |Friendly Field| OR |Inside Islands| OR (|Sector B| AND |Friend Train| AND ({sectorBRangers()})) OR |Planet Earthfall| OR (|Extra Planet Delta| AND |@Ally| AND |Friend Star|)"
     },
     {
       "name": "Punished Scarfy",
@@ -8556,7 +8556,7 @@
       "category": [
         "Enemy Sanity"
       ],
-      "requires": "|Clash at Castle Dedede| OR |Extra Eclair| OR |Friendly Field| OR |Inside Islands| OR |Echo's Edge| OR |Gatehouse Road| OR |Sector A| OR |Longview Corridor| OR |Sector C| OR |Planet Misteen| OR (|Planet Caverna| AND ({cavernaRangers()})) OR (|Grott Moon| AND |Friend Star| AND |@Star Cut|) OR |Star Lavadom| OR |Sizzlai Moon|"
+      "requires": "|Clash at Castle Dedede| OR |Extra Eclair| OR |Friendly Field| OR |Inside Islands| OR |Echo's Edge| OR |Gatehouse Road| OR |Sector A| OR |Longview Corridor| OR |Sector C| OR |Planet Misteen| OR (|Planet Caverna| AND ({cavernaRangers()})) OR (|Grott Moon| AND |Friend Star| AND |@Star Cut|) OR |Star Lavadom| OR |Sizzlai Moon| OR |Extra Planet Alpha| OR |Extra Planet Beta| OR (|Extra Planet Delta| AND |@Ally|)"
     },
     {
       "name": "Punished Kabu",
@@ -8564,7 +8564,7 @@
       "category": [
         "Enemy Sanity"
       ],
-      "requires": "|Donut Dome| OR |Nature's Navel| OR |Sacred Square| OR |Sector A| OR |Longview Corridor| OR (|Western Outer Wall| AND |@Ally|) OR (|Sector B| AND |Friend Train| AND ({sectorBRangers()})) OR (|Heavenly Hall| AND |Friend Circle|) OR |Planet Caverna| OR |Star Lavadom|"
+      "requires": "|Donut Dome| OR |Nature's Navel| OR |Sacred Square| OR |Sector A| OR |Longview Corridor| OR (|Western Outer Wall| AND |@Ally|) OR (|Sector B| AND |Friend Train| AND ({sectorBRangers()})) OR (|Heavenly Hall| AND |Friend Circle|) OR |Planet Caverna| OR |Star Lavadom| OR |Extra Planet Alpha| OR |Extra Planet Gamma| OR (|Extra Planet Delta| AND |@Ally|)"
     },
     {
       "name": "Punished Dekabu",
@@ -8572,7 +8572,7 @@
       "category": [
         "Enemy Sanity"
       ],
-      "requires": "|Nature's Navel| OR (|Sacred Square| AND |Friend Star|) OR |Longview Corridor| OR (|Western Outer Wall| AND |@Ally|) OR |Inner Sanctum| OR (|Heavenly Hall| AND |Friend Circle|)"
+      "requires": "|Nature's Navel| OR (|Sacred Square| AND |Friend Star|) OR |Longview Corridor| OR (|Western Outer Wall| AND |@Ally|) OR |Inner Sanctum| OR (|Heavenly Hall| AND |Friend Circle|) OR (|Extra Planet Alpha| AND ({cavernaRangers()})) OR |Extra Planet Gamma| OR (|Extra Planet Delta| AND |@Ally|)"
     },
     {
       "name": "Punished Bouncy",
@@ -8580,7 +8580,7 @@
       "category": [
         "Enemy Sanity"
       ],
-      "requires": "(|Clash at Castle Dedede| AND |@Ally|) OR |Extra Eclair| OR |Echo's Edge| OR |Sector A| OR |Planet Frostak| OR |Star Lavadom|"
+      "requires": "(|Clash at Castle Dedede| AND |@Ally|) OR |Extra Eclair| OR |Echo's Edge| OR |Sector A| OR |Planet Frostak| OR |Star Lavadom| OR |Extra Planet Gamma|"
     },
     {
       "name": "Punished Big Bouncy",
@@ -8596,7 +8596,7 @@
       "category": [
         "Enemy Sanity"
       ],
-      "requires": "|Extra Eclair| OR |Friendly Field|"
+      "requires": "|Extra Eclair| OR |Friendly Field| OR |Extra Planet Alpha| OR (|Extra Planet Delta| AND |@Ally|)"
     },
     {
       "name": "Punished Nruff",
@@ -8612,7 +8612,7 @@
       "category": [
         "Enemy Sanity"
       ],
-      "requires": "|Clash at Castle Dedede| OR |Friendly Field| OR |Inside Islands| OR (|Echo's Edge| AND |Friend Bridge|) OR (|Sector B| AND |Friend Train| AND ({sectorBRangers()})) OR (|Planet Caverna| AND |Caverna Back Road Pass| AND ({cavernaRangers()})) OR |Blizzno Moon| OR |Star Lavadom|"
+      "requires": "|Clash at Castle Dedede| OR |Friendly Field| OR |Inside Islands| OR (|Echo's Edge| AND |Friend Bridge|) OR (|Sector B| AND |Friend Train| AND ({sectorBRangers()})) OR (|Planet Caverna| AND |Caverna Back Road Pass| AND ({cavernaRangers()})) OR |Blizzno Moon| OR |Star Lavadom| OR |Extra Planet Alpha|"
     },
     {
       "name": "Punished Blipper",
@@ -8628,7 +8628,7 @@
       "category": [
         "Enemy Sanity"
       ],
-      "requires": "|Reef Resort| OR |Inside Islands| OR |Planet Misteen| OR |Mareen Moon|"
+      "requires": "|Reef Resort| OR |Inside Islands| OR |Planet Misteen| OR |Mareen Moon| OR (|Extra Planet Alpha| AND ({sectorBRangers()}))"
     },
     {
       "name": "Punished Squishy",
@@ -8636,7 +8636,7 @@
       "category": [
         "Enemy Sanity"
       ],
-      "requires": "|Reef Resort| OR |Inside Islands| OR |Planet Misteen| OR |Mareen Moon|"
+      "requires": "|Reef Resort| OR |Inside Islands| OR |Planet Misteen| OR |Mareen Moon| OR |Extra Planet Alpha|"
     },
     {
       "name": "Punished Glunk",
@@ -8652,7 +8652,7 @@
       "category": [
         "Enemy Sanity"
       ],
-      "requires": "|Reef Resort| OR |Inside Islands| OR (|Sector B| AND |Friend Train| AND ({sectorBRangers()})) OR |Planet Misteen| OR |Planet Caverna|"
+      "requires": "|Reef Resort| OR |Inside Islands| OR (|Sector B| AND |Friend Train| AND ({sectorBRangers()})) OR |Planet Misteen| OR |Planet Caverna| OR |Extra Planet Alpha|"
     },
     {
       "name": "Punished Jambeliever",
@@ -8660,7 +8660,7 @@
       "category": [
         "Enemy Sanity"
       ],
-      "requires": "|Eastern Wall| OR |Sector A| OR |Longview Corridor| OR (|Western Outer Wall| AND |@Ally|) OR |Sector B| OR |Inner Sanctum| OR |Sector C| OR |Heavenly Hall|"
+      "requires": "|Eastern Wall| OR |Sector A| OR |Longview Corridor| OR (|Western Outer Wall| AND |@Ally|) OR |Sector B| OR |Inner Sanctum| OR |Sector C| OR |Heavenly Hall| OR |Extra Planet Alpha| OR |Extra Planet Beta| OR (|Extra Planet Delta| AND |@Ally|)"
     },
     {
       "name": "Punished Gabon",
@@ -8668,7 +8668,7 @@
       "category": [
         "Enemy Sanity"
       ],
-      "requires": "|Gatehouse Road| OR |Planet Earthfall| OR |Planet Caverna| OR |Star Lavadom|"
+      "requires": "|Gatehouse Road| OR |Planet Earthfall| OR |Planet Caverna| OR |Star Lavadom| OR |Extra Planet Alpha| OR |Extra Planet Gamma|"
     },
     {
       "name": "Punished Propeller",
@@ -8676,7 +8676,7 @@
       "category": [
         "Enemy Sanity"
       ],
-      "requires": "|Reef Resort| OR |Nature's Navel| OR |Duplex Dream| OR |Sacred Square| OR |Sector A| OR (|Sector B| AND |Friend Train|) OR |Sector C| OR |Planet Earthfall| OR (|Grott Moon| AND |Friend Star| AND |@Star Cut| AND |@Star Sizzle|) OR |Planet Frostak| OR |Star Lavadom| OR |Sizzlai Moon|"
+      "requires": "|Reef Resort| OR |Nature's Navel| OR |Duplex Dream| OR |Sacred Square| OR |Sector A| OR (|Sector B| AND |Friend Train|) OR |Sector C| OR |Planet Earthfall| OR (|Grott Moon| AND |Friend Star| AND |@Star Cut| AND |@Star Sizzle|) OR |Planet Frostak| OR |Star Lavadom| OR |Sizzlai Moon| OR (|Extra Planet Delta| AND |@Ally| AND |Friend Star|)"
     },
     {
       "name": "Punished Two Face",
@@ -8684,7 +8684,7 @@
       "category": [
         "Enemy Sanity"
       ],
-      "requires": "|Eastern Wall| OR |Longview Corridor| OR |Western Outer Wall| OR (|Heavenly Hall| AND |Friend Circle| AND |Friend Bridge| AND |Friend Star|) OR |Planet Earthfall| OR |Gabbel Moon| OR |Sizzlai Moon|"
+      "requires": "|Eastern Wall| OR |Longview Corridor| OR |Western Outer Wall| OR (|Heavenly Hall| AND |Friend Circle| AND |Friend Bridge| AND |Friend Star|) OR |Planet Earthfall| OR |Gabbel Moon| OR |Sizzlai Moon| OR |Extra Planet Alpha| OR (|Extra Planet Delta| AND |@Ally|)"
     },
     {
       "name": "Punished Puppet Waddle Dee",
@@ -8692,7 +8692,7 @@
       "category": [
         "Enemy Sanity"
       ],
-      "requires": "|Green Gardens| OR (|Extra Eclair| AND ({ropeCommon()})) OR |Echo's Edge| OR (|Grott Moon| AND |Friend Star| AND |@Star Cut| AND |@Star Sizzle|)"
+      "requires": "|Green Gardens| OR (|Extra Eclair| AND ({ropeCommon()})) OR |Echo's Edge| OR (|Grott Moon| AND |Friend Star| AND |@Star Cut| AND |@Star Sizzle|) OR (|Extra Planet Alpha| AND ({cavernaRangers()}))"
     },
     {
       "name": "Punished Anger Masker",
@@ -8700,7 +8700,7 @@
       "category": [
         "Enemy Sanity"
       ],
-      "requires": "|Friendly Field| OR |Duplex Dream| OR (|Sacred Square| AND |Friend Star| AND |@Star Cold| AND |@Star Cut|) OR |Sector A| OR |Heavenly Hall|"
+      "requires": "|Friendly Field| OR |Duplex Dream| OR (|Sacred Square| AND |Friend Star| AND |@Star Cold| AND |@Star Cut|) OR |Sector A| OR |Heavenly Hall| OR (|Extra Planet Delta| AND |@Ally|)"
     },
     {
       "name": "Punished Shield Guard",
@@ -8708,7 +8708,7 @@
       "category": [
         "Enemy Sanity"
       ],
-      "requires": "|Donut Dome| OR |Nature's Navel| OR (|Sacred Square| AND |Friend Star| AND |@Star Cold| AND |@Star Cut|) OR |Sector A| OR |Heavenly Hall| OR |Planet Earthfall| OR |Planet Frostak| OR |Planet Towara|"
+      "requires": "|Donut Dome| OR |Nature's Navel| OR (|Sacred Square| AND |Friend Star| AND |@Star Cold| AND |@Star Cut|) OR |Sector A| OR |Heavenly Hall| OR |Planet Earthfall| OR |Planet Frostak| OR |Planet Towara| OR (|Extra Planet Delta| AND |@Ally|)"
     },
     {
       "name": "Punished Floaty the Cell Core",
@@ -8716,7 +8716,7 @@
       "category": [
         "Enemy Sanity"
       ],
-      "requires": "|Eastern Wall| OR |Sector A| OR |Longview Corridor| OR |Inner Sanctum| OR |Sector C| OR |Heavenly Hall| OR |Planet Frostak|"
+      "requires": "|Eastern Wall| OR |Sector A| OR |Longview Corridor| OR |Inner Sanctum| OR |Sector C| OR |Heavenly Hall| OR |Planet Frostak| OR |Extra Planet Gamma|"
     },
     {
       "name": "Punished Blade Knight",
@@ -8724,7 +8724,7 @@
       "category": [
         "Enemy Sanity"
       ],
-      "requires": "|Green Gardens| OR |Donut Dome| OR |Fruity Forest| OR |Extra Eclair| OR |Friendly Field| OR |Reef Resort| OR (|Echo's Edge| AND |Friend Bridge|) OR (|Sector B| AND |Friend Train| AND ({sectorBRangers()})) OR |Inner Sanctum| OR (|Heavenly Hall| AND |Friend Circle|) OR |Falluna Moon| OR |Planet Misteen| OR |Mareen Moon| OR |Grott Moon| OR |Planet Frostak|"
+      "requires": "|Green Gardens| OR |Donut Dome| OR |Fruity Forest| OR |Extra Eclair| OR |Friendly Field| OR |Reef Resort| OR (|Echo's Edge| AND |Friend Bridge|) OR (|Sector B| AND |Friend Train| AND ({sectorBRangers()})) OR |Inner Sanctum| OR (|Heavenly Hall| AND |Friend Circle|) OR |Falluna Moon| OR |Planet Misteen| OR |Mareen Moon| OR |Grott Moon| OR |Planet Frostak| OR |Extra Planet Alpha| OR |Extra Planet Gamma|"
     },
     {
       "name": "Punished Poppy Bros. Jr",
@@ -8732,7 +8732,7 @@
       "category": [
         "Enemy Sanity"
       ],
-      "requires": "(|Green Gardens| AND |@Ally|) OR |Donut Dome| OR |Fruity Forest| OR |Friendly Field| OR |Inside Islands| OR |Sacred Square| OR |Inner Sanctum| OR |Heavenly Hall| OR |Planet Earthfall| OR |Blizzno Moon| OR |Star Lavadom|"
+      "requires": "(|Green Gardens| AND |@Ally|) OR |Donut Dome| OR |Fruity Forest| OR |Friendly Field| OR |Inside Islands| OR |Sacred Square| OR |Inner Sanctum| OR |Heavenly Hall| OR |Planet Earthfall| OR |Blizzno Moon| OR |Star Lavadom| OR (|Extra Planet Delta| AND |@Ally| AND |Friend Star|)"
     },
     {
       "name": "Punished Sir Kibble",
@@ -8748,7 +8748,7 @@
       "category": [
         "Enemy Sanity"
       ],
-      "requires": "|Donut Dome| OR |Nature's Navel| OR |Sacred Square| OR |Longview Corridor| OR (|Sector B| AND |Friend Train|) OR |Sector C| OR |Falluna Moon| OR |Star Lavadom|"
+      "requires": "|Donut Dome| OR |Nature's Navel| OR |Sacred Square| OR |Longview Corridor| OR (|Sector B| AND |Friend Train|) OR |Sector C| OR |Falluna Moon| OR |Star Lavadom| OR (|Extra Planet Delta| AND |@Ally| AND |Friend Star|)"
     },
     {
       "name": "Punished Wester",
@@ -8756,7 +8756,7 @@
       "category": [
         "Enemy Sanity"
       ],
-      "requires": "(|Honey Hill| AND |@Ally|) OR |Fruity Forest| OR |Inside Islands| OR |Duplex Dream| OR |Sacred Square| OR |Gatehouse Road| OR |Eastern Wall| OR |Western Outer Wall| OR |Planet Earthfall| OR |Gabbel Moon|"
+      "requires": "(|Honey Hill| AND |@Ally|) OR |Fruity Forest| OR |Inside Islands| OR |Duplex Dream| OR |Sacred Square| OR |Gatehouse Road| OR |Eastern Wall| OR |Western Outer Wall| OR |Planet Earthfall| OR |Gabbel Moon| OR (|Extra Planet Delta| AND |@Ally|)"
     },
     {
       "name": "Punished Bio Spark",
@@ -8764,7 +8764,7 @@
       "category": [
         "Enemy Sanity"
       ],
-      "requires": "|Extra Eclair| OR |Nature's Navel| OR |Duplex Dream| OR |Heavenly Hall| OR |Planet Misteen| OR |Mareen Moon| OR (|Planet Caverna| AND |Caverna Back Road Pass|) OR (|Grott Moon| AND |Friend Star| AND |@Star Cut| AND |@Star Sizzle|) OR |Planet Frostak|"
+      "requires": "|Extra Eclair| OR |Nature's Navel| OR |Duplex Dream| OR |Heavenly Hall| OR |Planet Misteen| OR |Mareen Moon| OR (|Planet Caverna| AND |Caverna Back Road Pass|) OR (|Grott Moon| AND |Friend Star| AND |@Star Cut| AND |@Star Sizzle|) OR |Planet Frostak| OR |Extra Planet Alpha| OR |Extra Planet Gamma|"
     },
     {
       "name": "Punished Gim",
@@ -8772,7 +8772,7 @@
       "category": [
         "Enemy Sanity"
       ],
-      "requires": "|Honey Hill| OR |Fruity Forest| OR |Echo's Edge| OR |Gatehouse Road| OR |Eastern Wall| OR |Sector C| OR |Falluna Moon| OR |Planet Misteen| OR (|Planet Caverna| AND |Caverna Back Road Pass|) OR |Planet Towara|"
+      "requires": "|Honey Hill| OR |Fruity Forest| OR |Echo's Edge| OR |Gatehouse Road| OR |Eastern Wall| OR |Sector C| OR |Falluna Moon| OR |Planet Misteen| OR (|Planet Caverna| AND |Caverna Back Road Pass|) OR |Planet Towara| OR |Extra Planet Beta| OR |Extra Planet Gamma| OR |Extra Planet Delta|"
     },
     {
       "name": "Punished Jammer Jab",
@@ -8780,7 +8780,7 @@
       "category": [
         "Enemy Sanity"
       ],
-      "requires": "|Eastern Wall| OR |Sector A| OR |Longview Corridor| OR |Western Outer Wall| OR |Sector B| OR |Sector C| OR |Heavenly Hall| OR |Planet Earthfall| OR |Falluna Moon| OR |Mareen Moon| OR (|Planet Caverna| AND |Caverna Back Road Pass|) OR |Planet Towara| OR |Star Lavadom|"
+      "requires": "|Eastern Wall| OR |Sector A| OR |Longview Corridor| OR |Western Outer Wall| OR |Sector B| OR |Sector C| OR |Heavenly Hall| OR |Planet Earthfall| OR |Falluna Moon| OR |Mareen Moon| OR (|Planet Caverna| AND |Caverna Back Road Pass|) OR |Planet Towara| OR |Star Lavadom| OR |Extra Planet Gamma| OR (|Extra Planet Delta| AND |@Ally|)"
     },
     {
       "name": "Punished Burning Leo",
@@ -8788,7 +8788,7 @@
       "category": [
         "Enemy Sanity"
       ],
-      "requires": "(|Green Gardens| AND |@Ally|) OR |Honey Hill| OR |Fruity Forest| OR (|Clash at Castle Dedede| AND |@Ally|) OR |Extra Eclair| OR |Reef Resort| OR |Echo's Edge| OR |Duplex Dream| OR (|Sacred Square| AND |Friend Star|) OR |Sector A| OR |Longview Corridor| OR |Heavenly Hall| OR |Falluna Moon| OR |Grott Moon| OR |Planet Frostak| OR |Planet Towara|"
+      "requires": "(|Green Gardens| AND |@Ally|) OR |Honey Hill| OR |Fruity Forest| OR (|Clash at Castle Dedede| AND |@Ally|) OR |Extra Eclair| OR |Reef Resort| OR |Echo's Edge| OR |Duplex Dream| OR (|Sacred Square| AND |Friend Star|) OR |Sector A| OR |Longview Corridor| OR |Heavenly Hall| OR |Falluna Moon| OR |Grott Moon| OR |Planet Frostak| OR |Planet Towara| OR (|Extra Planet Delta| AND |@Ally|)"
     },
     {
       "name": "Punished Chilly",
@@ -8796,7 +8796,7 @@
       "category": [
         "Enemy Sanity"
       ],
-      "requires": "(|Green Gardens| AND |@Ally|) OR |Donut Dome| OR |Fruity Forest| OR (|Echo's Edge| AND |Friend Bridge|) OR |Nature's Navel| OR (|Sacred Square| AND |Friend Star|) OR |Gatehouse Road| OR |Sector A| OR |Inner Sanctum| OR (|Heavenly Hall| AND |Friend Circle|) OR |Falluna Moon| OR (|Grott Moon| AND |Friend Star| AND |@Star Cut| AND |@Star Sizzle|) OR |Planet Frostak| OR |Blizzno Moon| OR |Planet Towara| OR |Gabbel Moon|"
+      "requires": "(|Green Gardens| AND |@Ally|) OR |Donut Dome| OR |Fruity Forest| OR (|Echo's Edge| AND |Friend Bridge|) OR |Nature's Navel| OR (|Sacred Square| AND |Friend Star|) OR |Gatehouse Road| OR |Sector A| OR |Inner Sanctum| OR (|Heavenly Hall| AND |Friend Circle|) OR |Falluna Moon| OR (|Grott Moon| AND |Friend Star| AND |@Star Cut| AND |@Star Sizzle|) OR |Planet Frostak| OR |Blizzno Moon| OR |Planet Towara| OR |Gabbel Moon| OR |Extra Planet Gamma| OR (|Extra Planet Delta| AND |@Ally| AND |Friend Star|)"
     },
     {
       "name": "Punished Waddle Doo",
@@ -8804,7 +8804,7 @@
       "category": [
         "Enemy Sanity"
       ],
-      "requires": "(|Green Gardens| AND |@Ally|) OR (|Fruity Forest| AND |Trip Ticket No. 86|) OR |Clash at Castle Dedede| OR |Echo's Edge| OR |Duplex Dream| OR (|Sacred Square| AND |Friend Star|) OR |Gatehouse Road| OR |Eastern Wall| OR |Sector C| OR |Heavenly Hall| OR |Falluna Moon| OR |Planet Misteen| OR |Mareen Moon| OR |Gabbel Moon|"
+      "requires": "(|Green Gardens| AND |@Ally|) OR (|Fruity Forest| AND |Trip Ticket No. 86|) OR |Clash at Castle Dedede| OR |Echo's Edge| OR |Duplex Dream| OR (|Sacred Square| AND |Friend Star|) OR |Gatehouse Road| OR |Eastern Wall| OR |Sector C| OR |Heavenly Hall| OR |Falluna Moon| OR |Planet Misteen| OR |Mareen Moon| OR |Gabbel Moon| OR |Extra Planet Alpha|"
     },
     {
       "name": "Punished Plugg",
@@ -8812,7 +8812,7 @@
       "category": [
         "Enemy Sanity"
       ],
-      "requires": "|Clash at Castle Dedede| OR (|Reef Resort| AND |@Ally|) OR |Inside Islands| OR (|Sacred Square| AND |Friend Star| AND |@Star Cold| AND |@Star Cut|) OR |Eastern Wall| OR |Longview Corridor| OR (|Sector B| AND |Friend Train|) OR |Inner Sanctum| OR |Sector C| OR (|Heavenly Hall| AND |Friend Circle|) OR |Planet Misteen| OR |Planet Caverna|"
+      "requires": "|Clash at Castle Dedede| OR (|Reef Resort| AND |@Ally|) OR |Inside Islands| OR (|Sacred Square| AND |Friend Star| AND |@Star Cold| AND |@Star Cut|) OR |Eastern Wall| OR |Longview Corridor| OR (|Sector B| AND |Friend Train|) OR |Inner Sanctum| OR |Sector C| OR (|Heavenly Hall| AND |Friend Circle|) OR |Planet Misteen| OR |Planet Caverna| OR (|Extra Planet Delta| AND |@Ally|)"
     },
     {
       "name": "Punished Driblee",
@@ -8820,7 +8820,7 @@
       "category": [
         "Enemy Sanity"
       ],
-      "requires": "|Donut Dome| OR (|Clash at Castle Dedede| AND |@Ally|) OR |Extra Eclair| OR |Reef Resort| OR |Inside Islands| OR |Nature's Navel| OR (|Sacred Square| AND |Friend Star| AND |@Star Cold| AND |@Star Cut|) OR |Sector A| OR |Sector C| OR |Heavenly Hall| OR |Falluna Moon| OR |Mareen Moon| OR |Star Lavadom|"
+      "requires": "|Donut Dome| OR (|Clash at Castle Dedede| AND |@Ally|) OR |Extra Eclair| OR |Reef Resort| OR |Inside Islands| OR |Nature's Navel| OR (|Sacred Square| AND |Friend Star| AND |@Star Cold| AND |@Star Cut|) OR |Sector A| OR |Sector C| OR |Heavenly Hall| OR |Falluna Moon| OR |Mareen Moon| OR |Star Lavadom| OR |Extra Planet Gamma| OR (|Extra Planet Delta| AND |@Ally|)"
     },
     {
       "name": "Punished NESP",
@@ -8828,7 +8828,7 @@
       "category": [
         "Enemy Sanity"
       ],
-      "requires": "|Gatehouse Road| OR |Longview Corridor| OR |Sector C| OR |Planet Misteen| OR |Blizzno Moon| OR |Sizzlai Moon|"
+      "requires": "|Gatehouse Road| OR |Longview Corridor| OR |Sector C| OR |Planet Misteen| OR |Blizzno Moon| OR |Sizzlai Moon| OR (|Extra Planet Beta| AND (|@Side Stake| OR ({geoCurling()}))) OR |Extra Planet Gamma|"
     },
     {
       "name": "Punished Birdon",
@@ -8836,7 +8836,7 @@
       "category": [
         "Enemy Sanity"
       ],
-      "requires": "|Nature's Navel| OR (|Sacred Square| AND |Friend Star| AND |@Star Cold| AND |@Star Cut|) OR |Sector A| OR |Western Outer Wall| OR (|Planet Earthfall| AND ({throwBlockCommon()})) OR |Planet Frostak| OR |Gabbel Moon| OR |Sizzlai Moon|"
+      "requires": "|Nature's Navel| OR (|Sacred Square| AND |Friend Star| AND |@Star Cold| AND |@Star Cut|) OR |Sector A| OR |Western Outer Wall| OR (|Planet Earthfall| AND ({throwBlockCommon()})) OR |Planet Frostak| OR |Gabbel Moon| OR |Sizzlai Moon| OR |Extra Planet Alpha| OR |Extra Planet Gamma|"
     },
     {
       "name": "Punished Broom Hatter",
@@ -8844,7 +8844,7 @@
       "category": [
         "Enemy Sanity"
       ],
-      "requires": "(|Fruity Forest| AND |Trip Ticket No. 86|) OR |Friendly Field| OR |Echo's Edge| OR |Nature's Navel| OR |Duplex Dream| OR |Sector B| OR |Planet Earthfall| OR |Star Lavadom|"
+      "requires": "(|Fruity Forest| AND |Trip Ticket No. 86|) OR |Friendly Field| OR |Echo's Edge| OR |Nature's Navel| OR |Duplex Dream| OR |Sector B| OR |Planet Earthfall| OR |Star Lavadom| OR |Extra Planet Alpha| OR |Extra Planet Beta| OR |Extra Planet Delta|"
     },
     {
       "name": "Punished Knuckle Joe",
@@ -8868,7 +8868,7 @@
       "category": [
         "Enemy Sanity"
       ],
-      "requires": "|Inside Islands| OR (|Echo's Edge| AND |Friend Bridge|) OR |Gatehouse Road| OR |Inner Sanctum| OR (|Heavenly Hall| AND |Friend Circle|) OR |Falluna Moon| OR (|Planet Caverna| AND |Caverna Back Road Pass|) OR |Planet Frostak| OR |Gabbel Moon| OR |Star Lavadom|"
+      "requires": "|Inside Islands| OR (|Echo's Edge| AND |Friend Bridge|) OR |Gatehouse Road| OR |Inner Sanctum| OR (|Heavenly Hall| AND |Friend Circle|) OR |Falluna Moon| OR (|Planet Caverna| AND |Caverna Back Road Pass|) OR |Planet Frostak| OR |Gabbel Moon| OR |Star Lavadom| OR |Extra Planet Beta| OR |Extra Planet Gamma| OR (|Extra Planet Delta| AND |@Ally| AND |Friend Star|)"
     },
     {
       "name": "Punished Parasol Waddle Dee",
@@ -8876,7 +8876,7 @@
       "category": [
         "Enemy Sanity"
       ],
-      "requires": "|Fruity Forest| OR |Extra Eclair| OR |Reef Resort| OR (|Sector B| AND |Friend Train|) OR |Planet Earthfall| OR |Mareen Moon| OR |Planet Frostak| OR |Blizzno Moon| OR |Planet Towara| OR |Gabbel Moon| OR |Star Lavadom|"
+      "requires": "|Fruity Forest| OR |Extra Eclair| OR |Reef Resort| OR (|Sector B| AND |Friend Train|) OR |Planet Earthfall| OR |Mareen Moon| OR |Planet Frostak| OR |Blizzno Moon| OR |Planet Towara| OR |Gabbel Moon| OR |Star Lavadom| OR |Extra Planet Beta|"
     },
     {
       "name": "Punished Noddy",
@@ -8884,7 +8884,7 @@
       "category": [
         "Enemy Sanity"
       ],
-      "requires": "(|Clash at Castle Dedede| AND |@Ally|) OR |Friendly Field| OR |Inside Islands| OR |Echo's Edge| OR (|Sector B| AND |Friend Train| AND ({sectorBRangers()})) OR |Falluna Moon| OR (|Planet Caverna| AND ({cavernaRangers()}))"
+      "requires": "(|Clash at Castle Dedede| AND |@Ally|) OR |Friendly Field| OR |Inside Islands| OR |Echo's Edge| OR (|Sector B| AND |Friend Train| AND ({sectorBRangers()})) OR |Falluna Moon| OR (|Planet Caverna| AND ({cavernaRangers()})) OR |Extra Planet Alpha|"
     },
     {
       "name": "Punished Bomber",
@@ -8892,7 +8892,7 @@
       "category": [
         "Enemy Sanity"
       ],
-      "requires": "|Inside Islands| OR |Western Outer Wall| OR |Falluna Moon| OR (|Planet Caverna| AND |Caverna Back Road Pass|)"
+      "requires": "|Inside Islands| OR |Western Outer Wall| OR |Falluna Moon| OR (|Planet Caverna| AND |Caverna Back Road Pass|) OR |Extra Planet Alpha| OR (|Extra Planet Delta| AND |@Ally|)"
     },
     {
       "name": "Punished Walky",
@@ -8900,7 +8900,7 @@
       "category": [
         "Enemy Sanity"
       ],
-      "requires": "(|Echo's Edge| AND (|@Sizzle| OR |@Screen Clear|)) OR |Gatehouse Road| OR (|Heavenly Hall| AND |Friend Circle|) OR |Gabbel Moon|"
+      "requires": "(|Echo's Edge| AND (|@Sizzle| OR |@Screen Clear|)) OR |Gatehouse Road| OR (|Heavenly Hall| AND |Friend Circle|) OR |Gabbel Moon| OR |Extra Planet Alpha|"
     },
     {
       "name": "Punished Tootlebam",
@@ -8908,7 +8908,7 @@
       "category": [
         "Enemy Sanity"
       ],
-      "requires": "|Donut Dome| OR (|Clash at Castle Dedede| AND |@Ally|) OR (|Duplex Dream| AND (|@Sizzle| OR |Cook|)) OR (|Planet Caverna| AND |Caverna Back Road Pass|) OR |Planet Frostak|"
+      "requires": "|Donut Dome| OR (|Clash at Castle Dedede| AND |@Ally|) OR (|Duplex Dream| AND (|@Sizzle| OR |Cook|)) OR (|Planet Caverna| AND |Caverna Back Road Pass|) OR |Planet Frostak| OR |Extra Planet Gamma| OR (|Extra Planet Delta| AND |@Ally| AND |Friend Star|)"
     },
     {
       "name": "Punished Mr. Frosty",
@@ -8924,7 +8924,7 @@
       "category": [
         "Enemy Sanity"
       ],
-      "requires": "(|Echo's Edge| AND |Friend Bridge|) OR |Planet Caverna| OR |Planet Towara|"
+      "requires": "(|Echo's Edge| AND |Friend Bridge|) OR |Planet Caverna| OR |Planet Towara| OR (|Extra Planet Delta| AND |@Ally|)"
     },
     {
       "name": "Punished Bonkers",
@@ -8932,7 +8932,7 @@
       "category": [
         "Enemy Sanity"
       ],
-      "requires": "|Extra Eclair| OR |Echo's Edge|"
+      "requires": "|Extra Eclair| OR |Echo's Edge| OR (|Extra Planet Delta| AND |@Ally| AND |Friend Star|)"
     },
     {
       "name": "Punished Far-Flung Bonkers",
@@ -8940,7 +8940,7 @@
       "category": [
         "Enemy Sanity"
       ],
-      "requires": "(|Clash at Castle Dedede| AND |@Ally|) OR |Planet Misteen| OR |Planet Caverna|"
+      "requires": "(|Clash at Castle Dedede| AND |@Ally|) OR |Planet Misteen| OR |Planet Caverna| OR |Extra Planet Beta| OR (|Extra Planet Delta| AND |@Ally| AND |Friend Star|)"
     },
     {
       "name": "Punished Chef Kawasaki",
@@ -8948,7 +8948,7 @@
       "category": [
         "Enemy Sanity"
       ],
-      "requires": "(|Reef Resort| AND |@Ally|) OR |Duplex Dream| OR (|Sector B| AND |Friend Train|)"
+      "requires": "(|Reef Resort| AND |@Ally|) OR |Duplex Dream| OR (|Sector B| AND |Friend Train|) OR (|Extra Planet Delta| AND |@Ally|)"
     },
     {
       "name": "Punished Far-Flung Chef Kawasaki",
@@ -8956,7 +8956,7 @@
       "category": [
         "Enemy Sanity"
       ],
-      "requires": "|Planet Caverna| OR |Star Lavadom|"
+      "requires": "|Planet Caverna| OR |Star Lavadom| OR |Extra Planet Alpha| OR (|Extra Planet Delta| AND |@Ally|)"
     },
     {
       "name": "Punished Bugzzy",
@@ -8964,7 +8964,7 @@
       "category": [
         "Enemy Sanity"
       ],
-      "requires": "|Clash at Castle Dedede| OR |Inside Islands| OR |Eastern Wall|"
+      "requires": "|Clash at Castle Dedede| OR |Inside Islands| OR |Eastern Wall| OR (|Extra Planet Delta| AND |@Ally| AND |Friend Star|)"
     },
     {
       "name": "Punished Far-Flung Bugzzy",
@@ -8972,7 +8972,7 @@
       "category": [
         "Enemy Sanity"
       ],
-      "requires": "|Planet Earthfall| OR |Planet Caverna|"
+      "requires": "|Planet Earthfall| OR |Planet Caverna| OR |Extra Planet Gamma| OR (|Extra Planet Delta| AND |@Ally| AND |Friend Star|)"
     },
     {
       "name": "Punished Vividria",
@@ -8980,7 +8980,7 @@
       "category": [
         "Enemy Sanity"
       ],
-      "requires": "|Extra Eclair| OR |Duplex Dream| OR |Western Outer Wall| OR |Sector C|"
+      "requires": "|Extra Eclair| OR |Duplex Dream| OR |Western Outer Wall| OR |Sector C| OR (|Extra Planet Delta| AND |@Ally| AND |Friend Star|)"
     },
     {
       "name": "Punished Far-Flung Vividria",
@@ -8988,7 +8988,7 @@
       "category": [
         "Enemy Sanity"
       ],
-      "requires": "|Planet Earthfall| OR |Planet Caverna|"
+      "requires": "|Planet Earthfall| OR |Planet Caverna| OR |Extra Planet Gamma| OR (|Extra Planet Delta| AND |@Ally| AND |Friend Star|)"
     },
     {
       "name": "Punished Whispy Woods",
@@ -9308,7 +9308,7 @@
       "category": [
         "Gourmet Sanity"
       ],
-      "requires": "|Sacred Square| OR |Gatehouse Road| OR (|Sector B| AND |Friend Train|) OR (|Grott Moon| AND |Friend Star| AND |@Star Cut|)"
+      "requires": "|Sacred Square| OR |Gatehouse Road| OR (|Sector B| AND |Friend Train|) OR (|Grott Moon| AND |Friend Star| AND |@Star Cut|) OR (|Extra Planet Delta| AND |@Ally| AND |Friend Star|)"
     },
     {
       "name": "Banana Bunch",
@@ -9316,7 +9316,7 @@
       "category": [
         "Gourmet Sanity"
       ],
-      "requires": "|Green Gardens| AND |@Ally| AND (|@Cut| OR (|@Bluster| AND |Marx|) OR (|@Blizzard| AND |Water|)) OR |Fruity Forest| OR (|Clash at Castle Dedede| AND |@Ally|) OR |Inside Islands| OR (|Falluna Moon| AND |@Cold|) OR |Planet Misteen|"
+      "requires": "|Green Gardens| AND |@Ally| AND (|@Cut| OR (|@Bluster| AND |Marx|) OR (|@Blizzard| AND |Water|)) OR |Fruity Forest| OR (|Clash at Castle Dedede| AND |@Ally|) OR |Inside Islands| OR (|Falluna Moon| AND |@Cold|) OR |Planet Misteen| OR (|Extra Planet Beta| AND |@Ally|) OR (|Extra Planet Delta| AND |@Ally| AND |Friend Star|)"
     },
     {
       "name": "Carrot",
@@ -9324,7 +9324,7 @@
       "category": [
         "Gourmet Sanity"
       ],
-      "requires": "(|Honey Hill| AND (({tallGrassCommon()}) OR |Artist|) OR |Friendly Field| OR |Planet Earthfall| OR |Planet Caverna|"
+      "requires": "(|Honey Hill| AND (({tallGrassCommon()}) OR |Artist|) OR |Friendly Field| OR |Planet Earthfall| OR |Planet Caverna| OR (|Extra Planet Gamma| AND ({burningChain()})) OR (|Extra Planet Delta| AND |@Ally| AND |Friend Star|)"
     },
     {
       "name": "Cheeseburger",
@@ -9332,7 +9332,7 @@
       "category": [
         "Gourmet Sanity"
       ],
-      "requires": "|Donut Dome| AND (|@Cold| OR |@Side Stake|) OR |Nature's Navel| OR |Star Lavadom|"
+      "requires": "|Donut Dome| AND (|@Cold| OR |@Side Stake|) OR |Nature's Navel| OR |Star Lavadom| OR (|Extra Planet Delta| AND |@Ally|)"
     },
     {
       "name": "Cherries",
@@ -9340,7 +9340,7 @@
       "category": [
         "Gourmet Sanity"
       ],
-      "requires": "(|Green Gardens| AND (({tallGrassCommon()}) OR |Artist|)) OR |Donut Dome| OR |Fruity Forest| OR (|Clash at Castle Dedede| AND |@Ally|) OR |Reef Resort| OR (|Sacred Square| AND |Friend Star|) OR (|Planet Earthfall| AND ({leafPile()})) OR (|Falluna Moon| AND |@Cold|)"
+      "requires": "(|Green Gardens| AND (({tallGrassCommon()}) OR |Artist|)) OR |Donut Dome| OR |Fruity Forest| OR (|Clash at Castle Dedede| AND |@Ally|) OR |Reef Resort| OR (|Sacred Square| AND |Friend Star|) OR (|Planet Earthfall| AND ({leafPile()})) OR (|Falluna Moon| AND |@Cold|) OR (|Extra Planet Delta| AND |@Ally|)"
     },
     {
       "name": "Coffee",
@@ -9348,7 +9348,7 @@
       "category": [
         "Gourmet Sanity"
       ],
-      "requires": "(|Echo's Edge| AND (|@Sizzle| OR |Cook|) AND |@Stake|) OR (|Eastern Wall| AND ({throwBlockCommon()})) OR (|Longview Corridor| AND (|@Sizzle| OR |Cook|)) OR (|Heavenly Hall| AND |Friend Circle| AND |Friend Bridge| AND |Friend Star|) OR (|Grott Moon| AND |Friend Star| AND |@Star Cut|) OR (|Blizzno Moon| AND (|@Sizzle| OR |Cook|))"
+      "requires": "(|Echo's Edge| AND (|@Sizzle| OR |Cook|) AND |@Stake|) OR (|Eastern Wall| AND ({throwBlockCommon()})) OR (|Longview Corridor| AND (|@Sizzle| OR |Cook|)) OR (|Heavenly Hall| AND |Friend Circle| AND |Friend Bridge| AND |Friend Star|) OR (|Grott Moon| AND |Friend Star| AND |@Star Cut|) OR (|Blizzno Moon| AND (|@Sizzle| OR |Cook|)) OR (|Extra Planet Delta| AND |@Ally|)"
     },
     {
       "name": "Corn on the Cob",
@@ -9356,7 +9356,7 @@
       "category": [
         "Gourmet Sanity"
       ],
-      "requires": "|Donut Dome| OR (|Honey Hill| AND |@Ally|) OR |Inside Islands| OR |Planet Caverna|"
+      "requires": "|Donut Dome| OR (|Honey Hill| AND |@Ally|) OR |Inside Islands| OR |Planet Caverna| OR (|Extra Planet Delta| AND |@Ally| AND |Friend Star|)"
     },
     {
       "name": "Energy Drink",
@@ -9364,7 +9364,7 @@
       "category": [
         "Gourmet Sanity"
       ],
-      "requires": "(|Honey Hill| AND (({tallGrassCommon()}) OR |Artist|) OR |Fruity Forest| OR (|Friendly Field| AND |@Bluster|) OR (|Nature's Navel| AND ({burningChain()})) OR (|Duplex Dream| AND (|@Sizzle| OR |Cook|)) OR (|Sacred Square| AND |Friend Star|) OR (|Western Outer Wall| AND |@Paint|) OR (|Sector B| AND |Friend Train|) OR |Sector C| OR (|Heavenly Hall| AND |Friend Circle| AND |Friend Bridge| AND |Friend Star|) OR |Falluna Moon| OR |Mareen Moon| OR |Blizzno Moon| OR |Planet Towara| OR |Gabbel Moon| OR |Star Lavadom| OR |Sizzlai Moon|"
+      "requires": "(|Honey Hill| AND (({tallGrassCommon()}) OR |Artist|) OR |Fruity Forest| OR (|Friendly Field| AND |@Bluster|) OR (|Nature's Navel| AND ({burningChain()})) OR (|Duplex Dream| AND (|@Sizzle| OR |Cook|)) OR (|Sacred Square| AND |Friend Star|) OR (|Western Outer Wall| AND |@Paint|) OR (|Sector B| AND |Friend Train|) OR |Sector C| OR (|Heavenly Hall| AND |Friend Circle| AND |Friend Bridge| AND |Friend Star|) OR |Falluna Moon| OR |Mareen Moon| OR |Blizzno Moon| OR |Planet Towara| OR |Gabbel Moon| OR |Star Lavadom| OR |Sizzlai Moon| OR |Extra Planet Gamma| OR (|Extra Planet Delta| AND (|@Zap| AND (((|@Long| OR |Meta Knight|) AND |@Sizzle|) OR |Daroach| OR |Cook|))) OR (|Extra Planet Delta| AND |@Ally| AND |Friend Star|)"
     },
     {
       "name": "Flan",
@@ -9372,7 +9372,7 @@
       "category": [
         "Gourmet Sanity"
       ],
-      "requires": "|Extra Eclair| OR |Echo's Edge| OR (|Duplex Dream| AND (|@Sizzle| OR |Cook|)) OR |Sector A| OR |Sector C| OR (|Heavenly Hall| AND |Friend Circle| AND |Friend Bridge| AND |Friend Star|) OR |Planet Earthfall|"
+      "requires": "|Extra Eclair| OR |Echo's Edge| OR (|Duplex Dream| AND (|@Sizzle| OR |Cook|)) OR |Sector A| OR |Sector C| OR (|Heavenly Hall| AND |Friend Circle| AND |Friend Bridge| AND |Friend Star|) OR |Planet Earthfall| OR (|Extra Planet Delta| AND |@Ally| AND |Friend Star|)"
     },
     {
       "name": "Fried Eggs",
@@ -9380,7 +9380,7 @@
       "category": [
         "Gourmet Sanity"
       ],
-      "requires": "(|Sacred Square| AND |Friend Star| AND |@Star Cold|) OR |Gatehouse Road| OR (|Grott Moon| AND |Friend Star| AND |@Star Cut|) OR (|Planet Frostak| AND ({notBlusterCutter()}))"
+      "requires": "(|Sacred Square| AND |Friend Star| AND |@Star Cold|) OR |Gatehouse Road| OR (|Grott Moon| AND |Friend Star| AND |@Star Cut|) OR (|Planet Frostak| AND ({notBlusterCutter()})) OR (|Extra Planet Delta| AND |@Ally| AND |Friend Star|)"
     },
     {
       "name": "Green Pepper",
@@ -9388,7 +9388,7 @@
       "category": [
         "Gourmet Sanity"
       ],
-      "requires": "(|Honey Hill| AND |@Ally|) OR (|Friendly Field| AND |Friend Circle|) OR |Inside Islands| OR |Planet Caverna| OR (|Grott Moon| AND |Friend Star| AND |@Star Cut|)"
+      "requires": "(|Honey Hill| AND |@Ally|) OR (|Friendly Field| AND |Friend Circle|) OR |Inside Islands| OR |Planet Caverna| OR (|Grott Moon| AND |Friend Star| AND |@Star Cut|) OR (|Extra Planet Delta| AND |@Ally| AND |Friend Star|)"
     },
     {
       "name": "Green Punpkin",
@@ -9396,7 +9396,7 @@
       "category": [
         "Gourmet Sanity"
       ],
-      "requires": "(|Honey Hill| AND (({tallGrassCommon()}) OR |Artist|) OR (|Friendly Field| AND (|@Sizzle| OR |@Bluster|)) OR (|Sacred Square| AND |Friend Star|) OR (|Planet Earthfall| AND ({leafPile()}))"
+      "requires": "(|Honey Hill| AND (({tallGrassCommon()}) OR |Artist|) OR (|Friendly Field| AND (|@Sizzle| OR |@Bluster|)) OR (|Sacred Square| AND |Friend Star|) OR (|Planet Earthfall| AND ({leafPile()})) OR (|Extra Planet Alpha| AND ({tallGrassCommon()})) OR (|Extra Planet Delta| AND |@Ally| AND |Friend Star|)"
     },
     {
       "name": "Hot Dog",
@@ -9404,7 +9404,7 @@
       "category": [
         "Gourmet Sanity"
       ],
-      "requires": "|Donut Dome| AND (|@Cold| OR |@Side Stake|) OR |Nature's Navel| OR (|Planet Frostak| AND ({notBlusterCutter()}))"
+      "requires": "|Donut Dome| AND (|@Cold| OR |@Side Stake|) OR |Nature's Navel| OR (|Planet Frostak| AND ({notBlusterCutter()})) OR (|Extra Planet Delta| AND |@Ally| AND |Friend Star|)"
     },
     {
       "name": "Ice Cream Bar",
@@ -9412,7 +9412,7 @@
       "category": [
         "Gourmet Sanity"
       ],
-      "requires": "(|Donut Dome| AND ({geoCurling()}) OR (({throwBlockCommon()}) AND |@Side Stake|)) OR |Extra Eclair| OR |Echo's Edge| OR (|Planet Towara| AND ({tallGrassCommon()}))"
+      "requires": "(|Donut Dome| AND ({geoCurling()}) OR (({throwBlockCommon()}) AND |@Side Stake|)) OR |Extra Eclair| OR |Echo's Edge| OR (|Planet Towara| AND ({tallGrassCommon()})) OR (|Extra Planet Delta| AND |@Ally| AND |Friend Star|)"
     },
     {
       "name": "Macaron",
@@ -9420,7 +9420,7 @@
       "category": [
         "Gourmet Sanity"
       ],
-      "requires": "(|Green Gardens| AND |@Ally|) OR |Extra Eclair| OR |Eastern Wall| OR |Sector A| OR |Longview Corridor| OR (|Grott Moon| AND |Friend Star| AND |@Star Cut| AND |@Star Sizzle|)"
+      "requires": "(|Green Gardens| AND |@Ally|) OR |Extra Eclair| OR |Eastern Wall| OR |Sector A| OR |Longview Corridor| OR (|Grott Moon| AND |Friend Star| AND |@Star Cut| AND |@Star Sizzle|) OR |Extra Planet Gamma| OR (|Extra Planet Delta| AND |@Ally| AND |Friend Star|)"
     },
     {
       "name": "Maxim Tomato",
@@ -9428,7 +9428,7 @@
       "category": [
         "Gourmet Sanity"
       ],
-      "requires": "(|Green Gardens| AND |@Ally|) OR (|Fruity Forest| AND |Trip Ticket No. 86|) OR (|Clash at Castle Dedede| AND |@Ally|) OR (|Friendly Field| AND |Friend Circle|) OR (|Echo's Edge| AND |Friend Bridge|) OR |Nature's Navel| OR (|Heavenly Hall| AND |Friend Circle|) OR |Planet Earthfall| OR (|Planet Caverna| AND ({throwBlockCommon()}) AND |@Stake| AND |@Paint|)"
+      "requires": "(|Green Gardens| AND |@Ally|) OR (|Fruity Forest| AND |Trip Ticket No. 86|) OR (|Clash at Castle Dedede| AND |@Ally|) OR (|Friendly Field| AND |Friend Circle|) OR (|Echo's Edge| AND |Friend Bridge|) OR |Nature's Navel| OR (|Heavenly Hall| AND |Friend Circle|) OR |Planet Earthfall| OR (|Planet Caverna| AND ({throwBlockCommon()}) AND |@Stake| AND |@Paint|) OR |Extra Planet Gamma| OR (|Extra Planet Delta| AND |@Ally| AND |Friend Star|)"
     },
     {
       "name": "Melon",
@@ -9436,7 +9436,7 @@
       "category": [
         "Gourmet Sanity"
       ],
-      "requires": "|Green Gardens| AND |@Ally| AND (|@Cut| OR (|@Bluster| AND |Marx|) OR (|@Blizzard| AND |Water|)) OR |Fruity Forest| OR (|Clash at Castle Dedede| AND (({throwBlockClean()}) OR |@Cold|)) OR |Inside Islands| OR |Duplex Dream| OR |Planet Earthfall| OR |Planet Misteen|"
+      "requires": "|Green Gardens| AND |@Ally| AND (|@Cut| OR (|@Bluster| AND |Marx|) OR (|@Blizzard| AND |Water|)) OR |Fruity Forest| OR (|Clash at Castle Dedede| AND (({throwBlockClean()}) OR |@Cold|)) OR |Inside Islands| OR |Duplex Dream| OR |Planet Earthfall| OR |Planet Misteen| OR (|Extra Planet Delta| AND |@Ally|)"
     },
     {
       "name": "Melon Cream Soda",
@@ -9444,7 +9444,7 @@
       "category": [
         "Gourmet Sanity"
       ],
-      "requires": "|Gatehouse Road| OR |Sector A| OR (|Longview Corridor| AND (|@Sizzle| OR |Cook|)) OR (|Blizzno Moon| AND (|@Sizzle| OR |Cook|)) OR |Planet Towara| OR |Star Lavadom|"
+      "requires": "|Gatehouse Road| OR |Sector A| OR (|Longview Corridor| AND (|@Sizzle| OR |Cook|)) OR (|Blizzno Moon| AND (|@Sizzle| OR |Cook|)) OR |Planet Towara| OR |Star Lavadom| OR (|Extra Planet Delta| AND |@Ally| AND |Friend Star|)"
     },
     {
       "name": "Milk Bottle",
@@ -9452,7 +9452,7 @@
       "category": [
         "Gourmet Sanity"
       ],
-      "requires": "(|Longview Corridor| AND (|@Sizzle| OR |Cook|)) OR (|Sector B| AND |Friend Train|) OR (|Planet Frostak| AND ({burningChain()})) OR (|Blizzno Moon| AND (|@Sizzle| OR |Cook|))"
+      "requires": "(|Longview Corridor| AND (|@Sizzle| OR |Cook|)) OR (|Sector B| AND |Friend Train|) OR (|Planet Frostak| AND ({burningChain()})) OR (|Blizzno Moon| AND (|@Sizzle| OR |Cook|)) OR |Extra Planet Alpha| OR (|Extra Planet Delta| AND |@Ally| AND |Friend Star|)"
     },
     {
       "name": "Milk Carton",
@@ -9460,7 +9460,7 @@
       "category": [
         "Gourmet Sanity"
       ],
-      "requires": "|Inside Islands| OR |Sacred Square| OR (|Longview Corridor| AND (|@Sizzle| OR |Cook|)) OR (|Planet Frostak| AND ({burningChain()})) OR (|Blizzno Moon| AND (|@Sizzle| OR |Cook|))"
+      "requires": "|Inside Islands| OR |Sacred Square| OR (|Longview Corridor| AND (|@Sizzle| OR |Cook|)) OR (|Planet Frostak| AND ({burningChain()})) OR (|Blizzno Moon| AND (|@Sizzle| OR |Cook|)) OR |Extra Planet Alpha| OR (|Extra Planet Delta| AND |@Ally| AND |Friend Star|)"
     },
     {
       "name": "Mochi Doughnut",
@@ -9468,7 +9468,7 @@
       "category": [
         "Gourmet Sanity"
       ],
-      "requires": "(|Green Gardens| AND |@Ally|) OR |Extra Eclair| OR (|Eastern Wall| AND ({throwBlockCommon()})) OR (|Western Outer Wall| AND |@Ally|) OR |Planet Earthfall|"
+      "requires": "(|Green Gardens| AND |@Ally|) OR |Extra Eclair| OR (|Eastern Wall| AND ({throwBlockCommon()})) OR (|Western Outer Wall| AND |@Ally|) OR |Planet Earthfall| OR (|Extra Planet Delta| AND |@Ally|)"
     },
     {
       "name": "Omurice",
@@ -9476,7 +9476,7 @@
       "category": [
         "Gourmet Sanity"
       ],
-      "requires": "(|Eastern Wall| AND |Friend Bridge|) OR (|Longview Corridor| AND ({throwBlockCommon()})) OR |Inner Sanctum| OR (|Heavenly Hall| AND |Friend Circle| AND |Friend Bridge| AND |Friend Star|)"
+      "requires": "(|Eastern Wall| AND |Friend Bridge|) OR (|Longview Corridor| AND ({throwBlockCommon()})) OR |Inner Sanctum| OR (|Heavenly Hall| AND |Friend Circle| AND |Friend Bridge| AND |Friend Star|) OR (|Extra Planet Delta| AND |@Ally|)"
     },
     {
       "name": "Orange",
@@ -9484,7 +9484,7 @@
       "category": [
         "Gourmet Sanity"
       ],
-      "requires": "|Green Gardens| AND (|@Cut| OR (|@Bluster| AND |Marx|) OR (|@Blizzard| AND |Water|)) OR |Fruity Forest| OR (|Clash at Castle Dedede| AND (({throwBlockClean()}) OR |@Cold|)) OR (|Extra Eclair| AND ({ropeCommon()})) OR (|Sacred Square| AND |Friend Star|) OR |Planet Earthfall| OR |Planet Misteen| OR (|Grott Moon| AND |Friend Star| AND |@Star Cut| AND |@Star Sizzle|)"
+      "requires": "|Green Gardens| AND (|@Cut| OR (|@Bluster| AND |Marx|) OR (|@Blizzard| AND |Water|)) OR |Fruity Forest| OR (|Clash at Castle Dedede| AND (({throwBlockClean()}) OR |@Cold|)) OR (|Extra Eclair| AND ({ropeCommon()})) OR (|Sacred Square| AND |Friend Star|) OR |Planet Earthfall| OR |Planet Misteen| OR (|Grott Moon| AND |Friend Star| AND |@Star Cut| AND |@Star Sizzle|) OR |Extra Planet Beta| OR (|Extra Planet Delta| AND |@Ally|)"
     },
     {
       "name": "Roast Chicken",
@@ -9492,7 +9492,7 @@
       "category": [
         "Gourmet Sanity"
       ],
-      "requires": "|Fruity Forest| OR (|Friendly Field| AND |@Bluster|) OR (|Eastern Wall| AND |Friend Bridge|) OR |Planet Caverna| OR (|Grott Moon| AND |Friend Star| AND |@Star Cut|)"
+      "requires": "|Fruity Forest| OR (|Friendly Field| AND |@Bluster|) OR (|Eastern Wall| AND |Friend Bridge|) OR |Planet Caverna| OR (|Grott Moon| AND |Friend Star| AND |@Star Cut|) OR (|Extra Planet Delta| AND |@Ally| AND |Friend Star|)"
     },
     {
       "name": "Soft-Serve Ice Cream Cone",
@@ -9500,7 +9500,7 @@
       "category": [
         "Gourmet Sanity"
       ],
-      "requires": "(|Donut Dome| AND ({geoCurling()}) OR (({throwBlockCommon()}) AND |@Side Stake|)) OR |Extra Eclair| OR |Echo's Edge| OR (|Duplex Dream| AND (|@Sizzle| OR |Cook|)) OR |Sector A| OR |Planet Frostak| OR (|Planet Towara| AND ({tallGrassCommon()}))"
+      "requires": "(|Donut Dome| AND ({geoCurling()}) OR (({throwBlockCommon()}) AND |@Side Stake|)) OR |Extra Eclair| OR |Echo's Edge| OR (|Duplex Dream| AND (|@Sizzle| OR |Cook|)) OR |Sector A| OR |Planet Frostak| OR (|Planet Towara| AND ({tallGrassCommon()})) OR (|Extra Planet Delta| AND |@Ally| AND |Friend Star|)"
     },
     {
       "name": "Strawberry Shortcake",
@@ -9508,7 +9508,7 @@
       "category": [
         "Gourmet Sanity"
       ],
-      "requires": "(|Clash at Castle Dedede| AND |@Ally|) OR |Extra Eclair| OR |Gatehouse Road| OR (|Eastern Wall| AND |Friend Bridge|) OR (|Western Outer Wall| AND |@Ally|) OR (|Sector C| AND |@Paint|)"
+      "requires": "(|Clash at Castle Dedede| AND |@Ally|) OR |Extra Eclair| OR |Gatehouse Road| OR (|Eastern Wall| AND |Friend Bridge|) OR (|Western Outer Wall| AND |@Ally|) OR (|Sector C| AND |@Paint|) OR (|Extra Planet Gamma| AND ({burningChain()})) OR (|Extra Planet Delta| AND |@Ally| AND |Friend Star|)"
     },
     {
       "name": "Sushi",
@@ -9516,7 +9516,7 @@
       "category": [
         "Gourmet Sanity"
       ],
-      "requires": "(|Sacred Square| AND |Friend Star| AND |@Star Cold| AND |@Star Cut|) OR (|Longview Corridor| AND (|@Zap| AND (({geoKinesis()}) OR |@Side Stake| OR |Susie|)))"
+      "requires": "(|Sacred Square| AND |Friend Star| AND |@Star Cold| AND |@Star Cut|) OR (|Longview Corridor| AND (|@Zap| AND (({geoKinesis()}) OR |@Side Stake| OR |Susie|))) OR (|Extra Planet Alpha| AND (|@Sizzle| OR |Cook|) AND ({zapStake()})) OR (|Extra Planet Delta| AND |@Ally| AND |Friend Star|)"
     },
     {
       "name": "Takoyaki",
@@ -9524,7 +9524,7 @@
       "category": [
         "Gourmet Sanity"
       ],
-      "requires": "|Nature's Navel| OR |Duplex Dream| OR (|Longview Corridor| AND (|@Zap| AND (({geoKinesis()}) OR |@Side Stake| OR |Susie|)))"
+      "requires": "|Nature's Navel| OR |Duplex Dream| OR (|Longview Corridor| AND (|@Zap| AND (({geoKinesis()}) OR |@Side Stake| OR |Susie|))) OR (|Extra Planet Delta| AND |@Ally|)"
     },
     {
       "name": "Tomato",
@@ -9540,7 +9540,7 @@
       "category": [
         "Gourmet Sanity"
       ],
-      "requires": "|Fruity Forest| OR (|Clash at Castle Dedede| AND |@Ally|) OR |Reef Resort| OR |Planet Earthfall| OR (|Falluna Moon| AND |@Cold|) OR (|Planet Misteen| AND ({zapStake()}) AND |Friend Bridge|)"
+      "requires": "|Fruity Forest| OR (|Clash at Castle Dedede| AND |@Ally|) OR |Reef Resort| OR |Planet Earthfall| OR (|Falluna Moon| AND |@Cold|) OR (|Planet Misteen| AND ({zapStake()}) AND |Friend Bridge|) OR (|Extra Planet Alpha| AND ({tallGrassCommon()})) OR |Extra Planet Beta| OR (|Extra Planet Delta| AND |@Ally| AND |Friend Star|)"
     },
     {
       "name": "Onigiri",
