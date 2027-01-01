@@ -248,6 +248,12 @@ def ropeCommon():
 def burningChain():
     return "(|@Elemental Cut| AND |@Cold|) OR (|@Bluster| AND |Marx|) OR (|Water| AND |@Blizzard|)"
 
+def zapStake():
+    return "({geoKinesis()}) OR (|@Zap| AND (|@Side Stake| OR |Susie|))"
+
+def leafPile():
+    return "|@Sizzle| OR |@Bluster| OR |Cook|"
+
 def sectorBRangers():
     return "|ESP| OR |Taranza| OR |@Screen Clear|"
 
