@@ -212,7 +212,7 @@ def before_create_items_starting(item_pool: list, world: World, multiworld: Mult
     shuffle(stageList)
     startStageList: list[str] = stageList.copy()
     del startStageList[world.options.starting_stage_count:]
-    if world.options.logic_difficulty.value == False or world.options.shuffle_ability_lobbies.value == False:
+    if world.options.enable_wild_logic.value == False or world.options.shuffle_ability_lobbies.value == False:
         for l in allyLobbies:
             startStageList.append(l)
     # Add shuffled stages to starting pool
