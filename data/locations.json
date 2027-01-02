@@ -9364,7 +9364,7 @@
       "category": [
         "Gourmet Sanity"
       ],
-      "requires": "(|Honey Hill| AND (({tallGrassCommon()}) OR |Artist Get|) OR |Fruity Forest| OR (|Friendly Field| AND |@Bluster|) OR (|Nature's Navel| AND ({burningChain()})) OR (|Duplex Dream| AND (|@Sizzle| OR |Cook Get|)) OR (|Sacred Square| AND |Friend Star|) OR (|Western Outer Wall| AND |@Paint|) OR (|Sector B| AND |Friend Train|) OR |Sector C| OR (|Heavenly Hall| AND |Friend Circle| AND |Friend Bridge| AND |Friend Star|) OR |Falluna Moon| OR |Mareen Moon| OR |Blizzno Moon| OR |Planet Towara| OR |Gabbel Moon| OR |Star Lavadom| OR |Sizzlai Moon| OR |Extra Planet Gamma| OR (|Extra Planet Delta| AND (|@Zap| AND (((|@Long| OR |Meta Knight Get|) AND |@Sizzle|) OR |Daroach Get| OR |Cook Get|))) OR (|Extra Planet Delta| AND |Friendship Access| AND |Friend Star|)"
+      "requires": "(|Honey Hill| AND (({tallGrassCommon()}) OR |Artist Get|) OR |Fruity Forest| OR (|Friendly Field| AND |@Bluster|) OR (|Nature's Navel| AND ({burningChain()})) OR (|Duplex Dream| AND (|@Sizzle| OR |Cook Get|)) OR (|Sacred Square| AND |Friend Star|) OR (|Western Outer Wall| AND |@Paint|) OR (|Sector B| AND |Friend Train|) OR |Sector C| OR (|Heavenly Hall| AND |Friend Circle| AND |Friend Bridge| AND |Friend Star|) OR |Falluna Moon| OR |Mareen Moon| OR |Blizzno Moon| OR |Planet Towara| OR |Gabbel Moon| OR |Star Lavadom| OR |Sizzlai Moon| OR |Extra Planet Gamma| OR (|Extra Planet Delta| AND (|@Zap| AND (((|@Long| OR |Meta Knight Get|) AND |@Sizzle|) OR |Daroach Get| OR |Cook Get|))) OR (|Extra Planet Delta| AND |Friendship Access| AND |Friend Star|) OR |Ultimate Spice Level UP:2|"
     },
     {
       "name": "Flan",
@@ -9428,7 +9428,7 @@
       "category": [
         "Gourmet Sanity"
       ],
-      "requires": "(|Green Gardens| AND |Friendship Access|) OR (|Fruity Forest| AND |Trip Ticket No. 86|) OR (|Clash at Castle Dedede| AND |Friendship Access|) OR (|Friendly Field| AND |Friend Circle|) OR (|Echo's Edge| AND |Friend Bridge|) OR |Nature's Navel| OR (|Heavenly Hall| AND |Friend Circle|) OR |Planet Earthfall| OR (|Planet Caverna| AND ({throwBlockCommon()}) AND |@Stake| AND |@Paint|) OR |Extra Planet Gamma| OR (|Extra Planet Delta| AND |Friendship Access| AND |Friend Star|) OR (|Jambandra Base| AND |Friend Circle| AND |Friendship Access|) OR |The Divine Terminus|"
+      "requires": "(|Green Gardens| AND |Friendship Access|) OR (|Fruity Forest| AND |Trip Ticket No. 86|) OR (|Clash at Castle Dedede| AND |Friendship Access|) OR (|Friendly Field| AND |Friend Circle|) OR (|Echo's Edge| AND |Friend Bridge|) OR |Nature's Navel| OR (|Heavenly Hall| AND |Friend Circle|) OR |Planet Earthfall| OR (|Planet Caverna| AND ({throwBlockCommon()}) AND |@Stake| AND |@Paint|) OR |Extra Planet Gamma| OR (|Extra Planet Delta| AND |Friendship Access| AND |Friend Star|) OR (|Jambandra Base| AND |Friend Circle| AND |Friendship Access|) OR |The Divine Terminus| OR |Ultimate Spice Level UP:1|"
     },
     {
       "name": "Melon",
@@ -9532,7 +9532,7 @@
       "category": [
         "Gourmet Sanity"
       ],
-      "requires": "."
+      "requires": "|Ultimate Spice Level UP:8|"
     },
     {
       "name": "Watermelon Slice",
@@ -9549,7 +9549,7 @@
         "Gourmet Sanity",
         "Al Fresco"
       ],
-      "requires": ""
+      "requires": "|Adeleine & Ribbon Get|"
     },
     {
       "name": "Short Rib",
@@ -9558,7 +9558,7 @@
         "Gourmet Sanity",
         "Al Fresco"
       ],
-      "requires": ""
+      "requires": "|Adeleine & Ribbon Get|"
     },
     {
       "name": "Sandwich",
@@ -9567,7 +9567,7 @@
         "Gourmet Sanity",
         "Al Fresco"
       ],
-      "requires": ""
+      "requires": "|Adeleine & Ribbon Get|"
     },
     {
       "name": "Gem Apple Sherbet",
@@ -9576,7 +9576,7 @@
         "Gourmet Sanity",
         "Character Snack"
       ],
-      "requires": ""
+      "requires": "{dimensionFourAccess(4)}"
     },
     {
       "name": "Deluxe Strawberry Shortcake",
@@ -9585,7 +9585,7 @@
         "Gourmet Sanity",
         "Character Snack"
       ],
-      "requires": ""
+      "requires": "{dimensionThreeAccess(4)}"
     },
     {
       "name": "Invincible Candy",

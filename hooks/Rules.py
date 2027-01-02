@@ -257,6 +257,12 @@ def leafPile():
 def sectorBRangers():
     return "|ESP Get| OR |Taranza Get| OR |@Screen Clear|"
 
+def cavernaRangers():
+    return "({sectorBRangers()}) OR |Plasma Get|"
+
+def notBlusterCutter():
+    return "(|@Elemental Cut| AND (|@Blizzard| OR |@Splash|)) OR (|@Bluster| AND (|Sword Get| OR |Ninja Get| OR |Bandana Waddle Dee Get| OR |Meta Knight Get| OR |Dark Meta Knight Get| OR |Susie Get| OR |The Three Mage-Sisters Get| OR |Marx Get| OR (|Cutter Get| AND |@Teleport|)))"
+
 def hasMain(world: World, state: CollectionState, player: int):
     mainReqString = ""
     mainList = world.options.uc_ensure_strong_ally.value
