@@ -261,7 +261,7 @@ def cavernaRangers():
     return "({sectorBRangers()}) OR |Plasma Get|"
 
 def notBlusterCutter():
-    return "(|@Elemental Cut| AND (|@Blizzard| OR |@Splash|)) OR (|@Bluster| AND (|Sword Get| OR |Ninja Get| OR |Bandana Waddle Dee Get| OR |Meta Knight Get| OR |Dark Meta Knight Get| OR |Susie Get| OR |The Three Mage-Sisters Get| OR |Marx Get| OR (|Cutter Get| AND |@Teleport|)))"
+    return "((|@Elemental Cut| AND (|@Blizzard| OR |@Splash|)) OR (|@Bluster| AND (|Sword Get| OR |Ninja Get| OR |Bandana Waddle Dee Get| OR |Meta Knight Get| OR |Dark Meta Knight Get| OR |Susie Get| OR |The Three Mage-Sisters Get| OR |Marx Get| OR (|Cutter Get| AND |@Teleport|)))) AND (|Cutter Get| OR |Susie Get| OR |Dark Meta Knight Get| OR |The Three Mage-Sisters Get| OR |Marx Get| OR ({canFly()}))"
 
 def hasMain(world: World, state: CollectionState, player: int):
     mainReqString = ""
@@ -283,3 +283,21 @@ def heartPiercer(world: World, state: CollectionState, player: int):
 
 def completeExDevice():
     return "|Extraordinary Component - 'A' Button| AND |Extraordinary Component - '-' Button| AND |Extraordinary Component - D-Pad|"
+
+def upDraft():
+    return "|@Small Jump| OR |@Big Jump| OR |@Huge Jump| OR |@Witch Flight| OR |@Slow Fall| OR {OptOne(|Flying|)} OR {YamlDisabled(enable_wild_logic)} OR {YamlDisabled(shuffle_key_actions)}"
+
+def smallLeap():
+    return "|@Small Jump| OR |@Big Jump| OR |@Huge Jump| OR |@Witch Flight| OR {OptOne(|Flying|)} OR {YamlDisabled(enable_wild_logic)} OR {YamlDisabled(shuffle_key_actions)}"
+
+def bigLeap():
+    return "|@Big Jump| OR |@Huge Jump| OR |@Witch Flight| OR {OptOne(|Flying|)} OR {YamlDisabled(enable_wild_logic)} OR {YamlDisabled(shuffle_key_actions)}"
+
+def hugeLeap():
+    return "|@Huge Jump| OR |@Witch Flight| OR {OptOne(|Flying|)} OR {YamlDisabled(enable_wild_logic)} OR {YamlDisabled(shuffle_key_actions)}"
+
+def canFly():
+    return "{OptOne(|Flying|)} OR |@Witch Flight| OR |@Wall Climb| OR {YamlDisabled(enable_wild_logic)} OR {YamlDisabled(shuffle_key_actions)}"
+
+def canFly():
+    return "{OptOne(|Flying|)} OR |@Witch Flight| OR {YamlDisabled(enable_wild_logic)} OR {YamlDisabled(shuffle_key_actions)}"

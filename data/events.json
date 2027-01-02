@@ -27,7 +27,8 @@
         "Ability Get",
         "Ally Get",
         "Zap",
-        "Star Zap"
+        "Star Zap",
+        "Small Jump"
       ],
       "requires": "|Beam| AND (|Ability Planet| OR ({OptOne(|@Copy Power:1|)} AND ((|Green Gardens| AND |@Ally|) OR (|Fruity Forest| AND |Trip Ticket No. 86|) OR |Clash at Castle Dedede| OR |Echo's Edge| OR |Duplex Dream| OR (|Sacred Square| AND |Friend Star| AND |@Ally|) OR |Gatehouse Road| OR |Eastern Wall| OR |Sector C| OR |Heavenly Hall| OR |Falluna Moon| OR |Planet Misteen| OR |Mareen Moon| OR |Gabbel Moon| OR |Extra Planet Alpha| OR (|Jambandra Base| AND |Friend Circle| AND |@Ally|) OR |The Divine Terminus|)))",
       "visible": false
@@ -39,7 +40,8 @@
         "Ally Get",
         "Cut",
         "Stake",
-        "Friend Throw"
+        "Friend Throw",
+        "Big Jump"
       ],
       "requires": "|Beetle| AND (|Ability Planet| OR ({OptOne(|@Copy Power:1|)} AND (|Sacred Square| OR |Eastern Wall| OR |Heavenly Hall| OR |Planet Earthfall| OR |Falluna Moon| OR |The Divine Terminus|)))",
       "visible": false
@@ -62,7 +64,8 @@
         "Bluster",
         "Cold",
         "Friend Throw",
-        "Star Cold"
+        "Star Cold",
+        "Witch Flight"
       ],
       "requires": "|Cleaning| AND (|Ability Planet| OR ({OptOne(|@Copy Power:1|)} AND ((|Fruity Forest| AND |Trip Ticket No. 86|) OR |Friendly Field| OR |Echo's Edge| OR |Nature's Navel| OR |Duplex Dream| OR |Sector B| OR |Planet Earthfall| OR |Star Lavadom| OR |Extra Planet Alpha| OR |Extra Planet Beta| OR |Extra Planet Delta| OR (|Jambandra Base| AND |Friend Circle| AND |@Ally|) OR |The Divine Terminus|)))",
       "visible": false
@@ -106,7 +109,8 @@
         "Ability Get",
         "Ally Get",
         "Zap",
-        "Star Zap"
+        "Star Zap",
+        "Big Jump"
       ],
       "requires": "|ESP| AND (|Ability Planet| OR ({OptOne(|@Copy Power:1|)} AND (|Gatehouse Road| OR |Longview Corridor| OR |Sector C| OR |Planet Misteen| OR |Blizzno Moon| OR |Sizzlai Moon| OR (|Extra Planet Beta| AND (|@Side Stake| OR ({geoCurling()}))) OR |Extra Planet Gamma| OR |Jambandra Base| OR |The Divine Terminus|)))",
       "visible": false
@@ -117,7 +121,8 @@
         "Ability Get",
         "Ally Get",
         "Sizzle",
-        "Friend Throw"
+        "Friend Throw",
+        "Big Jump"
       ],
       "requires": "|Fighter| AND (|Ability Planet| OR ({OptOne(|@Copy Power:1|)} AND (|Clash at Castle Dedede| OR |Nature's Navel| OR (|Eastern Wall| AND |Friend Bridge| AND |@Ally|) OR (|Sector B| AND |Friend Train| AND |@Ally|) OR |Planet Earthfall| OR |Planet Caverna| OR |Planet Frostak| OR |Sizzlai Moon| OR (|Jambandra Base| AND |Friend Circle| AND |@Ally|) OR |The Divine Terminus|)))",
       "visible": false
@@ -172,7 +177,8 @@
         "Ally Get",
         "Cut",
         "Elemental Cut",
-        "Star Cut"
+        "Star Cut",
+        "Wall Jump"
       ],
       "requires": "|Ninja| AND (|Ability Planet| OR ({OptOne(|@Copy Power:1|)} AND (|Extra Eclair| OR |Nature's Navel| OR |Duplex Dream| OR |Heavenly Hall| OR |Planet Misteen| OR |Mareen Moon| OR (|Planet Caverna| AND |Caverna Back Road Pass|) OR (|Grott Moon| AND |Friend Star| AND |@Star Cut| AND |@Star Sizzle|) OR |Planet Frostak| OR |Extra Planet Alpha| OR |Extra Planet Gamma| OR |The Divine Terminus|)))",
       "visible": false
@@ -183,7 +189,8 @@
         "Ability Get",
         "Ally Get",
         "Cold",
-        "Splash"
+        "Splash",
+        "Slow Fall"
       ],
       "requires": "|Parasol| AND (|Ability Planet| OR ({OptOne(|@Copy Power:1|)} AND (|Fruity Forest| OR |Extra Eclair| OR |Reef Resort| OR (|Sector B| AND |Friend Train| AND |@Ally|) OR |Planet Earthfall| OR |Mareen Moon| OR |Planet Frostak| OR |Blizzno Moon| OR |Planet Towara| OR |Gabbel Moon| OR |Star Lavadom| OR |Extra Planet Beta| OR (|Jambandra Base| AND |Friend Circle| AND |@Ally|) OR |The Divine Terminus|)))",
       "visible": false
@@ -194,7 +201,8 @@
         "Ability Get",
         "Ally Get",
         "Zap",
-        "Star Zap"
+        "Star Zap",
+        "Huge Jump"
       ],
       "requires": "|Plasma| AND (|Ability Planet| OR ({OptOne(|@Copy Power:1|)} AND (|Clash at Castle Dedede| OR (|Reef Resort| AND |@Ally|) OR |Inside Islands| OR (|Sacred Square| AND |Friend Star| AND |@Star Cold| AND |@Star Cut|) OR |Eastern Wall| OR |Longview Corridor| OR (|Sector B| AND |Friend Train| AND |@Ally|) OR |Inner Sanctum| OR |Sector C| OR (|Heavenly Hall| AND |Friend Circle| AND |@Ally|) OR |Planet Misteen| OR |Planet Caverna| OR (|Extra Planet Delta| AND |@Ally|) OR |The Divine Terminus|)))",
       "visible": false
@@ -205,7 +213,8 @@
         "Ability Get",
         "Ally Get",
         "Geo",
-        "Stake"
+        "Stake",
+        "Small Jump"
       ],
       "requires": "|Stone| AND (|Ability Planet| OR ({OptOne(|@Copy Power:1|)} AND (|Donut Dome| OR |Nature's Navel| OR |Sacred Square| OR |Longview Corridor| OR (|Sector B| AND |Friend Train| AND |@Ally|) OR |Sector C| OR |Falluna Moon| OR |Star Lavadom| OR (|Extra Planet Delta| AND |@Ally| AND |Friend Star|) OR (|Jambandra Base| AND |Friend Circle| AND |@Ally|) OR |The Divine Terminus|)))",
       "visible": false
@@ -228,7 +237,8 @@
         "Ally Get",
         "Cut",
         "Elemental Cut",
-        "Star Cut"
+        "Star Cut",
+        "Big Jump"
       ],
       "requires": "|Sword| AND (|Ability Planet| OR ({OptOne(|@Copy Power:1|)} AND (|Green Gardens| OR |Donut Dome| OR |Fruity Forest| OR |Extra Eclair| OR |Friendly Field| OR |Reef Resort| OR (|Echo's Edge| AND |Friend Bridge| AND |@Ally|) OR (|Sector B| AND |Friend Train| AND |@Ally| AND ({sectorBRangers()})) OR |Inner Sanctum| OR (|Heavenly Hall| AND |Friend Circle| AND |@Ally|) OR |Falluna Moon| OR |Planet Misteen| OR |Mareen Moon| OR |Grott Moon| OR |Planet Frostak| OR |Extra Planet Alpha| OR |Extra Planet Gamma| OR |Jambandra Base| OR |The Divine Terminus|)))",
       "visible": false
@@ -240,7 +250,8 @@
         "Ally Get",
         "Cold",
         "Splash",
-        "Star Cold"
+        "Star Cold",
+        "Small Jump"
       ],
       "requires": "|Water| AND (|Ability Planet| OR ({OptOne(|@Copy Power:1|)} AND (|Donut Dome| OR (|Clash at Castle Dedede| AND |@Ally|) OR |Extra Eclair| OR |Reef Resort| OR |Inside Islands| OR |Nature's Navel| OR (|Sacred Square| AND |Friend Star| AND |@Star Cold| AND |@Star Cut|) OR |Sector A| OR |Sector C| OR |Heavenly Hall| OR |Falluna Moon| OR |Mareen Moon| OR |Star Lavadom| OR |Extra Planet Gamma| OR (|Extra Planet Delta| AND |@Ally|) OR |The Divine Terminus|)))",
       "visible": false
@@ -250,7 +261,8 @@
       "category": [
         "Ability Get",
         "Ally Get",
-        "Long"
+        "Long",
+        "Small Jump"
       ],
       "requires": "|Whip| AND (|Ability Planet| OR ({OptOne(|@Copy Power:1|)} AND ((|Honey Hill| AND |@Ally|) OR |Fruity Forest| OR |Inside Islands| OR |Duplex Dream| OR |Sacred Square| OR |Gatehouse Road| OR |Eastern Wall| OR |Western Outer Wall| OR |Planet Earthfall| OR |Gabbel Moon| OR (|Extra Planet Delta| AND |@Ally|) OR |Jambandra Base| OR |The Divine Terminus|)))",
       "visible": false
@@ -263,7 +275,8 @@
         "Cut",
         "Cold",
         "Bluster",
-        "Star Cold"
+        "Star Cold",
+        "Big Jump"
       ],
       "requires": "|Wing| AND (|Ability Planet| OR ({OptOne(|@Copy Power:1|)} AND (|Nature's Navel| OR (|Sacred Square| AND |Friend Star| AND |@Star Cold| AND |@Star Cut|) OR |Sector A| OR |Western Outer Wall| OR (|Planet Earthfall| AND ({throwBlockCommon()})) OR |Planet Frostak| OR |Gabbel Moon| OR |Sizzlai Moon| OR |Extra Planet Alpha| OR |Extra Planet Gamma| OR (|Jambandra Base| AND |Friend Circle| AND |@Ally|) OR |The Divine Terminus|)))",
       "visible": false
@@ -273,7 +286,8 @@
       "category": [
         "Ability Get",
         "Ally Get",
-        "Long"
+        "Long",
+        "Big Jump"
       ],
       "requires": "|Yo-Yo| AND (|Ability Planet| OR ({OptOne(|@Copy Power:1|)} AND (|Honey Hill| OR |Fruity Forest| OR |Echo's Edge| OR |Gatehouse Road| OR |Eastern Wall| OR |Sector C| OR |Falluna Moon| OR |Planet Misteen| OR (|Planet Caverna| AND |Caverna Back Road Pass|) OR |Planet Towara| OR |Extra Planet Beta| OR |Extra Planet Gamma| OR |Extra Planet Delta| OR (|Jambandra Base| AND |Friend Circle| AND |@Ally|) OR |The Divine Terminus|)))",
       "visible": false
@@ -303,7 +317,8 @@
       "name": "Spider Get",
       "category": [
         "Ability Get",
-        "Ally Get"
+        "Ally Get",
+        "Huge Jump"
       ],
       "requires": "|Spider| AND (|Ability Planet| OR ({OptOne(|@Copy Power:1|)} AND (|Inside Islands| OR (|Echo's Edge| AND |Friend Bridge| AND |@Ally|) OR |Gatehouse Road| OR |Inner Sanctum| OR (|Heavenly Hall| AND |Friend Circle| AND |@Ally|) OR |Falluna Moon| OR (|Planet Caverna| AND |Caverna Back Road Pass|) OR |Planet Frostak| OR |Gabbel Moon| OR |Star Lavadom| OR |Extra Planet Beta| OR |Extra Planet Gamma| OR (|Extra Planet Delta| AND |@Ally| AND |Friend Star|))))",
       "visible": false
@@ -313,7 +328,8 @@
       "category": [
         "Ability Get",
         "Ally Get",
-        "Long"
+        "Long",
+        "Small Jump"
       ],
       "requires": "|Staff| AND (|Ability Planet| OR ({OptOne(|@Copy Power:1|)} AND (|Eastern Wall| OR |Sector A| OR |Longview Corridor| OR |Western Outer Wall| OR |Sector B| OR |Sector C| OR |Heavenly Hall| OR |Planet Earthfall| OR |Falluna Moon| OR |Mareen Moon| OR (|Planet Caverna| AND |Caverna Back Road Pass|) OR |Planet Towara| OR |Star Lavadom| OR |Extra Planet Gamma| OR (|Extra Planet Delta| AND |@Ally|) OR |Jambandra Base| OR |The Divine Terminus|)))",
       "visible": false

@@ -267,11 +267,11 @@
   },
   "Far-Flung Starlight Heroes - Extra Planet Gamma": {
     "connects_to": [],
-    "requires": "|Extra Planet Gamma|"
+    "requires": "|Extra Planet Gamma| AND ({hugeLeap()})"
   },
   "Far-Flung Starlight Heroes - Extra Planet Delta": {
     "connects_to": [],
-    "requires": "|Extra Planet Delta|"
+    "requires": "|Extra Planet Delta| AND ({hugeLeap()})"
   },
   "Far-Flung Starlight Heroes - Jambandra Base": {
     "connects_to": [],
