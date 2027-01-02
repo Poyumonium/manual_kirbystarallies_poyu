@@ -9154,7 +9154,8 @@
       "name": "Punished Void Soul (First Movement)",
       "region": "Story Mode",
       "category": [
-        "Enemy Sanity"
+        "Enemy Sanity",
+        "Blocked Soul Melter"
       ],
       "requires": "|Ultimate Spice Level UP:8| AND |Star Allies Sparkler|"
     },
@@ -9162,7 +9163,8 @@
       "name": "Punished Void Soul (Second Movement)",
       "region": "Story Mode",
       "category": [
-        "Enemy Sanity"
+        "Enemy Sanity",
+        "Blocked Soul Melter"
       ],
       "requires": "|Ultimate Spice Level UP:8| AND |Star Allies Sparkler|"
     },
@@ -9170,7 +9172,8 @@
       "name": "Punished Void Soul (Third Movement)",
       "region": "Story Mode",
       "category": [
-        "Enemy Sanity"
+        "Enemy Sanity",
+        "Blocked Soul Melter"
       ],
       "requires": "|Ultimate Spice Level UP:8| AND |Star Allies Sparkler|"
     },
@@ -9178,7 +9181,8 @@
       "name": "Punished Void Soul (Fourth Movement)",
       "region": "Story Mode",
       "category": [
-        "Enemy Sanity"
+        "Enemy Sanity",
+        "Blocked Soul Melter"
       ],
       "requires": "|Ultimate Spice Level UP:8| AND |Star Allies Sparkler|"
     },
@@ -9242,7 +9246,8 @@
       "name": "Punished Francisca (Ultimate)",
       "region": "Story Mode",
       "category": [
-        "Enemy Sanity"
+        "Enemy Sanity",
+        "Blocked Soul Melter EX"
       ],
       "requires": "(|Ultimate Spice Level UP:9| AND ({completeExDevice()}))"
     },
@@ -9250,7 +9255,8 @@
       "name": "Punished Flamberge (Ultimate)",
       "region": "Story Mode",
       "category": [
-        "Enemy Sanity"
+        "Enemy Sanity",
+        "Blocked Soul Melter EX"
       ],
       "requires": "(|Ultimate Spice Level UP:9| AND ({completeExDevice()}))"
     },
@@ -9258,7 +9264,8 @@
       "name": "Punished Zan Partizanne (Ultimate)",
       "region": "Story Mode",
       "category": [
-        "Enemy Sanity"
+        "Enemy Sanity",
+        "Blocked Soul Melter EX"
       ],
       "requires": "(|Ultimate Spice Level UP:9| AND ({completeExDevice()}))"
     },
@@ -9266,7 +9273,8 @@
       "name": "Punished Morpho Knight EX",
       "region": "Story Mode",
       "category": [
-        "Enemy Sanity"
+        "Enemy Sanity",
+        "Blocked Soul Melter EX"
       ],
       "requires": "(|Ultimate Spice Level UP:9| AND ({completeExDevice()}))"
     },
@@ -9274,7 +9282,8 @@
       "name": "Punished The True Destroyer of Worlds (First Movement)",
       "region": "Story Mode",
       "category": [
-        "Enemy Sanity"
+        "Enemy Sanity",
+        "Blocked Soul Melter EX"
       ],
       "requires": "(|Ultimate Spice Level UP:9| AND ({completeExDevice()})) AND |Star Allies Sparkler|"
     },
@@ -9282,7 +9291,8 @@
       "name": "Punished The True Destroyer of Worlds (Second Movement)",
       "region": "Story Mode",
       "category": [
-        "Enemy Sanity"
+        "Enemy Sanity",
+        "Blocked Soul Melter EX"
       ],
       "requires": "(|Ultimate Spice Level UP:9| AND ({completeExDevice()})) AND |Star Allies Sparkler|"
     },
@@ -9290,7 +9300,8 @@
       "name": "Punished The True Destroyer of Worlds (Third Movement)",
       "region": "Story Mode",
       "category": [
-        "Enemy Sanity"
+        "Enemy Sanity",
+        "Blocked Soul Melter EX"
       ],
       "requires": "(|Ultimate Spice Level UP:9| AND ({completeExDevice()})) AND |Star Allies Sparkler|"
     },
@@ -9298,7 +9309,8 @@
       "name": "Punished Void (Final Movement)",
       "region": "Story Mode",
       "category": [
-        "Enemy Sanity"
+        "Enemy Sanity",
+        "Blocked Soul Melter EX"
       ],
       "requires": "(|Ultimate Spice Level UP:9| AND ({completeExDevice()})) AND |Star Allies Sparkler|"
     },
