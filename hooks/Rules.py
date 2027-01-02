@@ -219,19 +219,19 @@ def hiadOkGeo(world: World, state: CollectionState, player: int):
     return "|Stone| OR |Rick & Kine & Coo| OR |Gooey|"
 
 def geoCurling():
-    return "|@Geo| AND (|@Blizzard| OR |@Splash| OR |Cleaning|)"
+    return "|@Geo| AND (|@Blizzard| OR |@Splash| OR |Cleaning Get|)"
 
 def geoKinesis():
-    return "|@Geo| AND |ESP|"
+    return "|@Geo| AND |ESP Get|"
 
 def betterThrowAbilities():
-    return "|Magolor| OR |The Three Mage-Sisters|"
+    return "|Magolor Get| OR |The Three Mage-Sisters Get|"
 
 def throwBlockCommon():
     return "|@Friend Throw| OR ({geoKinesis()}) OR ({geoCurling()})"
 
 def throwBlockClean():
-    return "|@Friend Throw| OR ({geoKinesis()}) OR (|@Geo| AND |Cleaning|)"
+    return "|@Friend Throw| OR ({geoKinesis()}) OR (|@Geo| AND |Cleaning Get|)"
 
 def throwBlockHard():
     return "|@Friend Throw| OR ({geoKinesis()})"
@@ -240,22 +240,22 @@ def longviewBreakers():
     return "({geoKinesis()}) OR ({geoCurling()}) OR ({betterThrowAbilities()})"
 
 def tallGrassCommon():
-    return "|@Cut| OR |@Sizzle| OR |Cook| OR |@Paint| OR (|@Bluster| AND |Marx|) OR (|Water| AND |@Blizzard|)"
+    return "|@Cut| OR |@Sizzle| OR |Cook Get| OR |@Paint| OR (|@Bluster| AND |Marx Get|) OR (|Water Get| AND |@Blizzard|)"
 
 def ropeCommon():
-    return "|@Cut| OR (|@Bluster| AND |Marx|) OR (|Water| AND |@Blizzard|)"
+    return "|@Cut| OR (|@Bluster| AND |Marx Get|) OR (|Water Get| AND |@Blizzard|)"
 
 def burningChain():
-    return "(|@Elemental Cut| AND |@Cold|) OR (|@Bluster| AND |Marx|) OR (|Water| AND |@Blizzard|)"
+    return "(|@Elemental Cut| AND |@Cold|) OR (|@Bluster| AND |Marx Get|) OR (|Water Get| AND |@Blizzard|)"
 
 def zapStake():
-    return "({geoKinesis()}) OR (|@Zap| AND (|@Side Stake| OR |Susie|))"
+    return "({geoKinesis()}) OR (|@Zap| AND (|@Side Stake| OR |Susie Get|))"
 
 def leafPile():
-    return "|@Sizzle| OR |@Bluster| OR |Cook|"
+    return "|@Sizzle| OR |@Bluster| OR |Cook Get|"
 
 def sectorBRangers():
-    return "|ESP| OR |Taranza| OR |@Screen Clear|"
+    return "|ESP Get| OR |Taranza Get| OR |@Screen Clear|"
 
 def hasMain(world: World, state: CollectionState, player: int):
     mainReqString = ""

@@ -2109,7 +2109,7 @@
         "Ability Planet",
         "Blue Point Star"
       ],
-      "requires": "|@Sizzle| OR |Cook|"
+      "requires": "|@Sizzle| OR |Cook Get|"
     },
     {
       "name": "Ability Planet (Blue Star 4) - Lava Blocks",
@@ -2270,7 +2270,7 @@
       "category": [
         "Dreamland - Green Gardens"
       ],
-      "requires": "(|@Ally| AND (|@Cold| OR |@Paint|) AND (({tallGrassCommon()}) OR |Artist|)"
+      "requires": "(|Friendship Access| AND (|@Cold| OR |@Paint|) AND (({tallGrassCommon()}) OR |Artist Get|)"
     },
     {
       "name": "Green Gardens - Room 2 (1up 1) - Second Hanging Nut",
@@ -2279,7 +2279,7 @@
         "Dreamland - Green Gardens",
         "Extra Life"
       ],
-      "requires": "|@Cut| OR (|@Bluster| AND |Marx|) OR (|@Blizzard| AND |Water|)"
+      "requires": "|@Cut| OR (|@Bluster| AND |Marx Get|) OR (|@Blizzard| AND |Water Get|)"
     },
     {
       "name": "Green Gardens - Room 3 (Piece 1) - Large Bomb",
@@ -2288,7 +2288,7 @@
         "Dreamland - Green Gardens",
         "Picture Piece"
       ],
-      "requires": "|@Ally| AND |@Sizzle| AND |@Elemental Cut|"
+      "requires": "|Friendship Access| AND |@Sizzle| AND |@Elemental Cut|"
     },
     {
       "name": "Green Gardens - Room 4 (Piece 1) - First Large Bomb 1",
@@ -2297,7 +2297,7 @@
         "Dreamland - Green Gardens",
         "Picture Piece"
       ],
-      "requires": "|@Ally| AND |@Sizzle| AND |@Elemental Cut|"
+      "requires": "|Friendship Access| AND |@Sizzle| AND |@Elemental Cut|"
     },
     {
       "name": "Green Gardens - Room 4 (Piece 2) - First Large Bomb 2",
@@ -2306,7 +2306,7 @@
         "Dreamland - Green Gardens",
         "Picture Piece"
       ],
-      "requires": "|@Ally| AND |@Sizzle| AND |@Elemental Cut|"
+      "requires": "|Friendship Access| AND |@Sizzle| AND |@Elemental Cut|"
     },
     {
       "name": "Green Gardens - Room 4 (Piece 3) - Second Large Bomb 1",
@@ -2315,7 +2315,7 @@
         "Dreamland - Green Gardens",
         "Picture Piece"
       ],
-      "requires": "|@Ally| AND |@Sizzle| AND |@Elemental Cut|"
+      "requires": "|Friendship Access| AND |@Sizzle| AND |@Elemental Cut|"
     },
     {
       "name": "Green Gardens - Room 4 (Piece 4) - Second Large Bomb 2",
@@ -2324,7 +2324,7 @@
         "Dreamland - Green Gardens",
         "Picture Piece"
       ],
-      "requires": "|@Ally| AND |@Sizzle| AND |@Elemental Cut|"
+      "requires": "|Friendship Access| AND |@Sizzle| AND |@Elemental Cut|"
     },
     {
       "name": "Green Gardens - Room 4 (Piece 5) - Second Large Bomb 3",
@@ -2333,7 +2333,7 @@
         "Dreamland - Green Gardens",
         "Picture Piece"
       ],
-      "requires": "|@Ally| AND |@Sizzle| AND |@Elemental Cut|"
+      "requires": "|Friendship Access| AND |@Sizzle| AND |@Elemental Cut|"
     },
     {
       "name": "Green Gardens - Room 4 (Piece 6) - Burning Log 1",
@@ -2342,7 +2342,7 @@
         "Dreamland - Green Gardens",
         "Picture Piece"
       ],
-      "requires": "|@Ally| AND (|@Cold| OR |@Paint|)"
+      "requires": "|Friendship Access| AND (|@Cold| OR |@Paint|)"
     },
     {
       "name": "Green Gardens - Room 4 (Piece 7) - Burning Log 2",
@@ -2351,7 +2351,7 @@
         "Dreamland - Green Gardens",
         "Picture Piece"
       ],
-      "requires": "|@Ally| AND (|@Cold| OR |@Paint|)"
+      "requires": "|Friendship Access| AND (|@Cold| OR |@Paint|)"
     },
     {
       "name": "Green Gardens - Room 4 (Blue Star 1) - Final Friend Cork 1",
@@ -2360,7 +2360,7 @@
         "Dreamland - Green Gardens",
         "Blue Point Star"
       ],
-      "requires": "|@Ally|"
+      "requires": "|Friendship Access|"
     },
     {
       "name": "Green Gardens - Room 4 (Blue Star 2) - Final Friend Cork 2",
@@ -2369,7 +2369,7 @@
         "Dreamland - Green Gardens",
         "Blue Point Star"
       ],
-      "requires": "|@Ally|"
+      "requires": "|Friendship Access|"
     },
     {
       "name": "Green Gardens - Room 4 (Blue Star 3) - Final Friend Cork 3",
@@ -2378,7 +2378,7 @@
         "Dreamland - Green Gardens",
         "Blue Point Star"
       ],
-      "requires": "|@Ally|"
+      "requires": "|Friendship Access|"
     },
     {
       "name": "Green Gardens - Clear",
@@ -2386,7 +2386,7 @@
       "category": [
         "Dreamland - Green Gardens"
       ],
-      "requires": "|@Ally|"
+      "requires": "|Friendship Access|"
     },
     {
       "name": "Donut Dome - Big Switch",
@@ -2526,7 +2526,7 @@
       "category": [
         "Dreamland - Honey Hill"
       ],
-      "requires": "(|@Long| AND |@Sizzle|) OR |Cook|"
+      "requires": "(|@Long| AND |@Sizzle|) OR |Cook Get|"
     },
     {
       "name": "Honey Hill - Rare Picture Piece",
@@ -2534,7 +2534,7 @@
       "category": [
         "Dreamland - Honey Hill"
       ],
-      "requires": "|@Ally| AND (|@Sizzle| OR |Cook|)"
+      "requires": "|Friendship Access| AND (|@Sizzle| OR |Cook Get|)"
     },
     {
       "name": "Honey Hill - Room 1 (Piece 1) - Boar Pit",
@@ -2579,7 +2579,7 @@
         "Dreamland - Honey Hill",
         "Picture Piece"
       ],
-      "requires": "|@Ally|"
+      "requires": "|Friendship Access|"
     },
     {
       "name": "Honey Hill - Room 2 (Piece 2) - Exit Grass 1",
@@ -2606,7 +2606,7 @@
         "Dreamland - Honey Hill",
         "Picture Piece"
       ],
-      "requires": "|@Ally|"
+      "requires": "|Friendship Access|"
     },
     {
       "name": "Honey Hill - Room 4b (Piece 1) - Big Switch 1",
@@ -2615,7 +2615,7 @@
         "Dreamland - Honey Hill",
         "Picture Piece"
       ],
-      "requires": "(|@Long| AND |@Sizzle|) OR |Cook|"
+      "requires": "(|@Long| AND |@Sizzle|) OR |Cook Get|"
     },
     {
       "name": "Honey Hill - Room 4b (Piece 2) - Big Switch 2",
@@ -2624,7 +2624,7 @@
         "Dreamland - Honey Hill",
         "Picture Piece"
       ],
-      "requires": "(|@Long| AND |@Sizzle|) OR |Cook|"
+      "requires": "(|@Long| AND |@Sizzle|) OR |Cook Get|"
     },
     {
       "name": "Honey Hill - Room 4b (1up 1) - Big Switch",
@@ -2633,7 +2633,7 @@
         "Dreamland - Honey Hill",
         "Extra Life"
       ],
-      "requires": "(|@Long| AND |@Sizzle|) OR |Cook|"
+      "requires": "(|@Long| AND |@Sizzle|) OR |Cook Get|"
     },
     {
       "name": "Honey Hill - Room 5 (Piece 1) - Ladder Grass",
@@ -2650,7 +2650,7 @@
       "category": [
         "Dreamland - Honey Hill"
       ],
-      "requires": "|@Ally|"
+      "requires": "|Friendship Access|"
     },
     {
       "region": "Dreamland - Fruity Forest",
@@ -2897,7 +2897,7 @@
         "Dreamland - Clash at Castle Dedede",
         "Picture Piece"
       ],
-      "requires": "|@Ally|"
+      "requires": "|Friendship Access|"
     },
     {
       "name": "Clash at Castle Dedede - Room 5b (1up 1) - Before Bonkers",
@@ -2906,7 +2906,7 @@
         "Dreamland - Clash at Castle Dedede",
         "Extra Life"
       ],
-      "requires": "|@Ally|"
+      "requires": "|Friendship Access|"
     },
     {
       "name": "Clash at Castle Dedede - Room 5b (Piece 1) - Secret Bonkers Reward 1",
@@ -2915,7 +2915,7 @@
         "Dreamland - Clash at Castle Dedede",
         "Picture Piece"
       ],
-      "requires": "|@Ally|"
+      "requires": "|Friendship Access|"
     },
     {
       "name": "Clash at Castle Dedede - Room 5b (Piece 2) - Secret Bonkers Reward 2",
@@ -2924,7 +2924,7 @@
         "Dreamland - Clash at Castle Dedede",
         "Picture Piece"
       ],
-      "requires": "|@Ally|"
+      "requires": "|Friendship Access|"
     },
     {
       "name": "Clash at Castle Dedede - Room 5b (Piece 3) - Secret Bonkers Reward 3",
@@ -2933,7 +2933,7 @@
         "Dreamland - Clash at Castle Dedede",
         "Picture Piece"
       ],
-      "requires": "|@Ally|"
+      "requires": "|Friendship Access|"
     },
     {
       "name": "Clash at Castle Dedede - Room 5b (Piece 4) - Secret Bonkers Reward 4",
@@ -2942,7 +2942,7 @@
         "Dreamland - Clash at Castle Dedede",
         "Picture Piece"
       ],
-      "requires": "|@Ally|"
+      "requires": "|Friendship Access|"
     },
     {
       "name": "Clash at Castle Dedede - Room 5b (Piece 5) - Secret Bonkers Reward 5",
@@ -2951,7 +2951,7 @@
         "Dreamland - Clash at Castle Dedede",
         "Picture Piece"
       ],
-      "requires": "|@Ally|"
+      "requires": "|Friendship Access|"
     },
     {
       "name": "Clash at Castle Dedede - Room 5b (Piece 6) - Secret Bonkers Reward 6",
@@ -2960,7 +2960,7 @@
         "Dreamland - Clash at Castle Dedede",
         "Picture Piece"
       ],
-      "requires": "|@Ally|"
+      "requires": "|Friendship Access|"
     },
     {
       "name": "Clash at Castle Dedede - Room 5b (Piece 7) - Secret Bonkers Reward 7",
@@ -2969,7 +2969,7 @@
         "Dreamland - Clash at Castle Dedede",
         "Picture Piece"
       ],
-      "requires": "|@Ally|"
+      "requires": "|Friendship Access|"
     },
     {
       "name": "Clash at Castle Dedede - Room 5b (Piece 8) - Secret Bonkers Reward 8",
@@ -2978,7 +2978,7 @@
         "Dreamland - Clash at Castle Dedede",
         "Picture Piece"
       ],
-      "requires": "|@Ally|"
+      "requires": "|Friendship Access|"
     },
     {
       "name": "Clash at Castle Dedede - Room 5b (1up 2) - Exit Prize",
@@ -2987,7 +2987,7 @@
         "Dreamland - Clash at Castle Dedede",
         "Extra Life"
       ],
-      "requires": "|@Ally|"
+      "requires": "|Friendship Access|"
     },
     {
       "name": "Clash at Castle Dedede - Room 5b (Piece 9) - Exit Prize 1",
@@ -2996,7 +2996,7 @@
         "Dreamland - Clash at Castle Dedede",
         "Picture Piece"
       ],
-      "requires": "|@Ally|"
+      "requires": "|Friendship Access|"
     },
     {
       "name": "Clash at Castle Dedede - Room 5b (Piece 10) - Exit Prize 2",
@@ -3005,7 +3005,7 @@
         "Dreamland - Clash at Castle Dedede",
         "Picture Piece"
       ],
-      "requires": "|@Ally|"
+      "requires": "|Friendship Access|"
     },
     {
       "name": "Clash at Castle Dedede - Room 5b (Piece 11) - Exit Prize 3",
@@ -3014,7 +3014,7 @@
         "Dreamland - Clash at Castle Dedede",
         "Picture Piece"
       ],
-      "requires": "|@Ally|"
+      "requires": "|Friendship Access|"
     },
     {
       "name": "Clash at Castle Dedede - Befriend King Dedede",
@@ -3022,7 +3022,7 @@
       "category": [
         "Dreamland - Clash at Castle Dedede"
       ],
-      "requires": "|@Ally|"
+      "requires": "|Friendship Access|"
     },
     {
       "name": "Clash at Castle Dedede - Clear",
@@ -3030,7 +3030,7 @@
       "category": [
         "Dreamland - Clash at Castle Dedede"
       ],
-      "requires": "|@Ally|"
+      "requires": "|Friendship Access|"
     },
     {
       "name": "Extra Eclair - Rare Picture Piece",
@@ -3038,7 +3038,7 @@
       "category": [
         "Dreamland - Extra Eclair"
       ],
-      "requires": "(|@Cut| OR |Artist| OR (|@Bluster| AND |Marx|) OR (|@Blizzard| AND |Water|)) AND (|@Sizzle| OR |Cook|)"
+      "requires": "(|@Cut| OR |Artist Get| OR (|@Bluster| AND |Marx Get|) OR (|@Blizzard| AND |Water Get|)) AND (|@Sizzle| OR |Cook Get|)"
     },
     {
       "name": "Extra Eclair - Room 2 (Piece 1) - Third Switch Fork 1",
@@ -3065,7 +3065,7 @@
         "Dreamland - Extra Eclair",
         "Picture Piece"
       ],
-      "requires": "|@Cut| OR |Artist| OR (|@Bluster| AND |Marx|) OR (|@Blizzard| AND |Water|)"
+      "requires": "|@Cut| OR |Artist Get| OR (|@Bluster| AND |Marx Get|) OR (|@Blizzard| AND |Water Get|)"
     },
     {
       "name": "Extra Eclair - Room 3 (Piece 2) - Key Gate 2",
@@ -3074,7 +3074,7 @@
         "Dreamland - Extra Eclair",
         "Picture Piece"
       ],
-      "requires": "|@Cut| OR |Artist| OR (|@Bluster| AND |Marx|) OR (|@Blizzard| AND |Water|)"
+      "requires": "|@Cut| OR |Artist Get| OR (|@Bluster| AND |Marx Get|) OR (|@Blizzard| AND |Water Get|)"
     },
     {
       "name": "Extra Eclair - Room 3 (Piece 3) - Key Gate 3",
@@ -3083,7 +3083,7 @@
         "Dreamland - Extra Eclair",
         "Picture Piece"
       ],
-      "requires": "|@Cut| OR |Artist| OR (|@Bluster| AND |Marx|) OR (|@Blizzard| AND |Water|)"
+      "requires": "|@Cut| OR |Artist Get| OR (|@Bluster| AND |Marx Get|) OR (|@Blizzard| AND |Water Get|)"
     },
     {
       "name": "Extra Eclair - Room 3b (Blue Star 1) - Team Cannon 1",
@@ -3092,7 +3092,7 @@
         "Dreamland - Extra Eclair",
         "Blue Point Star"
       ],
-      "requires": "(|@Cut| OR |Artist| OR (|@Bluster| AND |Marx|) OR (|@Blizzard| AND |Water|)) AND (|@Sizzle| OR |Cook|)"
+      "requires": "(|@Cut| OR |Artist Get| OR (|@Bluster| AND |Marx Get|) OR (|@Blizzard| AND |Water Get|)) AND (|@Sizzle| OR |Cook Get|)"
     },
     {
       "name": "Extra Eclair - Room 3b (Blue Star 2) - Team Cannon 2",
@@ -3101,7 +3101,7 @@
         "Dreamland - Extra Eclair",
         "Blue Point Star"
       ],
-      "requires": "(|@Cut| OR |Artist| OR (|@Bluster| AND |Marx|) OR (|@Blizzard| AND |Water|)) AND (|@Sizzle| OR |Cook|)"
+      "requires": "(|@Cut| OR |Artist Get| OR (|@Bluster| AND |Marx Get|) OR (|@Blizzard| AND |Water Get|)) AND (|@Sizzle| OR |Cook Get|)"
     },
     {
       "name": "Extra Eclair - Room 3b (Blue Star 3) - Team Cannon 3",
@@ -3110,7 +3110,7 @@
         "Dreamland - Extra Eclair",
         "Blue Point Star"
       ],
-      "requires": "(|@Cut| OR |Artist| OR (|@Bluster| AND |Marx|) OR (|@Blizzard| AND |Water|)) AND (|@Sizzle| OR |Cook|)"
+      "requires": "(|@Cut| OR |Artist Get| OR (|@Bluster| AND |Marx Get|) OR (|@Blizzard| AND |Water Get|)) AND (|@Sizzle| OR |Cook Get|)"
     },
     {
       "name": "Extra Eclair - Room 4 (Piece 1) - Giant Waddle Escape",
@@ -3207,7 +3207,7 @@
       "category": [
         "Pop Star - Friendly Field"
       ],
-      "requires": "|@Bluster| OR (|@Sizzle| OR |Cook|)"
+      "requires": "|@Bluster| OR (|@Sizzle| OR |Cook Get|)"
     },
     {
       "name": "Friendly Field - Room 1 (Piece 1) - Leaf Pile Chest",
@@ -3216,7 +3216,7 @@
         "Pop Star - Friendly Field",
         "Picture Piece"
       ],
-      "requires": "|@Bluster| OR (|@Sizzle| OR |Cook|)"
+      "requires": "|@Bluster| OR (|@Sizzle| OR |Cook Get|)"
     },
     {
       "name": "Friendly Field - Room 2 (Piece 1) - Fan Platform Chest 1",
@@ -3243,7 +3243,7 @@
         "Pop Star - Friendly Field",
         "Picture Piece"
       ],
-      "requires": "|@Bluster| AND (|@Cut| OR |Artist| OR |Marx| OR (|@Blizzard| AND |Water|))"
+      "requires": "|@Bluster| AND (|@Cut| OR |Artist Get| OR |Marx Get| OR (|@Blizzard| AND |Water Get|))"
     },
     {
       "name": "Friendly Field - Room 3 (Piece 1) - Fan Item Diamond 1",
@@ -3270,7 +3270,7 @@
         "Pop Star - Friendly Field",
         "Extra Life"
       ],
-      "requires": "|@Bluster| OR (|@Sizzle| OR |Cook|)"
+      "requires": "|@Bluster| OR (|@Sizzle| OR |Cook Get|)"
     },
     {
       "name": "Friendly Field - Room 3c (Piece 1) - Big Switch 1",
@@ -3279,7 +3279,7 @@
         "Pop Star - Friendly Field",
         "Picture Piece"
       ],
-      "requires": "|@Bluster| OR (|@Sizzle| OR |Cook|)"
+      "requires": "|@Bluster| OR (|@Sizzle| OR |Cook Get|)"
     },
     {
       "name": "Friendly Field - Room 3c (Piece 2) - Big Switch 2",
@@ -3288,7 +3288,7 @@
         "Pop Star - Friendly Field",
         "Picture Piece"
       ],
-      "requires": "|@Bluster| OR (|@Sizzle| OR |Cook|)"
+      "requires": "|@Bluster| OR (|@Sizzle| OR |Cook Get|)"
     },
     {
       "name": "Friendly Field - Room 4 (Piece 1) - Friend Circle Jump",
@@ -3297,7 +3297,7 @@
         "Pop Star - Friendly Field",
         "Picture Piece"
       ],
-      "requires": "|@Ally| AND |Friend Circle|"
+      "requires": "|Friendship Access| AND |Friend Circle|"
     },
     {
       "name": "Friendly Field - Room 5 (Piece 1) - Friend Circle Third Jump",
@@ -3306,7 +3306,7 @@
         "Pop Star - Friendly Field",
         "Picture Piece"
       ],
-      "requires": "|@Ally| AND |Friend Circle|"
+      "requires": "|Friendship Access| AND |Friend Circle|"
     },
     {
       "name": "Friendly Field - Room 5 (1up 1) - Exit Reward",
@@ -3315,7 +3315,7 @@
         "Pop Star - Friendly Field",
         "Extra Life"
       ],
-      "requires": "|@Ally| AND |Friend Circle|"
+      "requires": "|Friendship Access| AND |Friend Circle|"
     },
     {
       "name": "Friendly Field - Rare Picture Piece",
@@ -3339,7 +3339,7 @@
       "category": [
         "Pop Star - Reef Resort"
       ],
-      "requires": "(|@Sizzle| OR |Cook|) AND (|@Blizzard| OR |Parasol|)"
+      "requires": "(|@Sizzle| OR |Cook Get|) AND (|@Blizzard| OR |Parasol Get|)"
     },
     {
       "name": "Reef Resort - Rare Picture Piece",
@@ -3356,7 +3356,7 @@
         "Pop Star - Reef Resort",
         "Extra Life"
       ],
-      "requires": "(|@Sizzle| OR |Cook|) AND (|Parasol| OR |@Blizzard|)"
+      "requires": "(|@Sizzle| OR |Cook Get|) AND (|Parasol Get| OR |@Blizzard|)"
     },
     {
       "name": "Reef Resort - Room 1b (Piece 1) - Chumbrella Tutorial 1",
@@ -3365,7 +3365,7 @@
         "Pop Star - Reef Resort",
         "Picture Piece"
       ],
-      "requires": "(|@Sizzle| OR |Cook|) AND (|Parasol| OR |@Blizzard|)"
+      "requires": "(|@Sizzle| OR |Cook Get|) AND (|Parasol Get| OR |@Blizzard|)"
     },
     {
       "name": "Reef Resort - Room 1b (Piece 2) - Chumbrella Tutorial 2",
@@ -3374,7 +3374,7 @@
         "Pop Star - Reef Resort",
         "Picture Piece"
       ],
-      "requires": "(|@Sizzle| OR |Cook|) AND (|Parasol| OR |@Blizzard|)"
+      "requires": "(|@Sizzle| OR |Cook Get|) AND (|Parasol Get| OR |@Blizzard|)"
     },
     {
       "name": "Reef Resort - Room 2 (Piece 1) - Below Third Octagon",
@@ -3401,7 +3401,7 @@
         "Pop Star - Reef Resort",
         "Picture Piece"
       ],
-      "requires": "(|@Sizzle| OR |Cook|) AND (|Parasol| OR |@Blizzard|)"
+      "requires": "(|@Sizzle| OR |Cook Get|) AND (|Parasol Get| OR |@Blizzard|)"
     },
     {
       "name": "Reef Resort - Room 3 (Piece 2) - Twin Waterfall Puzzle 2",
@@ -3410,7 +3410,7 @@
         "Pop Star - Reef Resort",
         "Picture Piece"
       ],
-      "requires": "(|@Sizzle| OR |Cook|) AND (|Parasol| OR |@Blizzard|)"
+      "requires": "(|@Sizzle| OR |Cook Get|) AND (|Parasol Get| OR |@Blizzard|)"
     },
     {
       "name": "Reef Resort - Room 3b (1up 1) - Big Switch",
@@ -3419,7 +3419,7 @@
         "Pop Star - Reef Resort",
         "Extra Life"
       ],
-      "requires": "(|@Sizzle| OR |Cook|) AND (|Parasol| OR |@Blizzard|)"
+      "requires": "(|@Sizzle| OR |Cook Get|) AND (|Parasol Get| OR |@Blizzard|)"
     },
     {
       "name": "Reef Resort - Room 3b (Piece 1) - Big Switch 1",
@@ -3428,7 +3428,7 @@
         "Pop Star - Reef Resort",
         "Picture Piece"
       ],
-      "requires": "(|@Sizzle| OR |Cook|) AND (|Parasol| OR |@Blizzard|)"
+      "requires": "(|@Sizzle| OR |Cook Get|) AND (|Parasol Get| OR |@Blizzard|)"
     },
     {
       "name": "Reef Resort - Room 3b (Piece 2) - Big Switch 2",
@@ -3437,7 +3437,7 @@
         "Pop Star - Reef Resort",
         "Picture Piece"
       ],
-      "requires": "(|@Sizzle| OR |Cook|) AND (|Parasol| OR |@Blizzard|)"
+      "requires": "(|@Sizzle| OR |Cook Get|) AND (|Parasol Get| OR |@Blizzard|)"
     },
     {
       "name": "Reef Resort - Room 4 (Piece 1) - Ally Bomb Wall",
@@ -3446,7 +3446,7 @@
         "Pop Star - Reef Resort",
         "Picture Piece"
       ],
-      "requires": "|@Ally|"
+      "requires": "|Friendship Access|"
     },
     {
       "name": "Reef Resort - Room 5 (Piece 1) - First Lake Depths",
@@ -3455,7 +3455,7 @@
         "Pop Star - Reef Resort",
         "Picture Piece"
       ],
-      "requires": "|@Ally|"
+      "requires": "|Friendship Access|"
     },
     {
       "name": "Reef Resort - Clear",
@@ -3463,7 +3463,7 @@
       "category": [
         "Pop Star - Reef Resort"
       ],
-      "requires": "|@Ally|"
+      "requires": "|Friendship Access|"
     },
     {
       "name": "Inside Islands - Rare Picture Piece",
@@ -3586,7 +3586,7 @@
       "category": [
         "Pop Star - Echo's Edge"
       ],
-      "requires": "|@Ally| AND |Friend Bridge|"
+      "requires": "|Friendship Access| AND |Friend Bridge|"
     },
     {
       "name": "Echo's Edge - Room 2 (Piece 1) - Third Igloo Switch",
@@ -3595,7 +3595,7 @@
         "Pop Star - Echo's Edge",
         "Picture Piece"
       ],
-      "requires": "(|@Sizzle| OR |Cook|) OR |@Screen Clear| OR |Staff| OR |Plasma| OR |ESP| OR |Marx| OR |Taranza| OR (|@Zap| AND (|Susie| OR |Yo-Yo| OR |Sword|))"
+      "requires": "(|@Sizzle| OR |Cook Get|) OR |@Screen Clear| OR |Staff Get| OR |Plasma Get| OR |ESP Get| OR |Marx Get| OR |Taranza Get| OR (|@Zap| AND (|Susie Get| OR |Yo-Yo Get| OR |Sword Get|))"
     },
     {
       "name": "Echo's Edge - Room 2 (Piece 2) - Fourth Igloo Ice Pit",
@@ -3604,7 +3604,7 @@
         "Pop Star - Echo's Edge",
         "Picture Piece"
       ],
-      "requires": "(|@Sizzle| OR |Cook|)"
+      "requires": "(|@Sizzle| OR |Cook Get|)"
     },
     {
       "name": "Echo's Edge - Room 3 (Piece 1) - Frozen Stakes 1",
@@ -3613,7 +3613,7 @@
         "Pop Star - Echo's Edge",
         "Picture Piece"
       ],
-      "requires": "(|@Sizzle| OR |Cook|) AND |@Stake|"
+      "requires": "(|@Sizzle| OR |Cook Get|) AND |@Stake|"
     },
     {
       "name": "Echo's Edge - Room 3 (Piece 2) - Frozen Stakes 2",
@@ -3622,7 +3622,7 @@
         "Pop Star - Echo's Edge",
         "Picture Piece"
       ],
-      "requires": "(|@Sizzle| OR |Cook|) AND |@Stake|"
+      "requires": "(|@Sizzle| OR |Cook Get|) AND |@Stake|"
     },
     {
       "name": "Echo's Edge - Room 4 (Piece 1) - Frozen Stake 1",
@@ -3631,7 +3631,7 @@
         "Pop Star - Echo's Edge",
         "Picture Piece"
       ],
-      "requires": "(|@Sizzle| OR |Cook|) AND |@Stake|"
+      "requires": "(|@Sizzle| OR |Cook Get|) AND |@Stake|"
     },
     {
       "name": "Echo's Edge - Room 4 (Piece 2) - Frozen Stake 2",
@@ -3640,7 +3640,7 @@
         "Pop Star - Echo's Edge",
         "Picture Piece"
       ],
-      "requires": "(|@Sizzle| OR |Cook|) AND |@Stake|"
+      "requires": "(|@Sizzle| OR |Cook Get|) AND |@Stake|"
     },
     {
       "name": "Echo's Edge - Room 5 (1up 1) - Second Cannon Split",
@@ -3667,7 +3667,7 @@
         "Pop Star - Echo's Edge",
         "Picture Piece"
       ],
-      "requires": "|@Ally| AND |Friend Bridge|"
+      "requires": "|Friendship Access| AND |Friend Bridge|"
     },
     {
       "name": "Echo's Edge - Room 6 (Blue Star 1) - Right Exit Crate",
@@ -3676,7 +3676,7 @@
         "Pop Star - Echo's Edge",
         "Blue Point Star"
       ],
-      "requires": "|@Ally| AND |Friend Bridge|"
+      "requires": "|Friendship Access| AND |Friend Bridge|"
     },
     {
       "name": "Echo's Edge - Room 6 (Blue Star 2) - Loop Around Secret",
@@ -3685,7 +3685,7 @@
         "Pop Star - Echo's Edge",
         "Blue Point Star"
       ],
-      "requires": "|@Ally| AND |Friend Bridge|"
+      "requires": "|Friendship Access| AND |Friend Bridge|"
     },
     {
       "name": "Echo's Edge - Room 7 (1up 1) - First Bomb Gate",
@@ -3694,7 +3694,7 @@
         "Pop Star - Echo's Edge",
         "Extra Life"
       ],
-      "requires": "|@Ally| AND |Friend Bridge|"
+      "requires": "|Friendship Access| AND |Friend Bridge|"
     },
     {
       "name": "Echo's Edge - Room 7 (1up 2) - Secret Heart Blocks 1",
@@ -3703,7 +3703,7 @@
         "Pop Star - Echo's Edge",
         "Extra Life"
       ],
-      "requires": "|@Ally| AND |Friend Bridge|"
+      "requires": "|Friendship Access| AND |Friend Bridge|"
     },
     {
       "name": "Echo's Edge - Room 7 (1up 3) - Secret Heart Blocks 2",
@@ -3712,7 +3712,7 @@
         "Pop Star - Echo's Edge",
         "Extra Life"
       ],
-      "requires": "|@Ally| AND |Friend Bridge|"
+      "requires": "|Friendship Access| AND |Friend Bridge|"
     },
     {
       "name": "Echo's Edge - Room 7 (1up 4) - Secret Heart Blocks 3",
@@ -3721,7 +3721,7 @@
         "Pop Star - Echo's Edge",
         "Extra Life"
       ],
-      "requires": "|@Ally| AND |Friend Bridge|"
+      "requires": "|Friendship Access| AND |Friend Bridge|"
     },
     {
       "name": "Echo's Edge - Room 7 (1up 5) - Secret Heart Blocks 4",
@@ -3730,7 +3730,7 @@
         "Pop Star - Echo's Edge",
         "Extra Life"
       ],
-      "requires": "|@Ally| AND |Friend Bridge|"
+      "requires": "|Friendship Access| AND |Friend Bridge|"
     },
     {
       "name": "Echo's Edge - Room 7 (Blue Star 1) - Secret Heart Blocks 1",
@@ -3739,7 +3739,7 @@
         "Pop Star - Echo's Edge",
         "Blue Point Star"
       ],
-      "requires": "|@Ally| AND |Friend Bridge|"
+      "requires": "|Friendship Access| AND |Friend Bridge|"
     },
     {
       "name": "Echo's Edge - Room 7 (Blue Star 2) - Secret Heart Blocks 2",
@@ -3748,7 +3748,7 @@
         "Pop Star - Echo's Edge",
         "Blue Point Star"
       ],
-      "requires": "|@Ally| AND |Friend Bridge|"
+      "requires": "|Friendship Access| AND |Friend Bridge|"
     },
     {
       "name": "Echo's Edge - Room 7 (Piece 1) - Secret Heart Blocks 1",
@@ -3757,7 +3757,7 @@
         "Pop Star - Echo's Edge",
         "Picture Piece"
       ],
-      "requires": "|@Ally| AND |Friend Bridge|"
+      "requires": "|Friendship Access| AND |Friend Bridge|"
     },
     {
       "name": "Echo's Edge - Room 7 (Piece 2) - Secret Heart Blocks 2",
@@ -3766,7 +3766,7 @@
         "Pop Star - Echo's Edge",
         "Picture Piece"
       ],
-      "requires": "|@Ally| AND |Friend Bridge|"
+      "requires": "|Friendship Access| AND |Friend Bridge|"
     },
     {
       "name": "Echo's Edge - Room 7 (Piece 3) - Secret Heart Blocks 3",
@@ -3775,7 +3775,7 @@
         "Pop Star - Echo's Edge",
         "Picture Piece"
       ],
-      "requires": "|@Ally| AND |Friend Bridge|"
+      "requires": "|Friendship Access| AND |Friend Bridge|"
     },
     {
       "name": "Echo's Edge - Room 7 (Piece 4) - Secret Heart Blocks 4",
@@ -3784,7 +3784,7 @@
         "Pop Star - Echo's Edge",
         "Picture Piece"
       ],
-      "requires": "|@Ally| AND |Friend Bridge|"
+      "requires": "|Friendship Access| AND |Friend Bridge|"
     },
     {
       "name": "Echo's Edge - Room 7 (Piece 5) - Secret Heart Blocks 5",
@@ -3793,7 +3793,7 @@
         "Pop Star - Echo's Edge",
         "Picture Piece"
       ],
-      "requires": "|@Ally| AND |Friend Bridge|"
+      "requires": "|Friendship Access| AND |Friend Bridge|"
     },
     {
       "name": "Echo's Edge - Room 7 (Piece 6) - Secret Heart Blocks 6",
@@ -3802,7 +3802,7 @@
         "Pop Star - Echo's Edge",
         "Picture Piece"
       ],
-      "requires": "|@Ally| AND |Friend Bridge|"
+      "requires": "|Friendship Access| AND |Friend Bridge|"
     },
     {
       "name": "Echo's Edge - Room 7 (Piece 7) - Secret Heart Blocks 7",
@@ -3811,7 +3811,7 @@
         "Pop Star - Echo's Edge",
         "Picture Piece"
       ],
-      "requires": "|@Ally| AND |Friend Bridge|"
+      "requires": "|Friendship Access| AND |Friend Bridge|"
     },
     {
       "name": "Echo's Edge - Room 7 (Piece 8) - Secret Heart Blocks 8",
@@ -3820,7 +3820,7 @@
         "Pop Star - Echo's Edge",
         "Picture Piece"
       ],
-      "requires": "|@Ally| AND |Friend Bridge|"
+      "requires": "|Friendship Access| AND |Friend Bridge|"
     },
     {
       "name": "Echo's Edge - Room 7 (Piece 9) - Secret Heart Blocks 9",
@@ -3829,7 +3829,7 @@
         "Pop Star - Echo's Edge",
         "Picture Piece"
       ],
-      "requires": "|@Ally| AND |Friend Bridge|"
+      "requires": "|Friendship Access| AND |Friend Bridge|"
     },
     {
       "name": "Echo's Edge - Clear",
@@ -3837,7 +3837,7 @@
       "category": [
         "Pop Star - Echo's Edge"
       ],
-      "requires": "|@Ally| AND |Friend Bridge|"
+      "requires": "|Friendship Access| AND |Friend Bridge|"
     },
     {
       "name": "Nature's Navel - Big Switch",
@@ -4013,7 +4013,7 @@
       "category": [
         "Pop Star - Duplex Dream"
       ],
-      "requires": "|@Sizzle| AND (|Whip| OR (|Gooey| AND |@Long|))"
+      "requires": "|@Sizzle| AND (|Whip Get| OR (|Gooey Get| AND |@Long|))"
     },
     {
       "name": "Duplex Dream - Room 2 (Piece 1) - Frozen Switch 1",
@@ -4022,7 +4022,7 @@
         "Pop Star - Duplex Dream",
         "Picture Piece"
       ],
-      "requires": "(|@Sizzle| OR |Cook|) OR |@Screen Clear| OR |Staff| OR |Plasma| OR |ESP| OR |Marx| OR |Taranza| OR (|@Zap| AND (|Susie| OR |Yo-Yo| OR |Sword|))"
+      "requires": "(|@Sizzle| OR |Cook Get|) OR |@Screen Clear| OR |Staff Get| OR |Plasma Get| OR |ESP Get| OR |Marx Get| OR |Taranza Get| OR (|@Zap| AND (|Susie Get| OR |Yo-Yo Get| OR |Sword Get|))"
     },
     {
       "name": "Duplex Dream - Room 2 (Piece 2) - Frozen Switch 2",
@@ -4031,7 +4031,7 @@
         "Pop Star - Duplex Dream",
         "Picture Piece"
       ],
-      "requires": "(|@Sizzle| OR |Cook|) OR |@Screen Clear| OR |Staff| OR |Plasma| OR |ESP| OR |Marx| OR |Taranza| OR (|@Zap| AND (|Susie| OR |Yo-Yo| OR |Sword|))"
+      "requires": "(|@Sizzle| OR |Cook Get|) OR |@Screen Clear| OR |Staff Get| OR |Plasma Get| OR |ESP Get| OR |Marx Get| OR |Taranza Get| OR (|@Zap| AND (|Susie Get| OR |Yo-Yo Get| OR |Sword Get|))"
     },
     {
       "name": "Duplex Dream - Room 2 (Piece 3) - Frozen Switch 3",
@@ -4040,7 +4040,7 @@
         "Pop Star - Duplex Dream",
         "Picture Piece"
       ],
-      "requires": "(|@Sizzle| OR |Cook|) OR |@Screen Clear| OR |Staff| OR |Plasma| OR |ESP| OR |Marx| OR |Taranza| OR (|@Zap| AND (|Susie| OR |Yo-Yo| OR |Sword|))"
+      "requires": "(|@Sizzle| OR |Cook Get|) OR |@Screen Clear| OR |Staff Get| OR |Plasma Get| OR |ESP Get| OR |Marx Get| OR |Taranza Get| OR (|@Zap| AND (|Susie Get| OR |Yo-Yo Get| OR |Sword Get|))"
     },
     {
       "name": "Duplex Dream - Room 4 (Piece 1) - Ice Path Near Lava",
@@ -4049,7 +4049,7 @@
         "Pop Star - Duplex Dream",
         "Picture Piece"
       ],
-      "requires": "(|@Sizzle| OR |Cook|)"
+      "requires": "(|@Sizzle| OR |Cook Get|)"
     },
     {
       "name": "Duplex Dream - Room 4b (Piece 1) - Whip Puzzle 1",
@@ -4058,7 +4058,7 @@
         "Pop Star - Duplex Dream",
         "Picture Piece"
       ],
-      "requires": "|@Sizzle| AND (|Whip| OR (|Gooey| AND |@Long|))"
+      "requires": "|@Sizzle| AND (|Whip Get| OR (|Gooey Get| AND |@Long|))"
     },
     {
       "name": "Duplex Dream - Room 4b (Piece 2) - Whip Puzzle 2",
@@ -4067,7 +4067,7 @@
         "Pop Star - Duplex Dream",
         "Picture Piece"
       ],
-      "requires": "|@Sizzle| AND (|Whip| OR (|Gooey| AND |@Long|))"
+      "requires": "|@Sizzle| AND (|Whip Get| OR (|Gooey Get| AND |@Long|))"
     },
     {
       "name": "Duplex Dream - Room 5 (Piece 1) - Windy Leap Above Spikes",
@@ -4128,7 +4128,7 @@
       "category": [
         "Pop Star - Sacred Square"
       ],
-      "requires": "|@Ally| AND |Friend Star| AND |@Star Sizzle| AND |@Star Cold| AND |@Star Cut|"
+      "requires": "|Friendship Access| AND |Friend Star| AND |@Star Sizzle| AND |@Star Cold| AND |@Star Cut|"
     },
     {
       "name": "Sacred Square - Room 1 (Piece 1) - Hidden Behind Hanging Vines",
@@ -4146,7 +4146,7 @@
         "Pop Star - Sacred Square",
         "Picture Piece"
       ],
-      "requires": "|@Ally| AND |Friend Star| AND (|@Star Sizzle| OR |@Star Cut|)"
+      "requires": "|Friendship Access| AND |Friend Star| AND (|@Star Sizzle| OR |@Star Cut|)"
     },
     {
       "name": "Sacred Square - Room 2 (Piece 2) - Friend Star Nut Vine",
@@ -4155,7 +4155,7 @@
         "Pop Star - Sacred Square",
         "Picture Piece"
       ],
-      "requires": "|@Ally| AND |Friend Star| AND |@Star Cut|"
+      "requires": "|Friendship Access| AND |Friend Star| AND |@Star Cut|"
     },
     {
       "name": "Sacred Square - Room 2 (Piece 3) - Friend Star Cracked Walls 1",
@@ -4164,7 +4164,7 @@
         "Pop Star - Sacred Square",
         "Picture Piece"
       ],
-      "requires": "|@Ally| AND |Friend Star|"
+      "requires": "|Friendship Access| AND |Friend Star|"
     },
     {
       "name": "Sacred Square - Room 2 (Piece 4) - Friend Star Cracked Walls 2",
@@ -4173,7 +4173,7 @@
         "Pop Star - Sacred Square",
         "Picture Piece"
       ],
-      "requires": "|@Ally| AND |Friend Star|"
+      "requires": "|Friendship Access| AND |Friend Star|"
     },
     {
       "name": "Sacred Square - Room 3 (Piece 1) - Friend Star Big Chain",
@@ -4182,7 +4182,7 @@
         "Pop Star - Sacred Square",
         "Picture Piece"
       ],
-      "requires": "|@Ally| AND |Friend Star| AND |@Star Cold| AND |@Star Cut|"
+      "requires": "|Friendship Access| AND |Friend Star| AND |@Star Cold| AND |@Star Cut|"
     },
     {
       "name": "Sacred Square - Room 4 (Piece 1) - Friend Star Second Star Trail",
@@ -4191,7 +4191,7 @@
         "Pop Star - Sacred Square",
         "Picture Piece"
       ],
-      "requires": "|@Ally| AND |Friend Star| AND |@Star Cold| AND |@Star Cut|"
+      "requires": "|Friendship Access| AND |Friend Star| AND |@Star Cold| AND |@Star Cut|"
     },
     {
       "name": "Sacred Square - Befriend Meta Knight",
@@ -4199,7 +4199,7 @@
       "category": [
         "Pop Star - Sacred Square"
       ],
-      "requires": "|@Ally| AND |Friend Star| AND |@Star Cold| AND |@Star Cut|"
+      "requires": "|Friendship Access| AND |Friend Star| AND |@Star Cold| AND |@Star Cut|"
     },
     {
       "name": "Sacred Square - Clear",
@@ -4207,7 +4207,7 @@
       "category": [
         "Pop Star - Sacred Square"
       ],
-      "requires": "|@Ally| AND |Friend Star| AND |@Star Cold| AND |@Star Cut|"
+      "requires": "|Friendship Access| AND |Friend Star| AND |@Star Cold| AND |@Star Cut|"
     },
     {
       "name": "Gatehouse Road - Rare Picture Piece",
@@ -4284,7 +4284,7 @@
       "category": [
         "Jambastion - Eastern Wall"
       ],
-      "requires": "|@Ally| AND |Friend Bridge|"
+      "requires": "|Friendship Access| AND |Friend Bridge|"
     },
     {
       "name": "Eastern Wall - Rare Picture Piece",
@@ -4301,7 +4301,7 @@
         "Jambastion - Eastern Wall",
         "Picture Piece"
       ],
-      "requires": "(|@Zap| AND (|Whip| OR |Yo-Yo| OR |Staff| OR |Bandana Waddle Dee| OR |Dark Meta Knight| OR |Marx|)) OR |Plasma| OR |ESP| OR |Beam| OR |Daroach| OR |Taranza|"
+      "requires": "(|@Zap| AND (|Whip Get| OR |Yo-Yo Get| OR |Staff Get| OR |Bandana Waddle Dee Get| OR |Dark Meta Knight Get| OR |Marx Get|)) OR |Plasma Get| OR |ESP Get| OR |Beam Get| OR |Daroach Get| OR |Taranza Get|"
     },
     {
       "name": "Eastern Wall - Room 2 (Piece 2) - Wire Gate 2",
@@ -4310,7 +4310,7 @@
         "Jambastion - Eastern Wall",
         "Picture Piece"
       ],
-      "requires": "(|@Zap| AND (|Whip| OR |Yo-Yo| OR |Staff| OR |Bandana Waddle Dee| OR |Dark Meta Knight| OR |Marx|)) OR |Plasma| OR |ESP| OR |Beam| OR |Daroach| OR |Taranza|"
+      "requires": "(|@Zap| AND (|Whip Get| OR |Yo-Yo Get| OR |Staff Get| OR |Bandana Waddle Dee Get| OR |Dark Meta Knight Get| OR |Marx Get|)) OR |Plasma Get| OR |ESP Get| OR |Beam Get| OR |Daroach Get| OR |Taranza Get|"
     },
     {
       "name": "Eastern Wall - Room 3 (Piece 1) - Wire Gate Chest",
@@ -4319,7 +4319,7 @@
         "Jambastion - Eastern Wall",
         "Picture Piece"
       ],
-      "requires": "(|@Zap| AND (|@Long| OR |Bomb| OR |Sword| OR |Hammer| OR |Ninja| OR |Meta Knight| OR |King Dedede|)) OR |Plasma| OR |ESP| OR |Beam| OR |Adeleine & Ribbon| OR |Daroach| OR |Taranza|"
+      "requires": "(|@Zap| AND (|@Long| OR |Bomb Get| OR |Sword Get| OR |Hammer Get| OR |Ninja Get| OR |Meta Knight Get| OR |King Dedede Get|)) OR |Plasma Get| OR |ESP Get| OR |Beam Get| OR |Adeleine & Ribbon Get| OR |Daroach Get| OR |Taranza Get|"
     },
     {
       "name": "Eastern Wall - Room 4 (Piece 1) - Post Mid-Boss Friend Throw",
@@ -4346,7 +4346,7 @@
         "Jambastion - Eastern Wall",
         "Extra Life"
       ],
-      "requires": "|@Ally| AND |Friend Bridge|"
+      "requires": "|Friendship Access| AND |Friend Bridge|"
     },
     {
       "name": "Eastern Wall - Room 6 (Piece 1) - Big Switch 1",
@@ -4355,7 +4355,7 @@
         "Jambastion - Eastern Wall",
         "Picture Piece"
       ],
-      "requires": "|@Ally| AND |Friend Bridge|"
+      "requires": "|Friendship Access| AND |Friend Bridge|"
     },
     {
       "name": "Eastern Wall - Room 6 (Piece 2) - Big Switch 2",
@@ -4364,7 +4364,7 @@
         "Jambastion - Eastern Wall",
         "Picture Piece"
       ],
-      "requires": "|@Ally| AND |Friend Bridge|"
+      "requires": "|Friendship Access| AND |Friend Bridge|"
     },
     {
       "name": "Eastern Wall - Room 6 (Piece 3) - Exit Bridge 1",
@@ -4373,7 +4373,7 @@
         "Jambastion - Eastern Wall",
         "Picture Piece"
       ],
-      "requires": "|@Ally| AND |Friend Bridge|"
+      "requires": "|Friendship Access| AND |Friend Bridge|"
     },
     {
       "name": "Eastern Wall - Room 6 (Piece 4) - Exit Bridge 2",
@@ -4382,7 +4382,7 @@
         "Jambastion - Eastern Wall",
         "Picture Piece"
       ],
-      "requires": "|@Ally| AND |Friend Bridge|"
+      "requires": "|Friendship Access| AND |Friend Bridge|"
     },
     {
       "name": "Eastern Wall - Room 6 (Piece 5) - Exit Bridge 3",
@@ -4391,7 +4391,7 @@
         "Jambastion - Eastern Wall",
         "Picture Piece"
       ],
-      "requires": "|@Ally| AND |Friend Bridge|"
+      "requires": "|Friendship Access| AND |Friend Bridge|"
     },
     {
       "name": "Eastern Wall - Clear",
@@ -4504,7 +4504,7 @@
       "category": [
         "Jambastion - Longview Corridor"
       ],
-      "requires": "|@Zap| AND (({geoKinesis()}) OR |@Side Stake| OR |Susie|)"
+      "requires": "|@Zap| AND (({geoKinesis()}) OR |@Side Stake| OR |Susie Get|)"
     },
     {
       "name": "Longview Corridor - Rare Picture Piece",
@@ -4522,7 +4522,7 @@
         "Jambastion - Heavenly Hall",
         "Picture Piece"
       ],
-      "requires": "|Longview Corridor| OR (|Heavenly Hall| AND |@Ally| AND |Friend Circle| AND |Friend Bridge| AND |Friend Star|)"
+      "requires": "|Longview Corridor| OR (|Heavenly Hall| AND |Friendship Access| AND |Friend Circle| AND |Friend Bridge| AND |Friend Star|)"
     },
     {
       "name": "Longview Corridor - Room 3b (Piece 1) - Geokinesis Tutorial 1",
@@ -4531,7 +4531,7 @@
         "Jambastion - Longview Corridor",
         "Picture Piece"
       ],
-      "requires": "|@Zap| AND (({geoKinesis()}) OR |@Side Stake| OR |Susie|)"
+      "requires": "|@Zap| AND (({geoKinesis()}) OR |@Side Stake| OR |Susie Get|)"
     },
     {
       "name": "Longview Corridor - Room 3b (Piece 2) - Geokinesis Tutorial 2",
@@ -4540,7 +4540,7 @@
         "Jambastion - Longview Corridor",
         "Picture Piece"
       ],
-      "requires": "|@Zap| AND (({geoKinesis()}) OR |@Side Stake| OR |Susie|)"
+      "requires": "|@Zap| AND (({geoKinesis()}) OR |@Side Stake| OR |Susie Get|)"
     },
     {
       "name": "Longview Corridor - Room 3b (Piece 3) - Geokinesis Tutorial 3",
@@ -4549,7 +4549,7 @@
         "Jambastion - Longview Corridor",
         "Picture Piece"
       ],
-      "requires": "|@Zap| AND (({geoKinesis()}) OR |@Side Stake| OR |Susie|)"
+      "requires": "|@Zap| AND (({geoKinesis()}) OR |@Side Stake| OR |Susie Get|)"
     },
     {
       "name": "Longview Corridor - Room 3 (Piece 1) - Exit Crates 1",
@@ -4594,7 +4594,7 @@
         "Jambastion - Longview Corridor",
         "Extra Life"
       ],
-      "requires": "|@Zap| AND (({geoKinesis()}) OR |@Side Stake| OR |Susie|)"
+      "requires": "|@Zap| AND (({geoKinesis()}) OR |@Side Stake| OR |Susie Get|)"
     },
     {
       "name": "Longview Corridor - Room 4b (Piece 1) - Big Switch 1",
@@ -4603,7 +4603,7 @@
         "Jambastion - Longview Corridor",
         "Picture Piece"
       ],
-      "requires": "|@Zap| AND (({geoKinesis()}) OR |@Side Stake| OR |Susie|)"
+      "requires": "|@Zap| AND (({geoKinesis()}) OR |@Side Stake| OR |Susie Get|)"
     },
     {
       "name": "Longview Corridor - Room 4b (Piece 2) - Big Switch 2",
@@ -4612,7 +4612,7 @@
         "Jambastion - Longview Corridor",
         "Picture Piece"
       ],
-      "requires": "|@Zap| AND (({geoKinesis()}) OR |@Side Stake| OR |Susie|)"
+      "requires": "|@Zap| AND (({geoKinesis()}) OR |@Side Stake| OR |Susie Get|)"
     },
     {
       "name": "Longview Corridor - Room 4b (Piece 3) - On Your Way Out",
@@ -4621,7 +4621,7 @@
         "Jambastion - Longview Corridor",
         "Picture Piece"
       ],
-      "requires": "|@Zap| AND (({geoKinesis()}) OR |@Side Stake| OR |Susie|)"
+      "requires": "|@Zap| AND (({geoKinesis()}) OR |@Side Stake| OR |Susie Get|)"
     },
     {
       "name": "Longview Corridor - Clear",
@@ -4645,7 +4645,7 @@
       "category": [
         "Jambastion - Western Outer Wall"
       ],
-      "requires": "|@Ally|"
+      "requires": "|Friendship Access|"
     },
     {
       "name": "Western Outer Wall - Room 1 (Piece 1) - Between Sliding Floors",
@@ -4717,7 +4717,7 @@
         "Jambastion - Western Outer Wall",
         "Extra Life"
       ],
-      "requires": "|@Ally|"
+      "requires": "|Friendship Access|"
     },
     {
       "name": "Western Outer Wall - Room 4 (Piece 1) - Cannon Gauntlet",
@@ -4726,7 +4726,7 @@
         "Jambastion - Western Outer Wall",
         "Picture Piece"
       ],
-      "requires": "|@Ally|"
+      "requires": "|Friendship Access|"
     },
     {
       "name": "Western Outer Wall - Clear",
@@ -4734,7 +4734,7 @@
       "category": [
         "Jambastion - Western Outer Wall"
       ],
-      "requires": "|@Ally|"
+      "requires": "|Friendship Access|"
     },
     {
       "name": "Sector B - Rare Picture Piece",
@@ -4742,7 +4742,7 @@
       "category": [
         "Jambastion - Sector B"
       ],
-      "requires": "|@Ally| AND |Friend Train|"
+      "requires": "|Friendship Access| AND |Friend Train|"
     },
     {
       "name": "Sector B - Room 2 (Piece 1) - Friend Train First Rocket-Shaped Pillar",
@@ -4751,7 +4751,7 @@
         "Jambastion - Sector B",
         "Picture Piece"
       ],
-      "requires": "|@Ally| AND |Friend Train|"
+      "requires": "|Friendship Access| AND |Friend Train|"
     },
     {
       "name": "Sector B - Room 2 (Piece 2) - Friend Train Second Rocket-Shaped Pillar",
@@ -4760,7 +4760,7 @@
         "Jambastion - Sector B",
         "Picture Piece"
       ],
-      "requires": "|@Ally| AND |Friend Train|"
+      "requires": "|Friendship Access| AND |Friend Train|"
     },
     {
       "name": "Sector B - Room 3 (Piece 1) - Beneath the Grates",
@@ -4769,7 +4769,7 @@
         "Jambastion - Sector B",
         "Picture Piece"
       ],
-      "requires": "|@Ally| AND |Friend Train|"
+      "requires": "|Friendship Access| AND |Friend Train|"
     },
     {
       "name": "Sector B - Room 3 (Piece 2) - Triple Jump",
@@ -4778,7 +4778,7 @@
         "Jambastion - Sector B",
         "Picture Piece"
       ],
-      "requires": "|@Ally| AND |Friend Train|"
+      "requires": "|Friendship Access| AND |Friend Train|"
     },
     {
       "name": "Sector B - Room 4 (Blue Star 1) - Downward Slope Leap of Faith",
@@ -4787,7 +4787,7 @@
         "Jambastion - Sector B",
         "Blue Point Star"
       ],
-      "requires": "|@Ally| AND |Friend Train|"
+      "requires": "|Friendship Access| AND |Friend Train|"
     },
     {
       "name": "Sector B - Room 4 (Piece 1) - Dee Portrait Rocket 1",
@@ -4796,7 +4796,7 @@
         "Jambastion - Sector B",
         "Picture Piece"
       ],
-      "requires": "|@Ally| AND |Friend Train|"
+      "requires": "|Friendship Access| AND |Friend Train|"
     },
     {
       "name": "Sector B - Room 4 (Piece 2) - Dee Portrait Rocket 2",
@@ -4805,7 +4805,7 @@
         "Jambastion - Sector B",
         "Picture Piece"
       ],
-      "requires": "|@Ally| AND |Friend Train|"
+      "requires": "|Friendship Access| AND |Friend Train|"
     },
     {
       "name": "Sector B - Room 5 (Piece 1) - Cannon Ambush 1",
@@ -4814,7 +4814,7 @@
         "Jambastion - Sector B",
         "Picture Piece"
       ],
-      "requires": "|@Ally| AND |Friend Train|"
+      "requires": "|Friendship Access| AND |Friend Train|"
     },
     {
       "name": "Sector B - Room 5 (Piece 2) - Cannon Ambush 2",
@@ -4823,7 +4823,7 @@
         "Jambastion - Sector B",
         "Picture Piece"
       ],
-      "requires": "|@Ally| AND |Friend Train|"
+      "requires": "|Friendship Access| AND |Friend Train|"
     },
     {
       "name": "Sector B - Clear",
@@ -4831,7 +4831,7 @@
       "category": [
         "Jambastion - Sector B"
       ],
-      "requires": "|@Ally| AND |Friend Train|"
+      "requires": "|Friendship Access| AND |Friend Train|"
     },
     {
       "name": "Inner Sanctum - Big Switch",
@@ -4839,7 +4839,7 @@
       "category": [
         "Jambastion - Inner Sanctum"
       ],
-      "requires": "(|@Zap| AND (|Bomb| OR |Sword| OR |Hammer| OR |Ninja| OR |@Long| OR |Marx|)) OR |ESP| OR |Beam| OR |Plasma| OR |The Three Mage-Sisters|"
+      "requires": "(|@Zap| AND (|Bomb Get| OR |Sword Get| OR |Hammer Get| OR |Ninja Get| OR |@Long| OR |Marx Get|)) OR |ESP Get| OR |Beam Get| OR |Plasma Get| OR |The Three Mage-Sisters Get|"
     },
     {
       "name": "Inner Sanctum - Rare Picture Piece",
@@ -4847,7 +4847,7 @@
       "category": [
         "Jambastion - Inner Sanctum"
       ],
-      "requires": "(|@Zap| AND (|Bomb| OR |Staff| OR |Marx| OR |Bandana Waddle Dee|)) OR |ESP| OR |Magolor| OR |The Three Mage-Sisters|"
+      "requires": "(|@Zap| AND (|Bomb Get| OR |Staff Get| OR |Marx Get| OR |Bandana Waddle Dee Get|)) OR |ESP Get| OR |Magolor Get| OR |The Three Mage-Sisters Get|"
     },
     {
       "name": "Inner Sanctum - Room 2 (Piece 1) - Pit Crate",
@@ -4865,7 +4865,7 @@
         "Jambastion - Inner Sanctum",
         "Picture Piece"
       ],
-      "requires": "(|@Zap| AND (|Bomb| OR |Staff| OR |Marx| OR |Bandana Waddle Dee|)) OR |ESP| OR |Magolor| OR |The Three Mage-Sisters|"
+      "requires": "(|@Zap| AND (|Bomb Get| OR |Staff Get| OR |Marx Get| OR |Bandana Waddle Dee Get|)) OR |ESP Get| OR |Magolor Get| OR |The Three Mage-Sisters Get|"
     },
     {
       "name": "Inner Sanctum - Room 2b (Piece 2) - Zap Bomb Puzzle 2",
@@ -4874,7 +4874,7 @@
         "Jambastion - Inner Sanctum",
         "Picture Piece"
       ],
-      "requires": "(|@Zap| AND (|Bomb| OR |Staff| OR |Marx| OR |Bandana Waddle Dee|)) OR |ESP| OR |Magolor| OR |The Three Mage-Sisters|"
+      "requires": "(|@Zap| AND (|Bomb Get| OR |Staff Get| OR |Marx Get| OR |Bandana Waddle Dee Get|)) OR |ESP Get| OR |Magolor Get| OR |The Three Mage-Sisters Get|"
     },
     {
       "name": "Inner Sanctum - Room 2 (Piece 2) - Crate Beneath Floaty",
@@ -4910,7 +4910,7 @@
         "Jambastion - Inner Sanctum",
         "Picture Piece"
       ],
-      "requires": "(|@Zap| AND (|Bomb| OR |Sword| OR |Hammer| OR |Ninja| OR |@Long| OR |Marx|)) OR |ESP| OR |Beam| OR |Plasma| OR |The Three Mage-Sisters|"
+      "requires": "(|@Zap| AND (|Bomb Get| OR |Sword Get| OR |Hammer Get| OR |Ninja Get| OR |@Long| OR |Marx Get|)) OR |ESP Get| OR |Beam Get| OR |Plasma Get| OR |The Three Mage-Sisters Get|"
     },
     {
       "name": "Inner Sanctum - Room 3b (1up 1) - Big Switch",
@@ -4919,7 +4919,7 @@
         "Jambastion - Inner Sanctum",
         "Extra Life"
       ],
-      "requires": "(|@Zap| AND (|Bomb| OR |Sword| OR |Hammer| OR |Ninja| OR |@Long| OR |Marx|)) OR |ESP| OR |Beam| OR |Plasma| OR |The Three Mage-Sisters|"
+      "requires": "(|@Zap| AND (|Bomb Get| OR |Sword Get| OR |Hammer Get| OR |Ninja Get| OR |@Long| OR |Marx Get|)) OR |ESP Get| OR |Beam Get| OR |Plasma Get| OR |The Three Mage-Sisters Get|"
     },
     {
       "name": "Inner Sanctum - Room 3b (Piece 1) - Big Switch 1",
@@ -4928,7 +4928,7 @@
         "Jambastion - Inner Sanctum",
         "Picture Piece"
       ],
-      "requires": "(|@Zap| AND (|Bomb| OR |Sword| OR |Hammer| OR |Ninja| OR |@Long| OR |Marx|)) OR |ESP| OR |Beam| OR |Plasma| OR |The Three Mage-Sisters|"
+      "requires": "(|@Zap| AND (|Bomb Get| OR |Sword Get| OR |Hammer Get| OR |Ninja Get| OR |@Long| OR |Marx Get|)) OR |ESP Get| OR |Beam Get| OR |Plasma Get| OR |The Three Mage-Sisters Get|"
     },
     {
       "name": "Inner Sanctum - Room 3b (Piece 2) - Big Switch 2",
@@ -4937,7 +4937,7 @@
         "Jambastion - Inner Sanctum",
         "Picture Piece"
       ],
-      "requires": "(|@Zap| AND (|Bomb| OR |Sword| OR |Hammer| OR |Ninja| OR |@Long| OR |Marx|)) OR |ESP| OR |Beam| OR |Plasma| OR |The Three Mage-Sisters|"
+      "requires": "(|@Zap| AND (|Bomb Get| OR |Sword Get| OR |Hammer Get| OR |Ninja Get| OR |@Long| OR |Marx Get|)) OR |ESP Get| OR |Beam Get| OR |Plasma Get| OR |The Three Mage-Sisters Get|"
     },
     {
       "name": "Inner Sanctum - Clear",
@@ -5050,7 +5050,7 @@
       "category": [
         "Jambastion - Heavenly Hall"
       ],
-      "requires": "|@Ally| AND (|Friend Circle| AND |Friend Bridge| AND |Friend Star|)"
+      "requires": "|Friendship Access| AND (|Friend Circle| AND |Friend Bridge| AND |Friend Star|)"
     },
     {
       "name": "Heavenly Hall - Evacuation Room 2 (Piece 1) - Friend Circle Breakaway Stairs 1",
@@ -5059,7 +5059,7 @@
         "Jambastion - Heavenly Hall",
         "Picture Piece"
       ],
-      "requires": "|@Ally| AND |Friend Circle|"
+      "requires": "|Friendship Access| AND |Friend Circle|"
     },
     {
       "name": "Heavenly Hall - Evacuation Room 2 (Piece 2) - Friend Circle Breakaway Stairs 2",
@@ -5068,7 +5068,7 @@
         "Jambastion - Heavenly Hall",
         "Picture Piece"
       ],
-      "requires": "|@Ally| AND |Friend Circle|"
+      "requires": "|Friendship Access| AND |Friend Circle|"
     },
     {
       "name": "Heavenly Hall - Evacuation Room 3 (Piece 1) - Friend Circle Spotty Bridge",
@@ -5077,7 +5077,7 @@
         "Jambastion - Heavenly Hall",
         "Picture Piece"
       ],
-      "requires": "|@Ally| AND |Friend Circle|"
+      "requires": "|Friendship Access| AND |Friend Circle|"
     },
     {
       "name": "Heavenly Hall - Evacuation Room 4 (1up 1) - Friend Circle Outer Wall",
@@ -5086,7 +5086,7 @@
         "Jambastion - Heavenly Hall",
         "Extra Life"
       ],
-      "requires": "|@Ally| AND |Friend Circle|"
+      "requires": "|Friendship Access| AND |Friend Circle|"
     },
     {
       "name": "Heavenly Hall - Evacuation Room 6 (Piece 1) - Friend Star Second Wall Diamond",
@@ -5095,7 +5095,7 @@
         "Jambastion - Heavenly Hall",
         "Picture Piece"
       ],
-      "requires": "|@Ally| AND |Friend Circle| AND |Friend Bridge| AND |Friend Star|"
+      "requires": "|Friendship Access| AND |Friend Circle| AND |Friend Bridge| AND |Friend Star|"
     },
     {
       "name": "Heavenly Hall - Evacuation Room 6 (Piece 2) - Friend Star Above Exit",
@@ -5104,7 +5104,7 @@
         "Jambastion - Heavenly Hall",
         "Picture Piece"
       ],
-      "requires": "|@Ally| AND |Friend Circle| AND |Friend Bridge| AND |Friend Star|"
+      "requires": "|Friendship Access| AND |Friend Circle| AND |Friend Bridge| AND |Friend Star|"
     },
     {
       "name": "Heavenly Hall - Evacuation Room 7 (1up 1) - Friend Star Longview Saws",
@@ -5113,7 +5113,7 @@
         "Jambastion - Heavenly Hall",
         "Extra Life"
       ],
-      "requires": "|@Ally| AND |Friend Circle| AND |Friend Bridge| AND |Friend Star|"
+      "requires": "|Friendship Access| AND |Friend Circle| AND |Friend Bridge| AND |Friend Star|"
     },
     {
       "name": "Heavenly Hall - Evacuation Room 9 (Piece 1) - Friend Star Breakable Wall Exit",
@@ -5122,7 +5122,7 @@
         "Jambastion - Heavenly Hall",
         "Picture Piece"
       ],
-      "requires": "|@Ally| AND |Friend Circle| AND |Friend Bridge| AND |Friend Star|"
+      "requires": "|Friendship Access| AND |Friend Circle| AND |Friend Bridge| AND |Friend Star|"
     },
     {
       "name": "Heavenly Hall - Room H (Piece 1) - L",
@@ -5131,7 +5131,7 @@
         "Jambastion - Heavenly Hall",
         "Picture Piece"
       ],
-      "requires": "|@Ally| AND |Friend Circle| AND |Friend Bridge| AND |Friend Star| AND |Trip Ticket No. 86|"
+      "requires": "|Friendship Access| AND |Friend Circle| AND |Friend Bridge| AND |Friend Star| AND |Trip Ticket No. 86|"
     },
     {
       "name": "Heavenly Hall - Room H (Blue Star 1) - L 1",
@@ -5140,7 +5140,7 @@
         "Jambastion - Heavenly Hall",
         "Blue Point Star"
       ],
-      "requires": "|@Ally| AND |Friend Circle| AND |Friend Bridge| AND |Friend Star| AND |Trip Ticket No. 86|"
+      "requires": "|Friendship Access| AND |Friend Circle| AND |Friend Bridge| AND |Friend Star| AND |Trip Ticket No. 86|"
     },
     {
       "name": "Heavenly Hall - Room H (Blue Star 2) - L 2",
@@ -5149,7 +5149,7 @@
         "Jambastion - Heavenly Hall",
         "Blue Point Star"
       ],
-      "requires": "|@Ally| AND |Friend Circle| AND |Friend Bridge| AND |Friend Star| AND |Trip Ticket No. 86|"
+      "requires": "|Friendship Access| AND |Friend Circle| AND |Friend Bridge| AND |Friend Star| AND |Trip Ticket No. 86|"
     },
     {
       "name": "Heavenly Hall - Room H (Piece 2) - A",
@@ -5158,7 +5158,7 @@
         "Jambastion - Heavenly Hall",
         "Picture Piece"
       ],
-      "requires": "|@Ally| AND |Friend Circle| AND |Friend Bridge| AND |Friend Star| AND |Trip Ticket No. 86|"
+      "requires": "|Friendship Access| AND |Friend Circle| AND |Friend Bridge| AND |Friend Star| AND |Trip Ticket No. 86|"
     },
     {
       "name": "Heavenly Hall - Room H (1up 1) - A 1",
@@ -5167,7 +5167,7 @@
         "Jambastion - Heavenly Hall",
         "Extra Life"
       ],
-      "requires": "|@Ally| AND |Friend Circle| AND |Friend Bridge| AND |Friend Star| AND |Trip Ticket No. 86|"
+      "requires": "|Friendship Access| AND |Friend Circle| AND |Friend Bridge| AND |Friend Star| AND |Trip Ticket No. 86|"
     },
     {
       "name": "Heavenly Hall - Room H (1up 2) - A 2",
@@ -5176,7 +5176,7 @@
         "Jambastion - Heavenly Hall",
         "Extra Life"
       ],
-      "requires": "|@Ally| AND |Friend Circle| AND |Friend Bridge| AND |Friend Star| AND |Trip Ticket No. 86|"
+      "requires": "|Friendship Access| AND |Friend Circle| AND |Friend Bridge| AND |Friend Star| AND |Trip Ticket No. 86|"
     },
     {
       "name": "Heavenly Hall - Room H (Piece 3) - H",
@@ -5185,7 +5185,7 @@
         "Jambastion - Heavenly Hall",
         "Picture Piece"
       ],
-      "requires": "|@Ally| AND |Friend Circle| AND |Friend Bridge| AND |Friend Star| AND |Trip Ticket No. 86|"
+      "requires": "|Friendship Access| AND |Friend Circle| AND |Friend Bridge| AND |Friend Star| AND |Trip Ticket No. 86|"
     },
     {
       "name": "Heavenly Hall - Room H (Blue Star 3) - H 1",
@@ -5194,7 +5194,7 @@
         "Jambastion - Heavenly Hall",
         "Blue Point Star"
       ],
-      "requires": "|@Ally| AND |Friend Circle| AND |Friend Bridge| AND |Friend Star| AND |Trip Ticket No. 86|"
+      "requires": "|Friendship Access| AND |Friend Circle| AND |Friend Bridge| AND |Friend Star| AND |Trip Ticket No. 86|"
     },
     {
       "name": "Heavenly Hall - Room H (Blue Star 4) - H 2",
@@ -5203,7 +5203,7 @@
         "Jambastion - Heavenly Hall",
         "Blue Point Star"
       ],
-      "requires": "|@Ally| AND |Friend Circle| AND |Friend Bridge| AND |Friend Star| AND |Trip Ticket No. 86|"
+      "requires": "|Friendship Access| AND |Friend Circle| AND |Friend Bridge| AND |Friend Star| AND |Trip Ticket No. 86|"
     },
     {
       "name": "Heavenly Hall - HAL Room",
@@ -5211,7 +5211,7 @@
       "category": [
         "Jambastion - Heavenly Hall"
       ],
-      "requires": "|@Ally| AND (|Friend Circle| AND |Friend Bridge| AND |Friend Star|) AND |Trip Ticket No. 86|"
+      "requires": "|Friendship Access| AND (|Friend Circle| AND |Friend Bridge| AND |Friend Star|) AND |Trip Ticket No. 86|"
     },
     {
       "name": "Heavenly Hall - Clear",
@@ -5219,7 +5219,7 @@
       "category": [
         "Jambastion - Heavenly Hall"
       ],
-      "requires": "|@Ally| AND (|Friend Circle| AND |Friend Bridge| AND |Friend Star|)"
+      "requires": "|Friendship Access| AND (|Friend Circle| AND |Friend Bridge| AND |Friend Star|)"
     },
     {
       "name": "Planet Earthfall - Big Switch",
@@ -5271,7 +5271,7 @@
         "FFSH - Earthfall",
         "Picture Piece"
       ],
-      "requires": "|@Bluster| OR |@Sizzle| OR |Cook|"
+      "requires": "|@Bluster| OR |@Sizzle| OR |Cook Get|"
     },
     {
       "name": "Planet Earthfall - Room 3 (Piece 2) - Second Leaf Pile 2",
@@ -5280,7 +5280,7 @@
         "FFSH - Earthfall",
         "Picture Piece"
       ],
-      "requires": "|@Bluster| OR |@Sizzle| OR |Cook|"
+      "requires": "|@Bluster| OR |@Sizzle| OR |Cook Get|"
     },
     {
       "name": "Planet Earthfall - Room 3b (Blue Star 1) - Fan Puzzle",
@@ -5415,7 +5415,7 @@
         "FFSH - Earthfall",
         "Extra Life"
       ],
-      "requires": "|@Bluster| OR |@Sizzle| OR |Cook|"
+      "requires": "|@Bluster| OR |@Sizzle| OR |Cook Get|"
     },
     {
       "name": "Planet Earthfall - Room 6 (Piece 1) - Second Platform Right Treasure",
@@ -5519,7 +5519,7 @@
       "category": [
         "FFSH - Misteen"
       ],
-      "requires": "((|Stone| OR |Gooey|) AND |ESP|) OR (|@Zap| AND (|@Side Stake| OR ((|Stone| OR |Gooey|) AND |Susie|)))"
+      "requires": "((|Stone Get| OR |Gooey Get|) AND |ESP Get|) OR (|@Zap| AND (|@Side Stake| OR ((|Stone Get| OR |Gooey Get|) AND |Susie Get|)))"
     },
     {
       "name": "Planet Misteen - Rare Picture Piece",
@@ -5527,7 +5527,7 @@
       "category": [
         "FFSH - Misteen"
       ],
-      "requires": "|Friend Bridge| AND ((|@Geo| AND |ESP|) OR (|@Zap| AND (|@Side Stake| OR |Susie|)))"
+      "requires": "|Friend Bridge| AND ((|@Geo| AND |ESP Get|) OR (|@Zap| AND (|@Side Stake| OR |Susie Get|)))"
     },
     {
       "name": "Planet Misteen - Room 1 (Piece 1) - Current Crate",
@@ -5581,7 +5581,7 @@
         "FFSH - Misteen",
         "Blue Point Star"
       ],
-      "requires": "|Stone| OR |Gooey| OR |@Side Stake|"
+      "requires": "|Stone Get| OR |Gooey Get| OR |@Side Stake|"
     },
     {
       "name": "Planet Misteen - Room 4b (1up 1) - Big Switch",
@@ -5590,7 +5590,7 @@
         "FFSH - Misteen",
         "Extra Life"
       ],
-      "requires": "((|Stone| OR |Gooey|) AND |ESP|) OR (|@Zap| AND (|@Side Stake| OR ((|Stone| OR |Gooey|) AND |Susie|)))"
+      "requires": "((|Stone Get| OR |Gooey Get|) AND |ESP Get|) OR (|@Zap| AND (|@Side Stake| OR ((|Stone Get| OR |Gooey Get|) AND |Susie Get|)))"
     },
     {
       "name": "Planet Misteen - Room 4b (Piece 1) - Big Switch 1",
@@ -5599,7 +5599,7 @@
         "FFSH - Misteen",
         "Picture Piece"
       ],
-      "requires": "((|Stone| OR |Gooey|) AND |ESP|) OR (|@Zap| AND (|@Side Stake| OR ((|Stone| OR |Gooey|) AND |Susie|)))"
+      "requires": "((|Stone Get| OR |Gooey Get|) AND |ESP Get|) OR (|@Zap| AND (|@Side Stake| OR ((|Stone Get| OR |Gooey Get|) AND |Susie Get|)))"
     },
     {
       "name": "Planet Misteen - Room 4b (Piece 2) - Big Switch 2",
@@ -5608,7 +5608,7 @@
         "FFSH - Misteen",
         "Picture Piece"
       ],
-      "requires": "((|Stone| OR |Gooey|) AND |ESP|) OR (|@Zap| AND (|@Side Stake| OR ((|Stone| OR |Gooey|) AND |Susie|)))"
+      "requires": "((|Stone Get| OR |Gooey Get|) AND |ESP Get|) OR (|@Zap| AND (|@Side Stake| OR ((|Stone Get| OR |Gooey Get|) AND |Susie Get|)))"
     },
     {
       "name": "Planet Misteen - Room 5 (Piece 1) - Glunk Crate",
@@ -6104,7 +6104,7 @@
       "category": [
         "FFSH - Frostak"
       ],
-      "requires": "(|@Elemental Cut| AND |@Cold|) OR (|@Bluster| AND |Marx|)"
+      "requires": "(|@Elemental Cut| AND |@Cold|) OR (|@Bluster| AND |Marx Get|)"
     },
     {
       "name": "Planet Frostak - Rare Picture Piece",
@@ -6130,7 +6130,7 @@
         "FFSH - Frostak",
         "Picture Piece"
       ],
-      "requires": "(|@Elemental Cut| AND (|@Blizzard| OR |@Splash|)) OR (|@Bluster| AND (|Sword| OR |Ninja| OR |Bandana Waddle Dee| OR |Meta Knight| OR |Dark Meta Knight| OR |Susie| OR |The Three Mage-Sisters| OR |Marx| OR (|Cutter| AND |@Teleport|)))"
+      "requires": "(|@Elemental Cut| AND (|@Blizzard| OR |@Splash|)) OR (|@Bluster| AND (|Sword Get| OR |Ninja Get| OR |Bandana Waddle Dee Get| OR |Meta Knight Get| OR |Dark Meta Knight Get| OR |Susie Get| OR |The Three Mage-Sisters Get| OR |Marx Get| OR (|Cutter Get| AND |@Teleport|)))"
     },
     {
       "name": "Planet Frostak - Room 1b (Piece 2) - First Cutter Puzzle 2",
@@ -6139,7 +6139,7 @@
         "FFSH - Frostak",
         "Picture Piece"
       ],
-      "requires": "(|@Elemental Cut| AND (|@Blizzard| OR |@Splash|)) OR (|@Bluster| AND (|Sword| OR |Ninja| OR |Bandana Waddle Dee| OR |Meta Knight| OR |Dark Meta Knight| OR |Susie| OR |The Three Mage-Sisters| OR |Marx| OR (|Cutter| AND |@Teleport|)))"
+      "requires": "(|@Elemental Cut| AND (|@Blizzard| OR |@Splash|)) OR (|@Bluster| AND (|Sword Get| OR |Ninja Get| OR |Bandana Waddle Dee Get| OR |Meta Knight Get| OR |Dark Meta Knight Get| OR |Susie Get| OR |The Three Mage-Sisters Get| OR |Marx Get| OR (|Cutter Get| AND |@Teleport|)))"
     },
     {
       "name": "Planet Frostak - Room 1b (1up 1) - First Cutter Puzzle",
@@ -6148,7 +6148,7 @@
         "FFSH - Frostak",
         "Extra Life"
       ],
-      "requires": "(|@Elemental Cut| AND (|@Blizzard| OR |@Splash|)) OR (|@Bluster| AND (|Sword| OR |Ninja| OR |Bandana Waddle Dee| OR |Meta Knight| OR |Dark Meta Knight| OR |Susie| OR |The Three Mage-Sisters| OR |Marx| OR (|Cutter| AND |@Teleport|)))"
+      "requires": "(|@Elemental Cut| AND (|@Blizzard| OR |@Splash|)) OR (|@Bluster| AND (|Sword Get| OR |Ninja Get| OR |Bandana Waddle Dee Get| OR |Meta Knight Get| OR |Dark Meta Knight Get| OR |Susie Get| OR |The Three Mage-Sisters Get| OR |Marx Get| OR (|Cutter Get| AND |@Teleport|)))"
     },
     {
       "name": "Planet Frostak - Room 2b (Piece 1) - Second Cutter Puzzle",
@@ -6157,7 +6157,7 @@
         "FFSH - Frostak",
         "Picture Piece"
       ],
-      "requires": "(|@Elemental Cut| AND |@Cold|) OR (|@Bluster| AND |Marx|)"
+      "requires": "(|@Elemental Cut| AND |@Cold|) OR (|@Bluster| AND |Marx Get|)"
     },
     {
       "name": "Planet Frostak - Room 2b (1up 1) - Big Switch",
@@ -6166,7 +6166,7 @@
         "FFSH - Frostak",
         "Extra Life"
       ],
-      "requires": "(|@Elemental Cut| AND |@Cold|) OR (|@Bluster| AND |Marx|)"
+      "requires": "(|@Elemental Cut| AND |@Cold|) OR (|@Bluster| AND |Marx Get|)"
     },
     {
       "name": "Planet Frostak - Room 2b (Piece 2) - Big Switch 1",
@@ -6175,7 +6175,7 @@
         "FFSH - Frostak",
         "Picture Piece"
       ],
-      "requires": "(|@Elemental Cut| AND |@Cold|) OR (|@Bluster| AND |Marx|)"
+      "requires": "(|@Elemental Cut| AND |@Cold|) OR (|@Bluster| AND |Marx Get|)"
     },
     {
       "name": "Planet Frostak - Room 2b (Piece 3) - Big Switch 2",
@@ -6184,7 +6184,7 @@
         "FFSH - Frostak",
         "Picture Piece"
       ],
-      "requires": "(|@Elemental Cut| AND |@Cold|) OR (|@Bluster| AND |Marx|)"
+      "requires": "(|@Elemental Cut| AND |@Cold|) OR (|@Bluster| AND |Marx Get|)"
     },
     {
       "name": "Planet Frostak - Room 2 (Piece 1) - Barrel Past 2b",
@@ -6333,7 +6333,7 @@
         "FFSH - Towara",
         "Picture Piece"
       ],
-      "requires": "|@Blizzard| AND (|Cook| OR (|@Sizzle| AND |@Long|))"
+      "requires": "|@Blizzard| AND (|Cook Get| OR (|@Sizzle| AND |@Long|))"
     },
     {
       "name": "Planet Towara - Room 3b (Piece 2) - Fuse Puzzle 2",
@@ -6342,7 +6342,7 @@
         "FFSH - Towara",
         "Picture Piece"
       ],
-      "requires": "|@Blizzard| AND (|Cook| OR (|@Sizzle| AND |@Long|))"
+      "requires": "|@Blizzard| AND (|Cook Get| OR (|@Sizzle| AND |@Long|))"
     },
     {
       "name": "Planet Towara - Room 3b (Piece 3) - Fuse Puzzle 3",
@@ -6351,7 +6351,7 @@
         "FFSH - Towara",
         "Picture Piece"
       ],
-      "requires": "|@Blizzard| AND (|Cook| OR (|@Sizzle| AND |@Long|))"
+      "requires": "|@Blizzard| AND (|Cook Get| OR (|@Sizzle| AND |@Long|))"
     },
     {
       "name": "Planet Towara - Room 3 (1up 1) - Exit Falls Hidden Block",
@@ -6472,7 +6472,7 @@
         "FFSH - Lavadom",
         "Extra Life"
       ],
-      "requires": "|@Side Stake| OR (|@Geo| AND |Cleaning|)"
+      "requires": "|@Side Stake| OR (|@Geo| AND |Cleaning Get|)"
     },
     {
       "name": "Star Lavadom - Room 2b (Piece 1) - Clean Curling Puzzle 1",
@@ -6481,7 +6481,7 @@
         "FFSH - Lavadom",
         "Picture Piece"
       ],
-      "requires": "|@Side Stake| OR (|@Geo| AND |Cleaning|)"
+      "requires": "|@Side Stake| OR (|@Geo| AND |Cleaning Get|)"
     },
     {
       "name": "Star Lavadom - Room 2b (Piece 2) - Clean Curling Puzzle 2",
@@ -6490,7 +6490,7 @@
         "FFSH - Lavadom",
         "Picture Piece"
       ],
-      "requires": "|@Side Stake| OR (|@Geo| AND |Cleaning|)"
+      "requires": "|@Side Stake| OR (|@Geo| AND |Cleaning Get|)"
     },
     {
       "name": "Star Lavadom - Room 2b (Piece 3) - Clean Curling Puzzle 3",
@@ -6499,7 +6499,7 @@
         "FFSH - Lavadom",
         "Picture Piece"
       ],
-      "requires": "|@Side Stake| OR (|@Geo| AND |Cleaning|)"
+      "requires": "|@Side Stake| OR (|@Geo| AND |Cleaning Get|)"
     },
     {
       "name": "Star Lavadom - Room 3 (Piece 1) - Bomb Block Pillar",
@@ -6612,7 +6612,7 @@
       "category": [
         "FFSH - Extra Planet Alpha"
       ],
-      "requires": "(|@Sizzle| OR |Cook|) AND ((|@Zap| AND (|@Side Stake| OR |Susie|)) OR (|@Geo| AND |ESP|))"
+      "requires": "(|@Sizzle| OR |Cook Get|) AND ((|@Zap| AND (|@Side Stake| OR |Susie Get|)) OR (|@Geo| AND |ESP Get|))"
     },
     {
       "name": "Extra Planet Alpha - Room 1 (Piece 1) - Evening Lakeside Crate",
@@ -6639,7 +6639,7 @@
         "FFSH - Extra Planet Alpha",
         "Picture Piece"
       ],
-      "requires": "|@Sizzle| OR |@Bluster| OR |Cook|"
+      "requires": "|@Sizzle| OR |@Bluster| OR |Cook Get|"
     },
     {
       "name": "Extra Planet Alpha - Room 1b (1up 1) - Bonkers Copy Essence",
@@ -6648,7 +6648,7 @@
         "FFSH - Extra Planet Alpha",
         "Extra Life"
       ],
-      "requires": "|@Sizzle| OR |@Bluster| OR |Cook|"
+      "requires": "|@Sizzle| OR |@Bluster| OR |Cook Get|"
     },
     {
       "name": "Extra Planet Alpha - Room 1c (1up 1) - Sushi Hideout 1",
@@ -6657,7 +6657,7 @@
         "FFSH - Extra Planet Alpha",
         "Extra Life"
       ],
-      "requires": "(|@Sizzle| OR |Cook|) AND ((|@Zap| AND (|@Side Stake| OR |Susie|)) OR (|@Geo| AND |ESP|))"
+      "requires": "(|@Sizzle| OR |Cook Get|) AND ((|@Zap| AND (|@Side Stake| OR |Susie Get|)) OR (|@Geo| AND |ESP Get|))"
     },
     {
       "name": "Extra Planet Alpha - Room 1c (1up 2) - Sushi Hideout 2",
@@ -6666,7 +6666,7 @@
         "FFSH - Extra Planet Alpha",
         "Extra Life"
       ],
-      "requires": "(|@Sizzle| OR |Cook|) AND ((|@Zap| AND (|@Side Stake| OR |Susie|)) OR (|@Geo| AND |ESP|))"
+      "requires": "(|@Sizzle| OR |Cook Get|) AND ((|@Zap| AND (|@Side Stake| OR |Susie Get|)) OR (|@Geo| AND |ESP Get|))"
     },
     {
       "name": "Extra Planet Alpha - Room 1c (1up 3) - Sushi Hideout 3",
@@ -6675,7 +6675,7 @@
         "FFSH - Extra Planet Alpha",
         "Extra Life"
       ],
-      "requires": "(|@Sizzle| OR |Cook|) AND ((|@Zap| AND (|@Side Stake| OR |Susie|)) OR (|@Geo| AND |ESP|))"
+      "requires": "(|@Sizzle| OR |Cook Get|) AND ((|@Zap| AND (|@Side Stake| OR |Susie Get|)) OR (|@Geo| AND |ESP Get|))"
     },
     {
       "name": "Extra Planet Alpha - Room 2 (Piece 1) - Crush Block Escape",
@@ -6763,7 +6763,7 @@
       "category": [
         "FFSH - Extra Planet Beta"
       ],
-      "requires": "(({geoCurling()}) OR |@Side Stake|) AND (({geoKinesis()}) OR (|@Zap| AND (|@Side Stake| OR |Susie|)))"
+      "requires": "(({geoCurling()}) OR |@Side Stake|) AND (({geoKinesis()}) OR (|@Zap| AND (|@Side Stake| OR |Susie Get|)))"
     },
     {
       "name": "Extra Planet Beta - Room 2 (Piece 1) - Big Gap Jump",
@@ -6781,7 +6781,7 @@
         "FFSH - Extra Planet Beta",
         "Extra Life"
       ],
-      "requires": "(({geoCurling()}) OR |@Side Stake|) AND (({geoKinesis()}) OR (|@Zap| AND (|@Side Stake| OR |Susie|)))"
+      "requires": "(({geoCurling()}) OR |@Side Stake|) AND (({geoKinesis()}) OR (|@Zap| AND (|@Side Stake| OR |Susie Get|)))"
     },
     {
       "name": "Extra Planet Beta - Room 2a (1up 2) - Multistone Puzzle 2",
@@ -6790,7 +6790,7 @@
         "FFSH - Extra Planet Beta",
         "Extra Life"
       ],
-      "requires": "(({geoCurling()}) OR |@Side Stake|) AND (({geoKinesis()}) OR (|@Zap| AND (|@Side Stake| OR |Susie|)))"
+      "requires": "(({geoCurling()}) OR |@Side Stake|) AND (({geoKinesis()}) OR (|@Zap| AND (|@Side Stake| OR |Susie Get|)))"
     },
     {
       "name": "Extra Planet Beta - Room 2 (Piece 2) - Bigger Gap Jump",
@@ -6835,7 +6835,7 @@
         "FFSH - Extra Planet Beta",
         "Picture Piece"
       ],
-      "requires": "|@Ally|"
+      "requires": "|Friendship Access|"
     },
     {
       "name": "Extra Planet Beta - Room 4 (Piece 2) - Cork Prize 2",
@@ -6844,7 +6844,7 @@
         "FFSH - Extra Planet Beta",
         "Picture Piece"
       ],
-      "requires": "|@Ally|"
+      "requires": "|Friendship Access|"
     },
     {
       "name": "Extra Planet Beta - Room 4 (Piece 3) - Cork Prize 3",
@@ -6853,7 +6853,7 @@
         "FFSH - Extra Planet Beta",
         "Picture Piece"
       ],
-      "requires": "|@Ally|"
+      "requires": "|Friendship Access|"
     },
     {
       "name": "Extra Planet Beta - Room 4 (1up 1) - Cork Prize 1",
@@ -6862,7 +6862,7 @@
         "FFSH - Extra Planet Beta",
         "Extra Life"
       ],
-      "requires": "|@Ally|"
+      "requires": "|Friendship Access|"
     },
     {
       "name": "Extra Planet Beta - Room 4 (1up 2) - Cork Prize 2",
@@ -6871,7 +6871,7 @@
         "FFSH - Extra Planet Beta",
         "Extra Life"
       ],
-      "requires": "|@Ally|"
+      "requires": "|Friendship Access|"
     },
     {
       "name": "Extra Planet Beta - Room 4 (Blue Star 1) - Cork Prize",
@@ -6880,7 +6880,7 @@
         "FFSH - Extra Planet Beta",
         "Blue Point Star"
       ],
-      "requires": "|@Ally|"
+      "requires": "|Friendship Access|"
     },
     {
       "name": "Extra Planet Beta - Clear",
@@ -7011,7 +7011,7 @@
       "category": [
         "FFSH - Extra Planet Delta"
       ],
-      "requires": "|@Zap| AND (((|@Long| OR |Meta Knight|) AND |@Sizzle|) OR |Daroach| OR |Cook|)"
+      "requires": "|@Zap| AND (((|@Long| OR |Meta Knight Get|) AND |@Sizzle|) OR |Daroach Get| OR |Cook Get|)"
     },
     {
       "name": "Extra Planet Delta - Ally Room 3 (Piece 1) - Beneath the Switch Gate",
@@ -7020,7 +7020,7 @@
         "FFSH - Extra Planet Delta",
         "Picture Piece"
       ],
-      "requires": "|@Ally|"
+      "requires": "|Friendship Access|"
     },
     {
       "name": "Extra Planet Delta - Ally Room 4 (Piece 1) - Clear Reward 1",
@@ -7029,7 +7029,7 @@
         "FFSH - Extra Planet Delta",
         "Picture Piece"
       ],
-      "requires": "|@Ally|"
+      "requires": "|Friendship Access|"
     },
     {
       "name": "Extra Planet Delta - Ally Room 4 (Piece 2) - Clear Reward 2",
@@ -7038,7 +7038,7 @@
         "FFSH - Extra Planet Delta",
         "Picture Piece"
       ],
-      "requires": "|@Ally|"
+      "requires": "|Friendship Access|"
     },
     {
       "name": "Extra Planet Delta - Ally Room 4 (1up 1) - Clear Reward 1",
@@ -7047,7 +7047,7 @@
         "FFSH - Extra Planet Delta",
         "Extra Life"
       ],
-      "requires": "|@Ally|"
+      "requires": "|Friendship Access|"
     },
     {
       "name": "Extra Planet Delta - Ally Room 4 (1up 2) - Clear Reward 2",
@@ -7056,7 +7056,7 @@
         "FFSH - Extra Planet Delta",
         "Extra Life"
       ],
-      "requires": "|@Ally|"
+      "requires": "|Friendship Access|"
     },
     {
       "name": "Extra Planet Delta - Ally Room 4 (1up 3) - Clear Reward 3",
@@ -7065,7 +7065,7 @@
         "FFSH - Extra Planet Delta",
         "Extra Life"
       ],
-      "requires": "|@Ally|"
+      "requires": "|Friendship Access|"
     },
     {
       "name": "Extra Planet Delta - Room 3 (1up 1) - Dynamite Puzzle Left Chest",
@@ -7074,7 +7074,7 @@
         "FFSH - Extra Planet Delta",
         "Extra Life"
       ],
-      "requires": "|@Zap| AND (((|@Long| OR |Meta Knight|) AND |@Sizzle|) OR |Daroach| OR |Cook|)"
+      "requires": "|@Zap| AND (((|@Long| OR |Meta Knight Get|) AND |@Sizzle|) OR |Daroach Get| OR |Cook Get|)"
     },
     {
       "name": "Extra Planet Delta - Room 3 (1up 2) - Dynamite Puzzle Right Chest",
@@ -7083,7 +7083,7 @@
         "FFSH - Extra Planet Delta",
         "Extra Life"
       ],
-      "requires": "|@Zap| AND (((|@Long| OR |Meta Knight|) AND |@Sizzle|) OR |Daroach| OR |Cook|)"
+      "requires": "|@Zap| AND (((|@Long| OR |Meta Knight Get|) AND |@Sizzle|) OR |Daroach Get| OR |Cook Get|)"
     },
     {
       "name": "Extra Planet Delta - Room 4 (Piece 1) - Twin Bonkers Reward",
@@ -7092,7 +7092,7 @@
         "FFSH - Extra Planet Delta",
         "Picture Piece"
       ],
-      "requires": "|@Ally| AND |Friend Star|"
+      "requires": "|Friendship Access| AND |Friend Star|"
     },
     {
       "name": "Extra Planet Delta - Room 4 (Blue Star 1) - Beneath Second Meteor Shower",
@@ -7101,7 +7101,7 @@
         "FFSH - Extra Planet Delta",
         "Blue Point Star"
       ],
-      "requires": "|@Ally| AND |Friend Star|"
+      "requires": "|Friendship Access| AND |Friend Star|"
     },
     {
       "name": "Extra Planet Delta - Room 4 (Piece 2) - Twin Bugzzy Reward",
@@ -7110,7 +7110,7 @@
         "FFSH - Extra Planet Delta",
         "Picture Piece"
       ],
-      "requires": "|@Ally| AND |Friend Star|"
+      "requires": "|Friendship Access| AND |Friend Star|"
     },
     {
       "name": "Extra Planet Delta - Room 4 (Piece 3) - Twin Vividria Reward 1",
@@ -7119,7 +7119,7 @@
         "FFSH - Extra Planet Delta",
         "Picture Piece"
       ],
-      "requires": "|@Ally| AND |Friend Star|"
+      "requires": "|Friendship Access| AND |Friend Star|"
     },
     {
       "name": "Extra Planet Delta - Room 4 (Piece 4) - Twin Vividria Reward 2",
@@ -7128,7 +7128,7 @@
         "FFSH - Extra Planet Delta",
         "Picture Piece"
       ],
-      "requires": "|@Ally| AND |Friend Star|"
+      "requires": "|Friendship Access| AND |Friend Star|"
     },
     {
       "name": "Extra Planet Delta - Room 4 (Piece 5) - Twin Vividria Reward 3",
@@ -7137,7 +7137,7 @@
         "FFSH - Extra Planet Delta",
         "Picture Piece"
       ],
-      "requires": "|@Ally| AND |Friend Star|"
+      "requires": "|Friendship Access| AND |Friend Star|"
     },
     {
       "name": "Extra Planet Delta - Room 5 (Blue Star 1) - Beneath Large Cube 1",
@@ -7146,7 +7146,7 @@
         "FFSH - Extra Planet Delta",
         "Blue Point Star"
       ],
-      "requires": "|@Ally| AND |Friend Star|"
+      "requires": "|Friendship Access| AND |Friend Star|"
     },
     {
       "name": "Extra Planet Delta - Room 5 (Blue Star 2) - Beneath Large Cube 2",
@@ -7155,7 +7155,7 @@
         "FFSH - Extra Planet Delta",
         "Blue Point Star"
       ],
-      "requires": "|@Ally| AND |Friend Star|"
+      "requires": "|Friendship Access| AND |Friend Star|"
     },
     {
       "name": "Extra Planet Delta - Room 5 (Blue Star 3) - Beneath Large Cube 3",
@@ -7164,7 +7164,7 @@
         "FFSH - Extra Planet Delta",
         "Blue Point Star"
       ],
-      "requires": "|@Ally| AND |Friend Star|"
+      "requires": "|Friendship Access| AND |Friend Star|"
     },
     {
       "name": "Extra Planet Delta - Room 7b (Piece 1) - Top of IN 1",
@@ -7173,7 +7173,7 @@
         "FFSH - Extra Planet Delta",
         "Picture Piece"
       ],
-      "requires": "|@Ally| AND |Friend Star|"
+      "requires": "|Friendship Access| AND |Friend Star|"
     },
     {
       "name": "Extra Planet Delta - Room 7b (Piece 2) - Top of IN 2",
@@ -7182,7 +7182,7 @@
         "FFSH - Extra Planet Delta",
         "Picture Piece"
       ],
-      "requires": "|@Ally| AND |Friend Star|"
+      "requires": "|Friendship Access| AND |Friend Star|"
     },
     {
       "name": "Extra Planet Delta - Room 7b (Piece 3) - Top of IN 3",
@@ -7191,7 +7191,7 @@
         "FFSH - Extra Planet Delta",
         "Picture Piece"
       ],
-      "requires": "|@Ally| AND |Friend Star|"
+      "requires": "|Friendship Access| AND |Friend Star|"
     },
     {
       "name": "Extra Planet Delta - Big Switch",
@@ -7199,7 +7199,7 @@
       "category": [
         "FFSH - Extra Planet Delta"
       ],
-      "requires": "|@Ally| AND |Friend Star|"
+      "requires": "|Friendship Access| AND |Friend Star|"
     },
     {
       "name": "Extra Planet Delta - Room 7 (Piece 1) - WE LOVE KIRBY 1",
@@ -7208,7 +7208,7 @@
         "FFSH - Extra Planet Delta",
         "Picture Piece"
       ],
-      "requires": "|@Ally| AND |Friend Star|"
+      "requires": "|Friendship Access| AND |Friend Star|"
     },
     {
       "name": "Extra Planet Delta - Room 7 (Piece 2) - WE LOVE KIRBY 2",
@@ -7217,7 +7217,7 @@
         "FFSH - Extra Planet Delta",
         "Picture Piece"
       ],
-      "requires": "|@Ally| AND |Friend Star|"
+      "requires": "|Friendship Access| AND |Friend Star|"
     },
     {
       "name": "Extra Planet Delta - Room 7 (Blue Star 1) - WE LOVE KIRBY 1",
@@ -7226,7 +7226,7 @@
         "FFSH - Extra Planet Delta",
         "Blue Point Star"
       ],
-      "requires": "|@Ally| AND |Friend Star|"
+      "requires": "|Friendship Access| AND |Friend Star|"
     },
     {
       "name": "Extra Planet Delta - Room 7 (Blue Star 2) - WE LOVE KIRBY 2",
@@ -7235,7 +7235,7 @@
         "FFSH - Extra Planet Delta",
         "Blue Point Star"
       ],
-      "requires": "|@Ally| AND |Friend Star|"
+      "requires": "|Friendship Access| AND |Friend Star|"
     },
     {
       "name": "Extra Planet Delta - Room 7 (Blue Star 3) - WE LOVE KIRBY 3",
@@ -7244,7 +7244,7 @@
         "FFSH - Extra Planet Delta",
         "Blue Point Star"
       ],
-      "requires": "|@Ally| AND |Friend Star|"
+      "requires": "|Friendship Access| AND |Friend Star|"
     },
     {
       "name": "Extra Planet Delta - Room 7 (Blue Star 4) - WE LOVE KIRBY 4",
@@ -7253,7 +7253,7 @@
         "FFSH - Extra Planet Delta",
         "Blue Point Star"
       ],
-      "requires": "|@Ally| AND |Friend Star|"
+      "requires": "|Friendship Access| AND |Friend Star|"
     },
     {
       "name": "Extra Planet Delta - Room 7 (Blue Star 5) - WE LOVE KIRBY 5",
@@ -7262,7 +7262,7 @@
         "FFSH - Extra Planet Delta",
         "Blue Point Star"
       ],
-      "requires": "|@Ally| AND |Friend Star|"
+      "requires": "|Friendship Access| AND |Friend Star|"
     },
     {
       "name": "Extra Planet Delta - Room 7 (Blue Star 6) - WE LOVE KIRBY 6",
@@ -7271,7 +7271,7 @@
         "FFSH - Extra Planet Delta",
         "Blue Point Star"
       ],
-      "requires": "|@Ally| AND |Friend Star|"
+      "requires": "|Friendship Access| AND |Friend Star|"
     },
     {
       "name": "Extra Planet Delta - Room 7 (1up 1) - WE LOVE KIRBY 1",
@@ -7280,7 +7280,7 @@
         "FFSH - Extra Planet Delta",
         "Extra Life"
       ],
-      "requires": "|@Ally| AND |Friend Star|"
+      "requires": "|Friendship Access| AND |Friend Star|"
     },
     {
       "name": "Extra Planet Delta - Room 7 (1up 2) - WE LOVE KIRBY 2",
@@ -7289,7 +7289,7 @@
         "FFSH - Extra Planet Delta",
         "Extra Life"
       ],
-      "requires": "|@Ally| AND |Friend Star|"
+      "requires": "|Friendship Access| AND |Friend Star|"
     },
     {
       "name": "Extra Planet Delta - Room 7 (1up 3) - WE LOVE KIRBY 3",
@@ -7298,7 +7298,7 @@
         "FFSH - Extra Planet Delta",
         "Extra Life"
       ],
-      "requires": "|@Ally| AND |Friend Star|"
+      "requires": "|Friendship Access| AND |Friend Star|"
     },
     {
       "name": "Extra Planet Delta - Room 7 (1up 4) - WE LOVE KIRBY 4",
@@ -7307,7 +7307,7 @@
         "FFSH - Extra Planet Delta",
         "Extra Life"
       ],
-      "requires": "|@Ally| AND |Friend Star|"
+      "requires": "|Friendship Access| AND |Friend Star|"
     },
     {
       "name": "Extra Planet Delta - Room 7 (1up 5) - WE LOVE KIRBY 5",
@@ -7316,7 +7316,7 @@
         "FFSH - Extra Planet Delta",
         "Extra Life"
       ],
-      "requires": "|@Ally| AND |Friend Star|"
+      "requires": "|Friendship Access| AND |Friend Star|"
     },
     {
       "name": "Extra Planet Delta - Room 7 (1up 6) - WE LOVE KIRBY 6",
@@ -7325,7 +7325,7 @@
         "FFSH - Extra Planet Delta",
         "Extra Life"
       ],
-      "requires": "|@Ally| AND |Friend Star|"
+      "requires": "|Friendship Access| AND |Friend Star|"
     },
     {
       "name": "Extra Planet Delta - Clear",
@@ -7333,7 +7333,7 @@
       "category": [
         "FFSH - Extra Planet Delta"
       ],
-      "requires": "|@Ally| AND |Friend Star|"
+      "requires": "|Friendship Access| AND |Friend Star|"
     },
     {
       "name": "Jambandra Base - Rare Picture Piece",
@@ -7359,7 +7359,7 @@
         "FFSH - Jambandra",
         "Extra Life"
       ],
-      "requires": "|@Ally| AND |Friend Circle|"
+      "requires": "|Friendship Access| AND |Friend Circle|"
     },
     {
       "name": "Jambandra Base - Room 5 (Piece 1) - Third Switch Wall",
@@ -7368,7 +7368,7 @@
         "FFSH - Jambandra",
         "Picture Piece"
       ],
-      "requires": "|@Ally| AND |Friend Circle|"
+      "requires": "|Friendship Access| AND |Friend Circle|"
     },
     {
       "name": "Jambandra Base - Room 5 (Piece 2) - Extra Switch",
@@ -7377,7 +7377,7 @@
         "FFSH - Jambandra",
         "Picture Piece"
       ],
-      "requires": "|@Ally| AND |Friend Circle|"
+      "requires": "|Friendship Access| AND |Friend Circle|"
     },
     {
       "name": "Jambandra Base - Room 5b (Piece 1) - Giant Bomb",
@@ -7422,7 +7422,7 @@
         "FFSH - Jambandra",
         "Extra Life"
       ],
-      "requires": "|@Ally| AND |Friend Circle|"
+      "requires": "|Friendship Access| AND |Friend Circle|"
     },
     {
       "name": "Jambandra Base - Room 8 (Piece 1) - Final Switch",
@@ -7431,7 +7431,7 @@
         "FFSH - Jambandra",
         "Picture Piece"
       ],
-      "requires": "|@Ally| AND |Friend Circle|"
+      "requires": "|Friendship Access| AND |Friend Circle|"
     },
     {
       "name": "Jambandra Base - Room 8 (Blue Star 1) - Left Exit Block",
@@ -7440,7 +7440,7 @@
         "FFSH - Jambandra",
         "Blue Point Star"
       ],
-      "requires": "|@Ally| AND |Friend Circle|"
+      "requires": "|Friendship Access| AND |Friend Circle|"
     },
     {
       "name": "Jambandra Base - Room 8 (Blue Star 2) - Right Exit Block",
@@ -7449,7 +7449,7 @@
         "FFSH - Jambandra",
         "Blue Point Star"
       ],
-      "requires": "|@Ally| AND |Friend Circle|"
+      "requires": "|Friendship Access| AND |Friend Circle|"
     },
     {
       "name": "Jambandra Base - Room 8 (Piece 2) - Left Chest 1",
@@ -7458,7 +7458,7 @@
         "FFSH - Jambandra",
         "Picture Piece"
       ],
-      "requires": "|@Ally| AND |Friend Circle|"
+      "requires": "|Friendship Access| AND |Friend Circle|"
     },
     {
       "name": "Jambandra Base - Room 8 (Piece 3) - Left Chest 2",
@@ -7467,7 +7467,7 @@
         "FFSH - Jambandra",
         "Picture Piece"
       ],
-      "requires": "|@Ally| AND |Friend Circle|"
+      "requires": "|Friendship Access| AND |Friend Circle|"
     },
     {
       "name": "Jambandra Base - Room 8 (Piece 4) - Left Chest 3",
@@ -7476,7 +7476,7 @@
         "FFSH - Jambandra",
         "Picture Piece"
       ],
-      "requires": "|@Ally| AND |Friend Circle|"
+      "requires": "|Friendship Access| AND |Friend Circle|"
     },
     {
       "name": "Jambandra Base - Room H (Piece 1) - H",
@@ -7485,7 +7485,7 @@
         "FFSH - Jambandra",
         "Picture Piece"
       ],
-      "requires": "|@Ally| AND |Friend Circle| AND |Trip Ticket No. 86|"
+      "requires": "|Friendship Access| AND |Friend Circle| AND |Trip Ticket No. 86|"
     },
     {
       "name": "Jambandra Base - Room H (1up 1) - H",
@@ -7494,7 +7494,7 @@
         "FFSH - Jambandra",
         "Extra Life"
       ],
-      "requires": "|@Ally| AND |Friend Circle| AND |Trip Ticket No. 86|"
+      "requires": "|Friendship Access| AND |Friend Circle| AND |Trip Ticket No. 86|"
     },
     {
       "name": "Jambandra Base - Room H (Piece 2) - A",
@@ -7503,7 +7503,7 @@
         "FFSH - Jambandra",
         "Picture Piece"
       ],
-      "requires": "|@Ally| AND |Friend Circle| AND |Trip Ticket No. 86|"
+      "requires": "|Friendship Access| AND |Friend Circle| AND |Trip Ticket No. 86|"
     },
     {
       "name": "Jambandra Base - Room H (Piece 3) - L",
@@ -7512,7 +7512,7 @@
         "FFSH - Jambandra",
         "Picture Piece"
       ],
-      "requires": "|@Ally| AND |Friend Circle| AND |Trip Ticket No. 86|"
+      "requires": "|Friendship Access| AND |Friend Circle| AND |Trip Ticket No. 86|"
     },
     {
       "name": "Jambandra Base - Room H (Blue Star 1) - L",
@@ -7521,7 +7521,7 @@
         "FFSH - Jambandra",
         "Blue Point Star"
       ],
-      "requires": "|@Ally| AND |Friend Circle| AND |Trip Ticket No. 86|"
+      "requires": "|Friendship Access| AND |Friend Circle| AND |Trip Ticket No. 86|"
     },
     {
       "name": "Jambandra Base - HAL Room",
@@ -7529,7 +7529,7 @@
       "category": [
         "FFSH - Jambandra"
       ],
-      "requires": "|@Ally| AND |Friend Circle| AND |Trip Ticket No. 86|"
+      "requires": "|Friendship Access| AND |Friend Circle| AND |Trip Ticket No. 86|"
     },
     {
       "name": "Jambandra Base - Clear",
@@ -7537,7 +7537,7 @@
       "category": [
         "FFSH - Jambandra"
       ],
-      "requires": "|@Ally| AND |Friend Circle|"
+      "requires": "|Friendship Access| AND |Friend Circle|"
     },
     {
       "name": "The Divine Terminus - Rare Picture Piece",
@@ -8524,7 +8524,7 @@
       "category": [
         "Enemy Sanity"
       ],
-      "requires": "|Green Gardens| OR |Donut Dome| OR (|Honey Hill| AND |@Ally|) OR |Fruity Forest| OR |Clash at Castle Dedede| OR |Extra Eclair| OR (|Friendly Field| AND |Friend Circle| AND |@Ally|) OR |Inside Islands| OR |Echo's Edge| OR |Duplex Dream| OR (|Sacred Square| AND |Friend Star| AND |@Ally|) OR |Planet Earthfall| OR |Falluna Moon| OR |Planet Caverna| OR |Blizzno Moon| OR |Extra Planet Alpha| OR |Extra Planet Beta| OR (|Extra Planet Delta| AND |@Ally| AND |Friend Star|)"
+      "requires": "|Green Gardens| OR |Donut Dome| OR (|Honey Hill| AND |Friendship Access|) OR |Fruity Forest| OR |Clash at Castle Dedede| OR |Extra Eclair| OR (|Friendly Field| AND |Friend Circle| AND |Friendship Access|) OR |Inside Islands| OR |Echo's Edge| OR |Duplex Dream| OR (|Sacred Square| AND |Friend Star| AND |Friendship Access|) OR |Planet Earthfall| OR |Falluna Moon| OR |Planet Caverna| OR |Blizzno Moon| OR |Extra Planet Alpha| OR |Extra Planet Beta| OR (|Extra Planet Delta| AND |Friendship Access| AND |Friend Star|)"
     },
     {
       "name": "Punished Key Dee",
@@ -8532,7 +8532,7 @@
       "category": [
         "Enemy Sanity"
       ],
-      "requires": "|Echo's Edge| OR |Eastern Wall| OR (|Heavenly Hall| AND |Friend Circle| AND |Friend Bridge| AND |@Ally|) OR (|Planet Misteen| AND ({zapStake()}) AND |Friend Bridge|) OR |Gabbel Moon|"
+      "requires": "|Echo's Edge| OR |Eastern Wall| OR (|Heavenly Hall| AND |Friend Circle| AND |Friend Bridge| AND |Friendship Access|) OR (|Planet Misteen| AND ({zapStake()}) AND |Friend Bridge|) OR |Gabbel Moon|"
     },
     {
       "name": "Punished Bronto Burt",
@@ -8540,7 +8540,7 @@
       "category": [
         "Enemy Sanity"
       ],
-      "requires": "|Green Gardens| OR (|Honey Hill| AND |@Ally|) OR |Extra Eclair| OR |Friendly Field| OR |Reef Resort| OR |Duplex Dream| OR (|Sacred Square| AND |Friend Star| AND |@Ally|) OR |Planet Earthfall| OR (|Grott Moon| AND |Friend Star| AND |@Star Cut|) OR |Star Lavadom| OR |Sizzlai Moon| OR |Extra Planet Alpha| OR (|Extra Planet Delta| AND |@Ally| AND |Friend Star|)"
+      "requires": "|Green Gardens| OR (|Honey Hill| AND |Friendship Access|) OR |Extra Eclair| OR |Friendly Field| OR |Reef Resort| OR |Duplex Dream| OR (|Sacred Square| AND |Friend Star| AND |Friendship Access|) OR |Planet Earthfall| OR (|Grott Moon| AND |Friend Star| AND |@Star Cut|) OR |Star Lavadom| OR |Sizzlai Moon| OR |Extra Planet Alpha| OR (|Extra Planet Delta| AND |Friendship Access| AND |Friend Star|)"
     },
     {
       "name": "Punished Cappy",
@@ -8548,7 +8548,7 @@
       "category": [
         "Enemy Sanity"
       ],
-      "requires": "|Green Gardens| OR |Donut Dome| OR |Friendly Field| OR |Inside Islands| OR (|Sector B| AND |Friend Train| AND |@Ally| AND ({sectorBRangers()})) OR |Planet Earthfall| OR (|Extra Planet Delta| AND |@Ally| AND |Friend Star|)"
+      "requires": "|Green Gardens| OR |Donut Dome| OR |Friendly Field| OR |Inside Islands| OR (|Sector B| AND |Friend Train| AND |Friendship Access| AND ({sectorBRangers()})) OR |Planet Earthfall| OR (|Extra Planet Delta| AND |Friendship Access| AND |Friend Star|)"
     },
     {
       "name": "Punished Scarfy",
@@ -8556,7 +8556,7 @@
       "category": [
         "Enemy Sanity"
       ],
-      "requires": "|Clash at Castle Dedede| OR |Extra Eclair| OR |Friendly Field| OR |Inside Islands| OR |Echo's Edge| OR |Gatehouse Road| OR |Sector A| OR |Longview Corridor| OR |Sector C| OR |Planet Misteen| OR (|Planet Caverna| AND ({cavernaRangers()})) OR (|Grott Moon| AND |Friend Star| AND |@Star Cut|) OR |Star Lavadom| OR |Sizzlai Moon| OR |Extra Planet Alpha| OR |Extra Planet Beta| OR (|Extra Planet Delta| AND |@Ally|) OR |Jambandra Base|"
+      "requires": "|Clash at Castle Dedede| OR |Extra Eclair| OR |Friendly Field| OR |Inside Islands| OR |Echo's Edge| OR |Gatehouse Road| OR |Sector A| OR |Longview Corridor| OR |Sector C| OR |Planet Misteen| OR (|Planet Caverna| AND ({cavernaRangers()})) OR (|Grott Moon| AND |Friend Star| AND |@Star Cut|) OR |Star Lavadom| OR |Sizzlai Moon| OR |Extra Planet Alpha| OR |Extra Planet Beta| OR (|Extra Planet Delta| AND |Friendship Access|) OR |Jambandra Base|"
     },
     {
       "name": "Punished Kabu",
@@ -8564,7 +8564,7 @@
       "category": [
         "Enemy Sanity"
       ],
-      "requires": "|Donut Dome| OR |Nature's Navel| OR |Sacred Square| OR |Sector A| OR |Longview Corridor| OR (|Western Outer Wall| AND |@Ally|) OR (|Sector B| AND |Friend Train| AND |@Ally| AND ({sectorBRangers()})) OR (|Heavenly Hall| AND |Friend Circle| AND |@Ally|) OR |Planet Caverna| OR |Star Lavadom| OR |Extra Planet Alpha| OR |Extra Planet Gamma| OR (|Extra Planet Delta| AND |@Ally|)"
+      "requires": "|Donut Dome| OR |Nature's Navel| OR |Sacred Square| OR |Sector A| OR |Longview Corridor| OR (|Western Outer Wall| AND |Friendship Access|) OR (|Sector B| AND |Friend Train| AND |Friendship Access| AND ({sectorBRangers()})) OR (|Heavenly Hall| AND |Friend Circle| AND |Friendship Access|) OR |Planet Caverna| OR |Star Lavadom| OR |Extra Planet Alpha| OR |Extra Planet Gamma| OR (|Extra Planet Delta| AND |Friendship Access|)"
     },
     {
       "name": "Punished Dekabu",
@@ -8572,7 +8572,7 @@
       "category": [
         "Enemy Sanity"
       ],
-      "requires": "|Nature's Navel| OR (|Sacred Square| AND |Friend Star| AND |@Ally|) OR |Longview Corridor| OR (|Western Outer Wall| AND |@Ally|) OR |Inner Sanctum| OR (|Heavenly Hall| AND |Friend Circle| AND |@Ally|) OR (|Extra Planet Alpha| AND ({cavernaRangers()})) OR |Extra Planet Gamma| OR (|Extra Planet Delta| AND |@Ally|)"
+      "requires": "|Nature's Navel| OR (|Sacred Square| AND |Friend Star| AND |Friendship Access|) OR |Longview Corridor| OR (|Western Outer Wall| AND |Friendship Access|) OR |Inner Sanctum| OR (|Heavenly Hall| AND |Friend Circle| AND |Friendship Access|) OR (|Extra Planet Alpha| AND ({cavernaRangers()})) OR |Extra Planet Gamma| OR (|Extra Planet Delta| AND |Friendship Access|)"
     },
     {
       "name": "Punished Bouncy",
@@ -8580,7 +8580,7 @@
       "category": [
         "Enemy Sanity"
       ],
-      "requires": "(|Clash at Castle Dedede| AND |@Ally|) OR |Extra Eclair| OR |Echo's Edge| OR |Sector A| OR |Planet Frostak| OR |Star Lavadom| OR |Extra Planet Gamma|"
+      "requires": "(|Clash at Castle Dedede| AND |Friendship Access|) OR |Extra Eclair| OR |Echo's Edge| OR |Sector A| OR |Planet Frostak| OR |Star Lavadom| OR |Extra Planet Gamma|"
     },
     {
       "name": "Punished Big Bouncy",
@@ -8596,7 +8596,7 @@
       "category": [
         "Enemy Sanity"
       ],
-      "requires": "|Extra Eclair| OR |Friendly Field| OR |Extra Planet Alpha| OR (|Extra Planet Delta| AND |@Ally|)"
+      "requires": "|Extra Eclair| OR |Friendly Field| OR |Extra Planet Alpha| OR (|Extra Planet Delta| AND |Friendship Access|)"
     },
     {
       "name": "Punished Nruff",
@@ -8612,7 +8612,7 @@
       "category": [
         "Enemy Sanity"
       ],
-      "requires": "|Clash at Castle Dedede| OR |Friendly Field| OR |Inside Islands| OR (|Echo's Edge| AND |Friend Bridge| AND |@Ally|) OR (|Sector B| AND |Friend Train| AND |@Ally| AND ({sectorBRangers()})) OR (|Planet Caverna| AND |Caverna Back Road Pass| AND ({cavernaRangers()})) OR |Blizzno Moon| OR |Star Lavadom| OR |Extra Planet Alpha|"
+      "requires": "|Clash at Castle Dedede| OR |Friendly Field| OR |Inside Islands| OR (|Echo's Edge| AND |Friend Bridge| AND |Friendship Access|) OR (|Sector B| AND |Friend Train| AND |Friendship Access| AND ({sectorBRangers()})) OR (|Planet Caverna| AND |Caverna Back Road Pass| AND ({cavernaRangers()})) OR |Blizzno Moon| OR |Star Lavadom| OR |Extra Planet Alpha|"
     },
     {
       "name": "Punished Blipper",
@@ -8652,7 +8652,7 @@
       "category": [
         "Enemy Sanity"
       ],
-      "requires": "|Reef Resort| OR |Inside Islands| OR (|Sector B| AND |Friend Train| AND |@Ally| AND ({sectorBRangers()})) OR |Planet Misteen| OR |Planet Caverna| OR |Extra Planet Alpha|"
+      "requires": "|Reef Resort| OR |Inside Islands| OR (|Sector B| AND |Friend Train| AND |Friendship Access| AND ({sectorBRangers()})) OR |Planet Misteen| OR |Planet Caverna| OR |Extra Planet Alpha|"
     },
     {
       "name": "Punished Jambeliever",
@@ -8660,7 +8660,7 @@
       "category": [
         "Enemy Sanity"
       ],
-      "requires": "|Eastern Wall| OR |Sector A| OR |Longview Corridor| OR (|Western Outer Wall| AND |@Ally|) OR |Sector B| OR |Inner Sanctum| OR |Sector C| OR |Heavenly Hall| OR |Extra Planet Alpha| OR |Extra Planet Beta| OR (|Extra Planet Delta| AND |@Ally|) OR |Jambandra Base| OR |The Divine Terminus|"
+      "requires": "|Eastern Wall| OR |Sector A| OR |Longview Corridor| OR (|Western Outer Wall| AND |Friendship Access|) OR |Sector B| OR |Inner Sanctum| OR |Sector C| OR |Heavenly Hall| OR |Extra Planet Alpha| OR |Extra Planet Beta| OR (|Extra Planet Delta| AND |Friendship Access|) OR |Jambandra Base| OR |The Divine Terminus|"
     },
     {
       "name": "Punished Gabon",
@@ -8676,7 +8676,7 @@
       "category": [
         "Enemy Sanity"
       ],
-      "requires": "|Reef Resort| OR |Nature's Navel| OR |Duplex Dream| OR |Sacred Square| OR |Sector A| OR (|Sector B| AND |Friend Train| AND |@Ally|) OR |Sector C| OR |Planet Earthfall| OR (|Grott Moon| AND |Friend Star| AND |@Star Cut| AND |@Star Sizzle|) OR |Planet Frostak| OR |Star Lavadom| OR |Sizzlai Moon| OR (|Extra Planet Delta| AND |@Ally| AND |Friend Star|) OR |Jambandra Base|"
+      "requires": "|Reef Resort| OR |Nature's Navel| OR |Duplex Dream| OR |Sacred Square| OR |Sector A| OR (|Sector B| AND |Friend Train| AND |Friendship Access|) OR |Sector C| OR |Planet Earthfall| OR (|Grott Moon| AND |Friend Star| AND |@Star Cut| AND |@Star Sizzle|) OR |Planet Frostak| OR |Star Lavadom| OR |Sizzlai Moon| OR (|Extra Planet Delta| AND |Friendship Access| AND |Friend Star|) OR |Jambandra Base|"
     },
     {
       "name": "Punished Two Face",
@@ -8684,7 +8684,7 @@
       "category": [
         "Enemy Sanity"
       ],
-      "requires": "|Eastern Wall| OR |Longview Corridor| OR |Western Outer Wall| OR (|Heavenly Hall| AND |Friend Circle| AND |Friend Bridge| AND |Friend Star| AND |@Ally|) OR |Planet Earthfall| OR |Gabbel Moon| OR |Sizzlai Moon| OR |Extra Planet Alpha| OR (|Extra Planet Delta| AND |@Ally|) OR |Jambandra Base| OR |The Divine Terminus|"
+      "requires": "|Eastern Wall| OR |Longview Corridor| OR |Western Outer Wall| OR (|Heavenly Hall| AND |Friend Circle| AND |Friend Bridge| AND |Friend Star| AND |Friendship Access|) OR |Planet Earthfall| OR |Gabbel Moon| OR |Sizzlai Moon| OR |Extra Planet Alpha| OR (|Extra Planet Delta| AND |Friendship Access|) OR |Jambandra Base| OR |The Divine Terminus|"
     },
     {
       "name": "Punished Puppet Waddle Dee",
@@ -8700,7 +8700,7 @@
       "category": [
         "Enemy Sanity"
       ],
-      "requires": "|Friendly Field| OR |Duplex Dream| OR (|Sacred Square| AND |Friend Star| AND |@Star Cold| AND |@Star Cut|) OR |Sector A| OR |Heavenly Hall| OR (|Extra Planet Delta| AND |@Ally|) OR (|Jambandra Base| AND |Friend Circle| AND |@Ally|)"
+      "requires": "|Friendly Field| OR |Duplex Dream| OR (|Sacred Square| AND |Friend Star| AND |@Star Cold| AND |@Star Cut|) OR |Sector A| OR |Heavenly Hall| OR (|Extra Planet Delta| AND |Friendship Access|) OR (|Jambandra Base| AND |Friend Circle| AND |Friendship Access|)"
     },
     {
       "name": "Punished Shield Guard",
@@ -8708,7 +8708,7 @@
       "category": [
         "Enemy Sanity"
       ],
-      "requires": "|Donut Dome| OR |Nature's Navel| OR (|Sacred Square| AND |Friend Star| AND |@Star Cold| AND |@Star Cut|) OR |Sector A| OR |Heavenly Hall| OR |Planet Earthfall| OR |Planet Frostak| OR |Planet Towara| OR (|Extra Planet Delta| AND |@Ally|) OR (|Jambandra Base| AND |Friend Circle| AND |@Ally|)"
+      "requires": "|Donut Dome| OR |Nature's Navel| OR (|Sacred Square| AND |Friend Star| AND |@Star Cold| AND |@Star Cut|) OR |Sector A| OR |Heavenly Hall| OR |Planet Earthfall| OR |Planet Frostak| OR |Planet Towara| OR (|Extra Planet Delta| AND |Friendship Access|) OR (|Jambandra Base| AND |Friend Circle| AND |Friendship Access|)"
     },
     {
       "name": "Punished Floaty the Cell Core",
@@ -8716,7 +8716,7 @@
       "category": [
         "Enemy Sanity"
       ],
-      "requires": "|Eastern Wall| OR |Sector A| OR |Longview Corridor| OR |Inner Sanctum| OR |Sector C| OR |Heavenly Hall| OR |Planet Frostak| OR |Extra Planet Gamma| OR (|Jambandra Base| AND |Friend Circle| AND |@Ally|)"
+      "requires": "|Eastern Wall| OR |Sector A| OR |Longview Corridor| OR |Inner Sanctum| OR |Sector C| OR |Heavenly Hall| OR |Planet Frostak| OR |Extra Planet Gamma| OR (|Jambandra Base| AND |Friend Circle| AND |Friendship Access|)"
     },
     {
       "name": "Punished Blade Knight",
@@ -8724,7 +8724,7 @@
       "category": [
         "Enemy Sanity"
       ],
-      "requires": "|Green Gardens| OR |Donut Dome| OR |Fruity Forest| OR |Extra Eclair| OR |Friendly Field| OR |Reef Resort| OR (|Echo's Edge| AND |Friend Bridge| AND |@Ally|) OR (|Sector B| AND |Friend Train| AND |@Ally| AND ({sectorBRangers()})) OR |Inner Sanctum| OR (|Heavenly Hall| AND |Friend Circle| AND |@Ally|) OR |Falluna Moon| OR |Planet Misteen| OR |Mareen Moon| OR |Grott Moon| OR |Planet Frostak| OR |Extra Planet Alpha| OR |Extra Planet Gamma| OR |Jambandra Base| OR |The Divine Terminus|"
+      "requires": "|Green Gardens| OR |Donut Dome| OR |Fruity Forest| OR |Extra Eclair| OR |Friendly Field| OR |Reef Resort| OR (|Echo's Edge| AND |Friend Bridge| AND |Friendship Access|) OR (|Sector B| AND |Friend Train| AND |Friendship Access| AND ({sectorBRangers()})) OR |Inner Sanctum| OR (|Heavenly Hall| AND |Friend Circle| AND |Friendship Access|) OR |Falluna Moon| OR |Planet Misteen| OR |Mareen Moon| OR |Grott Moon| OR |Planet Frostak| OR |Extra Planet Alpha| OR |Extra Planet Gamma| OR |Jambandra Base| OR |The Divine Terminus|"
     },
     {
       "name": "Punished Poppy Bros. Jr",
@@ -8732,7 +8732,7 @@
       "category": [
         "Enemy Sanity"
       ],
-      "requires": "(|Green Gardens| AND |@Ally|) OR |Donut Dome| OR |Fruity Forest| OR |Friendly Field| OR |Inside Islands| OR |Sacred Square| OR |Inner Sanctum| OR |Heavenly Hall| OR |Planet Earthfall| OR |Blizzno Moon| OR |Star Lavadom| OR (|Extra Planet Delta| AND |@Ally| AND |Friend Star|) OR |Jambandra Base| OR |The Divine Terminus|"
+      "requires": "(|Green Gardens| AND |Friendship Access|) OR |Donut Dome| OR |Fruity Forest| OR |Friendly Field| OR |Inside Islands| OR |Sacred Square| OR |Inner Sanctum| OR |Heavenly Hall| OR |Planet Earthfall| OR |Blizzno Moon| OR |Star Lavadom| OR (|Extra Planet Delta| AND |Friendship Access| AND |Friend Star|) OR |Jambandra Base| OR |The Divine Terminus|"
     },
     {
       "name": "Punished Sir Kibble",
@@ -8740,7 +8740,7 @@
       "category": [
         "Enemy Sanity"
       ],
-      "requires": "|Green Gardens| OR |Donut Dome| OR |Clash at Castle Dedede| OR |Friendly Field| OR |Echo's Edge| OR |Nature's Navel| OR (|Sacred Square| AND |Friend Star| AND |@Ally|) OR (|Sector B| AND |Friend Train| AND |@Ally| AND ({sectorBRangers()})) OR |Planet Caverna| OR |Grott Moon| OR |Planet Frostak| OR |Planet Towara| OR |Sizzlai Moon| OR (|Jambandra Base| AND |Friend Circle| AND |@Ally|) OR |The Divine Terminus|"
+      "requires": "|Green Gardens| OR |Donut Dome| OR |Clash at Castle Dedede| OR |Friendly Field| OR |Echo's Edge| OR |Nature's Navel| OR (|Sacred Square| AND |Friend Star| AND |Friendship Access|) OR (|Sector B| AND |Friend Train| AND |Friendship Access| AND ({sectorBRangers()})) OR |Planet Caverna| OR |Grott Moon| OR |Planet Frostak| OR |Planet Towara| OR |Sizzlai Moon| OR (|Jambandra Base| AND |Friend Circle| AND |Friendship Access|) OR |The Divine Terminus|"
     },
     {
       "name": "Punished Rocky",
@@ -8748,7 +8748,7 @@
       "category": [
         "Enemy Sanity"
       ],
-      "requires": "|Donut Dome| OR |Nature's Navel| OR |Sacred Square| OR |Longview Corridor| OR (|Sector B| AND |Friend Train| AND |@Ally|) OR |Sector C| OR |Falluna Moon| OR |Star Lavadom| OR (|Extra Planet Delta| AND |@Ally| AND |Friend Star|) OR (|Jambandra Base| AND |Friend Circle| AND |@Ally|) OR |The Divine Terminus|"
+      "requires": "|Donut Dome| OR |Nature's Navel| OR |Sacred Square| OR |Longview Corridor| OR (|Sector B| AND |Friend Train| AND |Friendship Access|) OR |Sector C| OR |Falluna Moon| OR |Star Lavadom| OR (|Extra Planet Delta| AND |Friendship Access| AND |Friend Star|) OR (|Jambandra Base| AND |Friend Circle| AND |Friendship Access|) OR |The Divine Terminus|"
     },
     {
       "name": "Punished Wester",
@@ -8756,7 +8756,7 @@
       "category": [
         "Enemy Sanity"
       ],
-      "requires": "(|Honey Hill| AND |@Ally|) OR |Fruity Forest| OR |Inside Islands| OR |Duplex Dream| OR |Sacred Square| OR |Gatehouse Road| OR |Eastern Wall| OR |Western Outer Wall| OR |Planet Earthfall| OR |Gabbel Moon| OR (|Extra Planet Delta| AND |@Ally|) OR |Jambandra Base| OR |The Divine Terminus|"
+      "requires": "(|Honey Hill| AND |Friendship Access|) OR |Fruity Forest| OR |Inside Islands| OR |Duplex Dream| OR |Sacred Square| OR |Gatehouse Road| OR |Eastern Wall| OR |Western Outer Wall| OR |Planet Earthfall| OR |Gabbel Moon| OR (|Extra Planet Delta| AND |Friendship Access|) OR |Jambandra Base| OR |The Divine Terminus|"
     },
     {
       "name": "Punished Bio Spark",
@@ -8772,7 +8772,7 @@
       "category": [
         "Enemy Sanity"
       ],
-      "requires": "|Honey Hill| OR |Fruity Forest| OR |Echo's Edge| OR |Gatehouse Road| OR |Eastern Wall| OR |Sector C| OR |Falluna Moon| OR |Planet Misteen| OR (|Planet Caverna| AND |Caverna Back Road Pass|) OR |Planet Towara| OR |Extra Planet Beta| OR |Extra Planet Gamma| OR |Extra Planet Delta| OR (|Jambandra Base| AND |Friend Circle| AND |@Ally|) OR |The Divine Terminus|"
+      "requires": "|Honey Hill| OR |Fruity Forest| OR |Echo's Edge| OR |Gatehouse Road| OR |Eastern Wall| OR |Sector C| OR |Falluna Moon| OR |Planet Misteen| OR (|Planet Caverna| AND |Caverna Back Road Pass|) OR |Planet Towara| OR |Extra Planet Beta| OR |Extra Planet Gamma| OR |Extra Planet Delta| OR (|Jambandra Base| AND |Friend Circle| AND |Friendship Access|) OR |The Divine Terminus|"
     },
     {
       "name": "Punished Jammer Jab",
@@ -8780,7 +8780,7 @@
       "category": [
         "Enemy Sanity"
       ],
-      "requires": "|Eastern Wall| OR |Sector A| OR |Longview Corridor| OR |Western Outer Wall| OR |Sector B| OR |Sector C| OR |Heavenly Hall| OR |Planet Earthfall| OR |Falluna Moon| OR |Mareen Moon| OR (|Planet Caverna| AND |Caverna Back Road Pass|) OR |Planet Towara| OR |Star Lavadom| OR |Extra Planet Gamma| OR (|Extra Planet Delta| AND |@Ally|) OR |Jambandra Base| OR |The Divine Terminus|"
+      "requires": "|Eastern Wall| OR |Sector A| OR |Longview Corridor| OR |Western Outer Wall| OR |Sector B| OR |Sector C| OR |Heavenly Hall| OR |Planet Earthfall| OR |Falluna Moon| OR |Mareen Moon| OR (|Planet Caverna| AND |Caverna Back Road Pass|) OR |Planet Towara| OR |Star Lavadom| OR |Extra Planet Gamma| OR (|Extra Planet Delta| AND |Friendship Access|) OR |Jambandra Base| OR |The Divine Terminus|"
     },
     {
       "name": "Punished Burning Leo",
@@ -8788,7 +8788,7 @@
       "category": [
         "Enemy Sanity"
       ],
-      "requires": "(|Green Gardens| AND |@Ally|) OR |Honey Hill| OR |Fruity Forest| OR (|Clash at Castle Dedede| AND |@Ally|) OR |Extra Eclair| OR |Reef Resort| OR |Echo's Edge| OR |Duplex Dream| OR (|Sacred Square| AND |Friend Star| AND |@Ally|) OR |Sector A| OR |Longview Corridor| OR |Heavenly Hall| OR |Falluna Moon| OR |Grott Moon| OR |Planet Frostak| OR |Planet Towara| OR (|Extra Planet Delta| AND |@Ally|) OR (|Jambandra Base| AND |Friend Circle| AND |@Ally|) OR |The Divine Terminus|"
+      "requires": "(|Green Gardens| AND |Friendship Access|) OR |Honey Hill| OR |Fruity Forest| OR (|Clash at Castle Dedede| AND |Friendship Access|) OR |Extra Eclair| OR |Reef Resort| OR |Echo's Edge| OR |Duplex Dream| OR (|Sacred Square| AND |Friend Star| AND |Friendship Access|) OR |Sector A| OR |Longview Corridor| OR |Heavenly Hall| OR |Falluna Moon| OR |Grott Moon| OR |Planet Frostak| OR |Planet Towara| OR (|Extra Planet Delta| AND |Friendship Access|) OR (|Jambandra Base| AND |Friend Circle| AND |Friendship Access|) OR |The Divine Terminus|"
     },
     {
       "name": "Punished Chilly",
@@ -8796,7 +8796,7 @@
       "category": [
         "Enemy Sanity"
       ],
-      "requires": "(|Green Gardens| AND |@Ally|) OR |Donut Dome| OR |Fruity Forest| OR (|Echo's Edge| AND |Friend Bridge| AND |@Ally|) OR |Nature's Navel| OR (|Sacred Square| AND |Friend Star| AND |@Ally|) OR |Gatehouse Road| OR |Sector A| OR |Inner Sanctum| OR (|Heavenly Hall| AND |Friend Circle| AND |@Ally|) OR |Falluna Moon| OR (|Grott Moon| AND |Friend Star| AND |@Star Cut| AND |@Star Sizzle|) OR |Planet Frostak| OR |Blizzno Moon| OR |Planet Towara| OR |Gabbel Moon| OR |Extra Planet Gamma| OR (|Extra Planet Delta| AND |@Ally| AND |Friend Star|) OR (|Jambandra Base| AND |Friend Circle| AND (|@Elemental Cut| AND |@Sizzle|)) OR |The Divine Terminus|"
+      "requires": "(|Green Gardens| AND |Friendship Access|) OR |Donut Dome| OR |Fruity Forest| OR (|Echo's Edge| AND |Friend Bridge| AND |Friendship Access|) OR |Nature's Navel| OR (|Sacred Square| AND |Friend Star| AND |Friendship Access|) OR |Gatehouse Road| OR |Sector A| OR |Inner Sanctum| OR (|Heavenly Hall| AND |Friend Circle| AND |Friendship Access|) OR |Falluna Moon| OR (|Grott Moon| AND |Friend Star| AND |@Star Cut| AND |@Star Sizzle|) OR |Planet Frostak| OR |Blizzno Moon| OR |Planet Towara| OR |Gabbel Moon| OR |Extra Planet Gamma| OR (|Extra Planet Delta| AND |Friendship Access| AND |Friend Star|) OR (|Jambandra Base| AND |Friend Circle| AND (|@Elemental Cut| AND |@Sizzle|)) OR |The Divine Terminus|"
     },
     {
       "name": "Punished Waddle Doo",
@@ -8804,7 +8804,7 @@
       "category": [
         "Enemy Sanity"
       ],
-      "requires": "(|Green Gardens| AND |@Ally|) OR (|Fruity Forest| AND |Trip Ticket No. 86|) OR |Clash at Castle Dedede| OR |Echo's Edge| OR |Duplex Dream| OR (|Sacred Square| AND |Friend Star| AND |@Ally|) OR |Gatehouse Road| OR |Eastern Wall| OR |Sector C| OR |Heavenly Hall| OR |Falluna Moon| OR |Planet Misteen| OR |Mareen Moon| OR |Gabbel Moon| OR |Extra Planet Alpha| OR (|Jambandra Base| AND |Friend Circle| AND |@Ally|) OR |The Divine Terminus|"
+      "requires": "(|Green Gardens| AND |Friendship Access|) OR (|Fruity Forest| AND |Trip Ticket No. 86|) OR |Clash at Castle Dedede| OR |Echo's Edge| OR |Duplex Dream| OR (|Sacred Square| AND |Friend Star| AND |Friendship Access|) OR |Gatehouse Road| OR |Eastern Wall| OR |Sector C| OR |Heavenly Hall| OR |Falluna Moon| OR |Planet Misteen| OR |Mareen Moon| OR |Gabbel Moon| OR |Extra Planet Alpha| OR (|Jambandra Base| AND |Friend Circle| AND |Friendship Access|) OR |The Divine Terminus|"
     },
     {
       "name": "Punished Plugg",
@@ -8812,7 +8812,7 @@
       "category": [
         "Enemy Sanity"
       ],
-      "requires": "|Clash at Castle Dedede| OR (|Reef Resort| AND |@Ally|) OR |Inside Islands| OR (|Sacred Square| AND |Friend Star| AND |@Star Cold| AND |@Star Cut|) OR |Eastern Wall| OR |Longview Corridor| OR (|Sector B| AND |Friend Train| AND |@Ally|) OR |Inner Sanctum| OR |Sector C| OR (|Heavenly Hall| AND |Friend Circle| AND |@Ally|) OR |Planet Misteen| OR |Planet Caverna| OR (|Extra Planet Delta| AND |@Ally|) OR |The Divine Terminus|"
+      "requires": "|Clash at Castle Dedede| OR (|Reef Resort| AND |Friendship Access|) OR |Inside Islands| OR (|Sacred Square| AND |Friend Star| AND |@Star Cold| AND |@Star Cut|) OR |Eastern Wall| OR |Longview Corridor| OR (|Sector B| AND |Friend Train| AND |Friendship Access|) OR |Inner Sanctum| OR |Sector C| OR (|Heavenly Hall| AND |Friend Circle| AND |Friendship Access|) OR |Planet Misteen| OR |Planet Caverna| OR (|Extra Planet Delta| AND |Friendship Access|) OR |The Divine Terminus|"
     },
     {
       "name": "Punished Driblee",
@@ -8820,7 +8820,7 @@
       "category": [
         "Enemy Sanity"
       ],
-      "requires": "|Donut Dome| OR (|Clash at Castle Dedede| AND |@Ally|) OR |Extra Eclair| OR |Reef Resort| OR |Inside Islands| OR |Nature's Navel| OR (|Sacred Square| AND |Friend Star| AND |@Star Cold| AND |@Star Cut|) OR |Sector A| OR |Sector C| OR |Heavenly Hall| OR |Falluna Moon| OR |Mareen Moon| OR |Star Lavadom| OR |Extra Planet Gamma| OR (|Extra Planet Delta| AND |@Ally|) OR |The Divine Terminus|"
+      "requires": "|Donut Dome| OR (|Clash at Castle Dedede| AND |Friendship Access|) OR |Extra Eclair| OR |Reef Resort| OR |Inside Islands| OR |Nature's Navel| OR (|Sacred Square| AND |Friend Star| AND |@Star Cold| AND |@Star Cut|) OR |Sector A| OR |Sector C| OR |Heavenly Hall| OR |Falluna Moon| OR |Mareen Moon| OR |Star Lavadom| OR |Extra Planet Gamma| OR (|Extra Planet Delta| AND |Friendship Access|) OR |The Divine Terminus|"
     },
     {
       "name": "Punished NESP",
@@ -8836,7 +8836,7 @@
       "category": [
         "Enemy Sanity"
       ],
-      "requires": "|Nature's Navel| OR (|Sacred Square| AND |Friend Star| AND |@Star Cold| AND |@Star Cut|) OR |Sector A| OR |Western Outer Wall| OR (|Planet Earthfall| AND ({throwBlockCommon()})) OR |Planet Frostak| OR |Gabbel Moon| OR |Sizzlai Moon| OR |Extra Planet Alpha| OR |Extra Planet Gamma| OR (|Jambandra Base| AND |Friend Circle| AND |@Ally|) OR |The Divine Terminus|"
+      "requires": "|Nature's Navel| OR (|Sacred Square| AND |Friend Star| AND |@Star Cold| AND |@Star Cut|) OR |Sector A| OR |Western Outer Wall| OR (|Planet Earthfall| AND ({throwBlockCommon()})) OR |Planet Frostak| OR |Gabbel Moon| OR |Sizzlai Moon| OR |Extra Planet Alpha| OR |Extra Planet Gamma| OR (|Jambandra Base| AND |Friend Circle| AND |Friendship Access|) OR |The Divine Terminus|"
     },
     {
       "name": "Punished Broom Hatter",
@@ -8844,7 +8844,7 @@
       "category": [
         "Enemy Sanity"
       ],
-      "requires": "(|Fruity Forest| AND |Trip Ticket No. 86|) OR |Friendly Field| OR |Echo's Edge| OR |Nature's Navel| OR |Duplex Dream| OR |Sector B| OR |Planet Earthfall| OR |Star Lavadom| OR |Extra Planet Alpha| OR |Extra Planet Beta| OR |Extra Planet Delta| OR (|Jambandra Base| AND |Friend Circle| AND |@Ally|) OR |The Divine Terminus|"
+      "requires": "(|Fruity Forest| AND |Trip Ticket No. 86|) OR |Friendly Field| OR |Echo's Edge| OR |Nature's Navel| OR |Duplex Dream| OR |Sector B| OR |Planet Earthfall| OR |Star Lavadom| OR |Extra Planet Alpha| OR |Extra Planet Beta| OR |Extra Planet Delta| OR (|Jambandra Base| AND |Friend Circle| AND |Friendship Access|) OR |The Divine Terminus|"
     },
     {
       "name": "Punished Knuckle Joe",
@@ -8852,7 +8852,7 @@
       "category": [
         "Enemy Sanity"
       ],
-      "requires": "|Clash at Castle Dedede| OR |Nature's Navel| OR (|Eastern Wall| AND |Friend Bridge| AND |@Ally|) OR (|Sector B| AND |Friend Train| AND |@Ally|) OR |Planet Earthfall| OR |Planet Caverna| OR |Planet Frostak| OR |Sizzlai Moon| OR (|Jambandra Base| AND |Friend Circle| AND |@Ally|) OR |The Divine Terminus|"
+      "requires": "|Clash at Castle Dedede| OR |Nature's Navel| OR (|Eastern Wall| AND |Friend Bridge| AND |Friendship Access|) OR (|Sector B| AND |Friend Train| AND |Friendship Access|) OR |Planet Earthfall| OR |Planet Caverna| OR |Planet Frostak| OR |Sizzlai Moon| OR (|Jambandra Base| AND |Friend Circle| AND |Friendship Access|) OR |The Divine Terminus|"
     },
     {
       "name": "Punished Beetley",
@@ -8868,7 +8868,7 @@
       "category": [
         "Enemy Sanity"
       ],
-      "requires": "|Inside Islands| OR (|Echo's Edge| AND |Friend Bridge| AND |@Ally|) OR |Gatehouse Road| OR |Inner Sanctum| OR (|Heavenly Hall| AND |Friend Circle| AND |@Ally|) OR |Falluna Moon| OR (|Planet Caverna| AND |Caverna Back Road Pass|) OR |Planet Frostak| OR |Gabbel Moon| OR |Star Lavadom| OR |Extra Planet Beta| OR |Extra Planet Gamma| OR (|Extra Planet Delta| AND |@Ally| AND |Friend Star|)"
+      "requires": "|Inside Islands| OR (|Echo's Edge| AND |Friend Bridge| AND |Friendship Access|) OR |Gatehouse Road| OR |Inner Sanctum| OR (|Heavenly Hall| AND |Friend Circle| AND |Friendship Access|) OR |Falluna Moon| OR (|Planet Caverna| AND |Caverna Back Road Pass|) OR |Planet Frostak| OR |Gabbel Moon| OR |Star Lavadom| OR |Extra Planet Beta| OR |Extra Planet Gamma| OR (|Extra Planet Delta| AND |Friendship Access| AND |Friend Star|)"
     },
     {
       "name": "Punished Parasol Waddle Dee",
@@ -8876,7 +8876,7 @@
       "category": [
         "Enemy Sanity"
       ],
-      "requires": "|Fruity Forest| OR |Extra Eclair| OR |Reef Resort| OR (|Sector B| AND |Friend Train| AND |@Ally|) OR |Planet Earthfall| OR |Mareen Moon| OR |Planet Frostak| OR |Blizzno Moon| OR |Planet Towara| OR |Gabbel Moon| OR |Star Lavadom| OR |Extra Planet Beta| OR (|Jambandra Base| AND |Friend Circle| AND |@Ally|) OR |The Divine Terminus|"
+      "requires": "|Fruity Forest| OR |Extra Eclair| OR |Reef Resort| OR (|Sector B| AND |Friend Train| AND |Friendship Access|) OR |Planet Earthfall| OR |Mareen Moon| OR |Planet Frostak| OR |Blizzno Moon| OR |Planet Towara| OR |Gabbel Moon| OR |Star Lavadom| OR |Extra Planet Beta| OR (|Jambandra Base| AND |Friend Circle| AND |Friendship Access|) OR |The Divine Terminus|"
     },
     {
       "name": "Punished Noddy",
@@ -8884,7 +8884,7 @@
       "category": [
         "Enemy Sanity"
       ],
-      "requires": "(|Clash at Castle Dedede| AND |@Ally|) OR |Friendly Field| OR |Inside Islands| OR |Echo's Edge| OR (|Sector B| AND |Friend Train| AND |@Ally| AND ({sectorBRangers()})) OR |Falluna Moon| OR (|Planet Caverna| AND ({cavernaRangers()})) OR |Extra Planet Alpha| OR (|Jambandra Base| AND |Friend Circle| AND |@Ally| AND |Trip Ticket No. 86|)"
+      "requires": "(|Clash at Castle Dedede| AND |Friendship Access|) OR |Friendly Field| OR |Inside Islands| OR |Echo's Edge| OR (|Sector B| AND |Friend Train| AND |Friendship Access| AND ({sectorBRangers()})) OR |Falluna Moon| OR (|Planet Caverna| AND ({cavernaRangers()})) OR |Extra Planet Alpha| OR (|Jambandra Base| AND |Friend Circle| AND |Friendship Access| AND |Trip Ticket No. 86|)"
     },
     {
       "name": "Punished Bomber",
@@ -8892,7 +8892,7 @@
       "category": [
         "Enemy Sanity"
       ],
-      "requires": "|Inside Islands| OR |Western Outer Wall| OR |Falluna Moon| OR (|Planet Caverna| AND |Caverna Back Road Pass|) OR |Extra Planet Alpha| OR (|Extra Planet Delta| AND |@Ally|) OR |Jambandra Base|"
+      "requires": "|Inside Islands| OR |Western Outer Wall| OR |Falluna Moon| OR (|Planet Caverna| AND |Caverna Back Road Pass|) OR |Extra Planet Alpha| OR (|Extra Planet Delta| AND |Friendship Access|) OR |Jambandra Base|"
     },
     {
       "name": "Punished Walky",
@@ -8900,7 +8900,7 @@
       "category": [
         "Enemy Sanity"
       ],
-      "requires": "(|Echo's Edge| AND (|@Sizzle| OR |@Screen Clear|)) OR |Gatehouse Road| OR (|Heavenly Hall| AND |Friend Circle| AND |@Ally|) OR |Gabbel Moon| OR |Extra Planet Alpha| OR (|Jambandra Base| AND |Friend Circle| AND (|@Elemental Cut| AND |@Sizzle|) AND (|@Side Stake| OR ({geoCurling()})))"
+      "requires": "(|Echo's Edge| AND (|@Sizzle| OR |@Screen Clear|)) OR |Gatehouse Road| OR (|Heavenly Hall| AND |Friend Circle| AND |Friendship Access|) OR |Gabbel Moon| OR |Extra Planet Alpha| OR (|Jambandra Base| AND |Friend Circle| AND (|@Elemental Cut| AND |@Sizzle|) AND (|@Side Stake| OR ({geoCurling()})))"
     },
     {
       "name": "Punished Tootlebam",
@@ -8908,7 +8908,7 @@
       "category": [
         "Enemy Sanity"
       ],
-      "requires": "|Donut Dome| OR (|Clash at Castle Dedede| AND |@Ally|) OR (|Duplex Dream| AND (|@Sizzle| OR |Cook|)) OR (|Planet Caverna| AND |Caverna Back Road Pass|) OR |Planet Frostak| OR |Extra Planet Gamma| OR (|Extra Planet Delta| AND |@Ally| AND |Friend Star|) OR (|Jambandra Base| AND |Friend Circle| AND |@Ally| AND |Trip Ticket No. 86|)"
+      "requires": "|Donut Dome| OR (|Clash at Castle Dedede| AND |Friendship Access|) OR (|Duplex Dream| AND (|@Sizzle| OR |Cook Get|)) OR (|Planet Caverna| AND |Caverna Back Road Pass|) OR |Planet Frostak| OR |Extra Planet Gamma| OR (|Extra Planet Delta| AND |Friendship Access| AND |Friend Star|) OR (|Jambandra Base| AND |Friend Circle| AND |Friendship Access| AND |Trip Ticket No. 86|)"
     },
     {
       "name": "Punished Mr. Frosty",
@@ -8916,7 +8916,7 @@
       "category": [
         "Enemy Sanity"
       ],
-      "requires": "(|Green Gardens| AND |@Ally|) OR |Inside Islands| OR |Sector A| OR |Ultimate Spice Level UP:1|"
+      "requires": "(|Green Gardens| AND |Friendship Access|) OR |Inside Islands| OR |Sector A| OR |Ultimate Spice Level UP:1|"
     },
     {
       "name": "Punished Far-Flung Mr. Frosty",
@@ -8924,7 +8924,7 @@
       "category": [
         "Enemy Sanity"
       ],
-      "requires": "(|Echo's Edge| AND |Friend Bridge| AND |@Ally|) OR |Planet Caverna| OR |Planet Towara| OR (|Extra Planet Delta| AND |@Ally|) OR |Ultimate Spice Level UP:6|"
+      "requires": "(|Echo's Edge| AND |Friend Bridge| AND |Friendship Access|) OR |Planet Caverna| OR |Planet Towara| OR (|Extra Planet Delta| AND |Friendship Access|) OR |Ultimate Spice Level UP:6|"
     },
     {
       "name": "Punished Bonkers",
@@ -8932,7 +8932,7 @@
       "category": [
         "Enemy Sanity"
       ],
-      "requires": "|Extra Eclair| OR |Echo's Edge| OR (|Extra Planet Delta| AND |@Ally| AND |Friend Star|) OR |Ultimate Spice Level UP:1|"
+      "requires": "|Extra Eclair| OR |Echo's Edge| OR (|Extra Planet Delta| AND |Friendship Access| AND |Friend Star|) OR |Ultimate Spice Level UP:1|"
     },
     {
       "name": "Punished Far-Flung Bonkers",
@@ -8940,7 +8940,7 @@
       "category": [
         "Enemy Sanity"
       ],
-      "requires": "(|Clash at Castle Dedede| AND |@Ally|) OR |Planet Misteen| OR |Planet Caverna| OR |Extra Planet Beta| OR (|Extra Planet Delta| AND |@Ally| AND |Friend Star|) OR |Ultimate Spice Level UP:6|"
+      "requires": "(|Clash at Castle Dedede| AND |Friendship Access|) OR |Planet Misteen| OR |Planet Caverna| OR |Extra Planet Beta| OR (|Extra Planet Delta| AND |Friendship Access| AND |Friend Star|) OR |Ultimate Spice Level UP:6|"
     },
     {
       "name": "Punished Chef Kawasaki",
@@ -8948,7 +8948,7 @@
       "category": [
         "Enemy Sanity"
       ],
-      "requires": "(|Reef Resort| AND |@Ally|) OR |Duplex Dream| OR (|Sector B| AND |Friend Train| AND |@Ally|) OR (|Extra Planet Delta| AND |@Ally|) OR |Ultimate Spice Level UP:2|"
+      "requires": "(|Reef Resort| AND |Friendship Access|) OR |Duplex Dream| OR (|Sector B| AND |Friend Train| AND |Friendship Access|) OR (|Extra Planet Delta| AND |Friendship Access|) OR |Ultimate Spice Level UP:2|"
     },
     {
       "name": "Punished Far-Flung Chef Kawasaki",
@@ -8956,7 +8956,7 @@
       "category": [
         "Enemy Sanity"
       ],
-      "requires": "|Planet Caverna| OR |Star Lavadom| OR |Extra Planet Alpha| OR (|Extra Planet Delta| AND |@Ally|) OR |Ultimate Spice Level UP:6|"
+      "requires": "|Planet Caverna| OR |Star Lavadom| OR |Extra Planet Alpha| OR (|Extra Planet Delta| AND |Friendship Access|) OR |Ultimate Spice Level UP:6|"
     },
     {
       "name": "Punished Bugzzy",
@@ -8964,7 +8964,7 @@
       "category": [
         "Enemy Sanity"
       ],
-      "requires": "|Clash at Castle Dedede| OR |Inside Islands| OR |Eastern Wall| OR (|Extra Planet Delta| AND |@Ally| AND |Friend Star|) OR |Ultimate Spice Level UP:2|"
+      "requires": "|Clash at Castle Dedede| OR |Inside Islands| OR |Eastern Wall| OR (|Extra Planet Delta| AND |Friendship Access| AND |Friend Star|) OR |Ultimate Spice Level UP:2|"
     },
     {
       "name": "Punished Far-Flung Bugzzy",
@@ -8972,7 +8972,7 @@
       "category": [
         "Enemy Sanity"
       ],
-      "requires": "|Planet Earthfall| OR |Planet Caverna| OR |Extra Planet Gamma| OR (|Extra Planet Delta| AND |@Ally| AND |Friend Star|) OR |Ultimate Spice Level UP:6|"
+      "requires": "|Planet Earthfall| OR |Planet Caverna| OR |Extra Planet Gamma| OR (|Extra Planet Delta| AND |Friendship Access| AND |Friend Star|) OR |Ultimate Spice Level UP:6|"
     },
     {
       "name": "Punished Vividria",
@@ -8980,7 +8980,7 @@
       "category": [
         "Enemy Sanity"
       ],
-      "requires": "|Extra Eclair| OR |Duplex Dream| OR |Western Outer Wall| OR |Sector C| OR (|Extra Planet Delta| AND |@Ally| AND |Friend Star|) OR |Ultimate Spice Level UP:2|"
+      "requires": "|Extra Eclair| OR |Duplex Dream| OR |Western Outer Wall| OR |Sector C| OR (|Extra Planet Delta| AND |Friendship Access| AND |Friend Star|) OR |Ultimate Spice Level UP:2|"
     },
     {
       "name": "Punished Far-Flung Vividria",
@@ -8988,7 +8988,7 @@
       "category": [
         "Enemy Sanity"
       ],
-      "requires": "|Planet Earthfall| OR |Planet Caverna| OR |Extra Planet Gamma| OR (|Extra Planet Delta| AND |@Ally| AND |Friend Star|) OR |Ultimate Spice Level UP:6|"
+      "requires": "|Planet Earthfall| OR |Planet Caverna| OR |Extra Planet Gamma| OR (|Extra Planet Delta| AND |Friendship Access| AND |Friend Star|) OR |Ultimate Spice Level UP:6|"
     },
     {
       "name": "Punished Whispy Woods",
@@ -9004,7 +9004,7 @@
       "category": [
         "Enemy Sanity"
       ],
-      "requires": "(|Clash at Castle Dedede| AND |@Ally|) OR |Ultimate Spice Level UP:1|"
+      "requires": "(|Clash at Castle Dedede| AND |Friendship Access|) OR |Ultimate Spice Level UP:1|"
     },
     {
       "name": "Punished Meta Knight",
@@ -9060,7 +9060,7 @@
       "category": [
         "Enemy Sanity"
       ],
-      "requires": "|Falluna Moon| OR |Ultimate Spice Level UP:6| OR (|Extra Planet Delta| AND |Friend Star| AND |@Ally|)"
+      "requires": "|Falluna Moon| OR |Ultimate Spice Level UP:6| OR (|Extra Planet Delta| AND |Friend Star| AND |Friendship Access|)"
     },
     {
       "name": "Punished Goldon",
@@ -9308,7 +9308,7 @@
       "category": [
         "Gourmet Sanity"
       ],
-      "requires": "|Sacred Square| OR |Gatehouse Road| OR (|Sector B| AND |Friend Train|) OR (|Grott Moon| AND |Friend Star| AND |@Star Cut|) OR (|Extra Planet Delta| AND |@Ally| AND |Friend Star|)"
+      "requires": "|Sacred Square| OR |Gatehouse Road| OR (|Sector B| AND |Friend Train|) OR (|Grott Moon| AND |Friend Star| AND |@Star Cut|) OR (|Extra Planet Delta| AND |Friendship Access| AND |Friend Star|)"
     },
     {
       "name": "Banana Bunch",
@@ -9316,7 +9316,7 @@
       "category": [
         "Gourmet Sanity"
       ],
-      "requires": "|Green Gardens| AND |@Ally| AND (|@Cut| OR (|@Bluster| AND |Marx|) OR (|@Blizzard| AND |Water|)) OR |Fruity Forest| OR (|Clash at Castle Dedede| AND |@Ally|) OR |Inside Islands| OR (|Falluna Moon| AND |@Cold|) OR |Planet Misteen| OR (|Extra Planet Beta| AND |@Ally|) OR (|Extra Planet Delta| AND |@Ally| AND |Friend Star|)"
+      "requires": "|Green Gardens| AND |Friendship Access| AND (|@Cut| OR (|@Bluster| AND |Marx Get|) OR (|@Blizzard| AND |Water Get|)) OR |Fruity Forest| OR (|Clash at Castle Dedede| AND |Friendship Access|) OR |Inside Islands| OR (|Falluna Moon| AND |@Cold|) OR |Planet Misteen| OR (|Extra Planet Beta| AND |Friendship Access|) OR (|Extra Planet Delta| AND |Friendship Access| AND |Friend Star|)"
     },
     {
       "name": "Carrot",
@@ -9324,7 +9324,7 @@
       "category": [
         "Gourmet Sanity"
       ],
-      "requires": "(|Honey Hill| AND (({tallGrassCommon()}) OR |Artist|) OR |Friendly Field| OR |Planet Earthfall| OR |Planet Caverna| OR (|Extra Planet Gamma| AND ({burningChain()})) OR (|Extra Planet Delta| AND |@Ally| AND |Friend Star|)"
+      "requires": "(|Honey Hill| AND (({tallGrassCommon()}) OR |Artist Get|) OR |Friendly Field| OR |Planet Earthfall| OR |Planet Caverna| OR (|Extra Planet Gamma| AND ({burningChain()})) OR (|Extra Planet Delta| AND |Friendship Access| AND |Friend Star|)"
     },
     {
       "name": "Cheeseburger",
@@ -9332,7 +9332,7 @@
       "category": [
         "Gourmet Sanity"
       ],
-      "requires": "|Donut Dome| AND (|@Cold| OR |@Side Stake|) OR |Nature's Navel| OR |Star Lavadom| OR (|Extra Planet Delta| AND |@Ally|)"
+      "requires": "|Donut Dome| AND (|@Cold| OR |@Side Stake|) OR |Nature's Navel| OR |Star Lavadom| OR (|Extra Planet Delta| AND |Friendship Access|)"
     },
     {
       "name": "Cherries",
@@ -9340,7 +9340,7 @@
       "category": [
         "Gourmet Sanity"
       ],
-      "requires": "(|Green Gardens| AND (({tallGrassCommon()}) OR |Artist|)) OR |Donut Dome| OR |Fruity Forest| OR (|Clash at Castle Dedede| AND |@Ally|) OR |Reef Resort| OR (|Sacred Square| AND |Friend Star|) OR (|Planet Earthfall| AND ({leafPile()})) OR (|Falluna Moon| AND |@Cold|) OR (|Extra Planet Delta| AND |@Ally|)"
+      "requires": "(|Green Gardens| AND (({tallGrassCommon()}) OR |Artist Get|)) OR |Donut Dome| OR |Fruity Forest| OR (|Clash at Castle Dedede| AND |Friendship Access|) OR |Reef Resort| OR (|Sacred Square| AND |Friend Star|) OR (|Planet Earthfall| AND ({leafPile()})) OR (|Falluna Moon| AND |@Cold|) OR (|Extra Planet Delta| AND |Friendship Access|)"
     },
     {
       "name": "Coffee",
@@ -9348,7 +9348,7 @@
       "category": [
         "Gourmet Sanity"
       ],
-      "requires": "(|Echo's Edge| AND (|@Sizzle| OR |Cook|) AND |@Stake|) OR (|Eastern Wall| AND ({throwBlockCommon()})) OR (|Longview Corridor| AND (|@Sizzle| OR |Cook|)) OR (|Heavenly Hall| AND |Friend Circle| AND |Friend Bridge| AND |Friend Star|) OR (|Grott Moon| AND |Friend Star| AND |@Star Cut|) OR (|Blizzno Moon| AND (|@Sizzle| OR |Cook|)) OR (|Extra Planet Delta| AND |@Ally|) OR (|Jambandra Base| AND |Friend Circle| AND |@Ally|)"
+      "requires": "(|Echo's Edge| AND (|@Sizzle| OR |Cook Get|) AND |@Stake|) OR (|Eastern Wall| AND ({throwBlockCommon()})) OR (|Longview Corridor| AND (|@Sizzle| OR |Cook Get|)) OR (|Heavenly Hall| AND |Friend Circle| AND |Friend Bridge| AND |Friend Star|) OR (|Grott Moon| AND |Friend Star| AND |@Star Cut|) OR (|Blizzno Moon| AND (|@Sizzle| OR |Cook Get|)) OR (|Extra Planet Delta| AND |Friendship Access|) OR (|Jambandra Base| AND |Friend Circle| AND |Friendship Access|)"
     },
     {
       "name": "Corn on the Cob",
@@ -9356,7 +9356,7 @@
       "category": [
         "Gourmet Sanity"
       ],
-      "requires": "|Donut Dome| OR (|Honey Hill| AND |@Ally|) OR |Inside Islands| OR |Planet Caverna| OR (|Extra Planet Delta| AND |@Ally| AND |Friend Star|) OR (|Jambandra Base| AND |Friend Circle| AND |@Ally|)"
+      "requires": "|Donut Dome| OR (|Honey Hill| AND |Friendship Access|) OR |Inside Islands| OR |Planet Caverna| OR (|Extra Planet Delta| AND |Friendship Access| AND |Friend Star|) OR (|Jambandra Base| AND |Friend Circle| AND |Friendship Access|)"
     },
     {
       "name": "Energy Drink",
@@ -9364,7 +9364,7 @@
       "category": [
         "Gourmet Sanity"
       ],
-      "requires": "(|Honey Hill| AND (({tallGrassCommon()}) OR |Artist|) OR |Fruity Forest| OR (|Friendly Field| AND |@Bluster|) OR (|Nature's Navel| AND ({burningChain()})) OR (|Duplex Dream| AND (|@Sizzle| OR |Cook|)) OR (|Sacred Square| AND |Friend Star|) OR (|Western Outer Wall| AND |@Paint|) OR (|Sector B| AND |Friend Train|) OR |Sector C| OR (|Heavenly Hall| AND |Friend Circle| AND |Friend Bridge| AND |Friend Star|) OR |Falluna Moon| OR |Mareen Moon| OR |Blizzno Moon| OR |Planet Towara| OR |Gabbel Moon| OR |Star Lavadom| OR |Sizzlai Moon| OR |Extra Planet Gamma| OR (|Extra Planet Delta| AND (|@Zap| AND (((|@Long| OR |Meta Knight|) AND |@Sizzle|) OR |Daroach| OR |Cook|))) OR (|Extra Planet Delta| AND |@Ally| AND |Friend Star|)"
+      "requires": "(|Honey Hill| AND (({tallGrassCommon()}) OR |Artist Get|) OR |Fruity Forest| OR (|Friendly Field| AND |@Bluster|) OR (|Nature's Navel| AND ({burningChain()})) OR (|Duplex Dream| AND (|@Sizzle| OR |Cook Get|)) OR (|Sacred Square| AND |Friend Star|) OR (|Western Outer Wall| AND |@Paint|) OR (|Sector B| AND |Friend Train|) OR |Sector C| OR (|Heavenly Hall| AND |Friend Circle| AND |Friend Bridge| AND |Friend Star|) OR |Falluna Moon| OR |Mareen Moon| OR |Blizzno Moon| OR |Planet Towara| OR |Gabbel Moon| OR |Star Lavadom| OR |Sizzlai Moon| OR |Extra Planet Gamma| OR (|Extra Planet Delta| AND (|@Zap| AND (((|@Long| OR |Meta Knight Get|) AND |@Sizzle|) OR |Daroach Get| OR |Cook Get|))) OR (|Extra Planet Delta| AND |Friendship Access| AND |Friend Star|)"
     },
     {
       "name": "Flan",
@@ -9372,7 +9372,7 @@
       "category": [
         "Gourmet Sanity"
       ],
-      "requires": "|Extra Eclair| OR |Echo's Edge| OR (|Duplex Dream| AND (|@Sizzle| OR |Cook|)) OR |Sector A| OR |Sector C| OR (|Heavenly Hall| AND |Friend Circle| AND |Friend Bridge| AND |Friend Star|) OR |Planet Earthfall| OR (|Extra Planet Delta| AND |@Ally| AND |Friend Star|)"
+      "requires": "|Extra Eclair| OR |Echo's Edge| OR (|Duplex Dream| AND (|@Sizzle| OR |Cook Get|)) OR |Sector A| OR |Sector C| OR (|Heavenly Hall| AND |Friend Circle| AND |Friend Bridge| AND |Friend Star|) OR |Planet Earthfall| OR (|Extra Planet Delta| AND |Friendship Access| AND |Friend Star|)"
     },
     {
       "name": "Fried Eggs",
@@ -9380,7 +9380,7 @@
       "category": [
         "Gourmet Sanity"
       ],
-      "requires": "(|Sacred Square| AND |Friend Star| AND |@Star Cold|) OR |Gatehouse Road| OR (|Grott Moon| AND |Friend Star| AND |@Star Cut|) OR (|Planet Frostak| AND ({notBlusterCutter()})) OR (|Extra Planet Delta| AND |@Ally| AND |Friend Star|) OR (|Jambandra Base| AND |Friend Circle| AND |@Ally|)"
+      "requires": "(|Sacred Square| AND |Friend Star| AND |@Star Cold|) OR |Gatehouse Road| OR (|Grott Moon| AND |Friend Star| AND |@Star Cut|) OR (|Planet Frostak| AND ({notBlusterCutter()})) OR (|Extra Planet Delta| AND |Friendship Access| AND |Friend Star|) OR (|Jambandra Base| AND |Friend Circle| AND |Friendship Access|)"
     },
     {
       "name": "Green Pepper",
@@ -9388,7 +9388,7 @@
       "category": [
         "Gourmet Sanity"
       ],
-      "requires": "(|Honey Hill| AND |@Ally|) OR (|Friendly Field| AND |Friend Circle|) OR |Inside Islands| OR |Planet Caverna| OR (|Grott Moon| AND |Friend Star| AND |@Star Cut|) OR (|Extra Planet Delta| AND |@Ally| AND |Friend Star|)"
+      "requires": "(|Honey Hill| AND |Friendship Access|) OR (|Friendly Field| AND |Friend Circle|) OR |Inside Islands| OR |Planet Caverna| OR (|Grott Moon| AND |Friend Star| AND |@Star Cut|) OR (|Extra Planet Delta| AND |Friendship Access| AND |Friend Star|)"
     },
     {
       "name": "Green Punpkin",
@@ -9396,7 +9396,7 @@
       "category": [
         "Gourmet Sanity"
       ],
-      "requires": "(|Honey Hill| AND (({tallGrassCommon()}) OR |Artist|) OR (|Friendly Field| AND (|@Sizzle| OR |@Bluster|)) OR (|Sacred Square| AND |Friend Star|) OR (|Planet Earthfall| AND ({leafPile()})) OR (|Extra Planet Alpha| AND ({tallGrassCommon()})) OR (|Extra Planet Delta| AND |@Ally| AND |Friend Star|)"
+      "requires": "(|Honey Hill| AND (({tallGrassCommon()}) OR |Artist Get|) OR (|Friendly Field| AND (|@Sizzle| OR |@Bluster|)) OR (|Sacred Square| AND |Friend Star|) OR (|Planet Earthfall| AND ({leafPile()})) OR (|Extra Planet Alpha| AND ({tallGrassCommon()})) OR (|Extra Planet Delta| AND |Friendship Access| AND |Friend Star|)"
     },
     {
       "name": "Hot Dog",
@@ -9404,7 +9404,7 @@
       "category": [
         "Gourmet Sanity"
       ],
-      "requires": "|Donut Dome| AND (|@Cold| OR |@Side Stake|) OR |Nature's Navel| OR (|Planet Frostak| AND ({notBlusterCutter()})) OR (|Extra Planet Delta| AND |@Ally| AND |Friend Star|)"
+      "requires": "|Donut Dome| AND (|@Cold| OR |@Side Stake|) OR |Nature's Navel| OR (|Planet Frostak| AND ({notBlusterCutter()})) OR (|Extra Planet Delta| AND |Friendship Access| AND |Friend Star|)"
     },
     {
       "name": "Ice Cream Bar",
@@ -9412,7 +9412,7 @@
       "category": [
         "Gourmet Sanity"
       ],
-      "requires": "(|Donut Dome| AND ({geoCurling()}) OR (({throwBlockCommon()}) AND |@Side Stake|)) OR |Extra Eclair| OR |Echo's Edge| OR (|Planet Towara| AND ({tallGrassCommon()})) OR (|Extra Planet Delta| AND |@Ally| AND |Friend Star|)"
+      "requires": "(|Donut Dome| AND ({geoCurling()}) OR (({throwBlockCommon()}) AND |@Side Stake|)) OR |Extra Eclair| OR |Echo's Edge| OR (|Planet Towara| AND ({tallGrassCommon()})) OR (|Extra Planet Delta| AND |Friendship Access| AND |Friend Star|)"
     },
     {
       "name": "Macaron",
@@ -9420,7 +9420,7 @@
       "category": [
         "Gourmet Sanity"
       ],
-      "requires": "(|Green Gardens| AND |@Ally|) OR |Extra Eclair| OR |Eastern Wall| OR |Sector A| OR |Longview Corridor| OR (|Grott Moon| AND |Friend Star| AND |@Star Cut| AND |@Star Sizzle|) OR |Extra Planet Gamma| OR (|Extra Planet Delta| AND |@Ally| AND |Friend Star|)"
+      "requires": "(|Green Gardens| AND |Friendship Access|) OR |Extra Eclair| OR |Eastern Wall| OR |Sector A| OR |Longview Corridor| OR (|Grott Moon| AND |Friend Star| AND |@Star Cut| AND |@Star Sizzle|) OR |Extra Planet Gamma| OR (|Extra Planet Delta| AND |Friendship Access| AND |Friend Star|)"
     },
     {
       "name": "Maxim Tomato",
@@ -9428,7 +9428,7 @@
       "category": [
         "Gourmet Sanity"
       ],
-      "requires": "(|Green Gardens| AND |@Ally|) OR (|Fruity Forest| AND |Trip Ticket No. 86|) OR (|Clash at Castle Dedede| AND |@Ally|) OR (|Friendly Field| AND |Friend Circle|) OR (|Echo's Edge| AND |Friend Bridge|) OR |Nature's Navel| OR (|Heavenly Hall| AND |Friend Circle|) OR |Planet Earthfall| OR (|Planet Caverna| AND ({throwBlockCommon()}) AND |@Stake| AND |@Paint|) OR |Extra Planet Gamma| OR (|Extra Planet Delta| AND |@Ally| AND |Friend Star|) OR (|Jambandra Base| AND |Friend Circle| AND |@Ally|) OR |The Divine Terminus|"
+      "requires": "(|Green Gardens| AND |Friendship Access|) OR (|Fruity Forest| AND |Trip Ticket No. 86|) OR (|Clash at Castle Dedede| AND |Friendship Access|) OR (|Friendly Field| AND |Friend Circle|) OR (|Echo's Edge| AND |Friend Bridge|) OR |Nature's Navel| OR (|Heavenly Hall| AND |Friend Circle|) OR |Planet Earthfall| OR (|Planet Caverna| AND ({throwBlockCommon()}) AND |@Stake| AND |@Paint|) OR |Extra Planet Gamma| OR (|Extra Planet Delta| AND |Friendship Access| AND |Friend Star|) OR (|Jambandra Base| AND |Friend Circle| AND |Friendship Access|) OR |The Divine Terminus|"
     },
     {
       "name": "Melon",
@@ -9436,7 +9436,7 @@
       "category": [
         "Gourmet Sanity"
       ],
-      "requires": "|Green Gardens| AND |@Ally| AND (|@Cut| OR (|@Bluster| AND |Marx|) OR (|@Blizzard| AND |Water|)) OR |Fruity Forest| OR (|Clash at Castle Dedede| AND (({throwBlockClean()}) OR |@Cold|)) OR |Inside Islands| OR |Duplex Dream| OR |Planet Earthfall| OR |Planet Misteen| OR (|Extra Planet Delta| AND |@Ally|)"
+      "requires": "|Green Gardens| AND |Friendship Access| AND (|@Cut| OR (|@Bluster| AND |Marx Get|) OR (|@Blizzard| AND |Water Get|)) OR |Fruity Forest| OR (|Clash at Castle Dedede| AND (({throwBlockClean()}) OR |@Cold|)) OR |Inside Islands| OR |Duplex Dream| OR |Planet Earthfall| OR |Planet Misteen| OR (|Extra Planet Delta| AND |Friendship Access|)"
     },
     {
       "name": "Melon Cream Soda",
@@ -9444,7 +9444,7 @@
       "category": [
         "Gourmet Sanity"
       ],
-      "requires": "|Gatehouse Road| OR |Sector A| OR (|Longview Corridor| AND (|@Sizzle| OR |Cook|)) OR (|Blizzno Moon| AND (|@Sizzle| OR |Cook|)) OR |Planet Towara| OR |Star Lavadom| OR (|Extra Planet Delta| AND |@Ally| AND |Friend Star|)"
+      "requires": "|Gatehouse Road| OR |Sector A| OR (|Longview Corridor| AND (|@Sizzle| OR |Cook Get|)) OR (|Blizzno Moon| AND (|@Sizzle| OR |Cook Get|)) OR |Planet Towara| OR |Star Lavadom| OR (|Extra Planet Delta| AND |Friendship Access| AND |Friend Star|)"
     },
     {
       "name": "Milk Bottle",
@@ -9452,7 +9452,7 @@
       "category": [
         "Gourmet Sanity"
       ],
-      "requires": "(|Longview Corridor| AND (|@Sizzle| OR |Cook|)) OR (|Sector B| AND |Friend Train|) OR (|Planet Frostak| AND ({burningChain()})) OR (|Blizzno Moon| AND (|@Sizzle| OR |Cook|)) OR |Extra Planet Alpha| OR (|Extra Planet Delta| AND |@Ally| AND |Friend Star|) OR (|Jambandra Base| AND |Friend Circle| AND |@Ally|)"
+      "requires": "(|Longview Corridor| AND (|@Sizzle| OR |Cook Get|)) OR (|Sector B| AND |Friend Train|) OR (|Planet Frostak| AND ({burningChain()})) OR (|Blizzno Moon| AND (|@Sizzle| OR |Cook Get|)) OR |Extra Planet Alpha| OR (|Extra Planet Delta| AND |Friendship Access| AND |Friend Star|) OR (|Jambandra Base| AND |Friend Circle| AND |Friendship Access|)"
     },
     {
       "name": "Milk Carton",
@@ -9460,7 +9460,7 @@
       "category": [
         "Gourmet Sanity"
       ],
-      "requires": "|Inside Islands| OR |Sacred Square| OR (|Longview Corridor| AND (|@Sizzle| OR |Cook|)) OR (|Planet Frostak| AND ({burningChain()})) OR (|Blizzno Moon| AND (|@Sizzle| OR |Cook|)) OR |Extra Planet Alpha| OR (|Extra Planet Delta| AND |@Ally| AND |Friend Star|)"
+      "requires": "|Inside Islands| OR |Sacred Square| OR (|Longview Corridor| AND (|@Sizzle| OR |Cook Get|)) OR (|Planet Frostak| AND ({burningChain()})) OR (|Blizzno Moon| AND (|@Sizzle| OR |Cook Get|)) OR |Extra Planet Alpha| OR (|Extra Planet Delta| AND |Friendship Access| AND |Friend Star|)"
     },
     {
       "name": "Mochi Doughnut",
@@ -9468,7 +9468,7 @@
       "category": [
         "Gourmet Sanity"
       ],
-      "requires": "(|Green Gardens| AND |@Ally|) OR |Extra Eclair| OR (|Eastern Wall| AND ({throwBlockCommon()})) OR (|Western Outer Wall| AND |@Ally|) OR |Planet Earthfall| OR (|Extra Planet Delta| AND |@Ally|)"
+      "requires": "(|Green Gardens| AND |Friendship Access|) OR |Extra Eclair| OR (|Eastern Wall| AND ({throwBlockCommon()})) OR (|Western Outer Wall| AND |Friendship Access|) OR |Planet Earthfall| OR (|Extra Planet Delta| AND |Friendship Access|)"
     },
     {
       "name": "Omurice",
@@ -9476,7 +9476,7 @@
       "category": [
         "Gourmet Sanity"
       ],
-      "requires": "(|Eastern Wall| AND |Friend Bridge|) OR (|Longview Corridor| AND ({throwBlockCommon()})) OR |Inner Sanctum| OR (|Heavenly Hall| AND |Friend Circle| AND |Friend Bridge| AND |Friend Star|) OR (|Extra Planet Delta| AND |@Ally|)"
+      "requires": "(|Eastern Wall| AND |Friend Bridge|) OR (|Longview Corridor| AND ({throwBlockCommon()})) OR |Inner Sanctum| OR (|Heavenly Hall| AND |Friend Circle| AND |Friend Bridge| AND |Friend Star|) OR (|Extra Planet Delta| AND |Friendship Access|)"
     },
     {
       "name": "Orange",
@@ -9484,7 +9484,7 @@
       "category": [
         "Gourmet Sanity"
       ],
-      "requires": "|Green Gardens| AND (|@Cut| OR (|@Bluster| AND |Marx|) OR (|@Blizzard| AND |Water|)) OR |Fruity Forest| OR (|Clash at Castle Dedede| AND (({throwBlockClean()}) OR |@Cold|)) OR (|Extra Eclair| AND ({ropeCommon()})) OR (|Sacred Square| AND |Friend Star|) OR |Planet Earthfall| OR |Planet Misteen| OR (|Grott Moon| AND |Friend Star| AND |@Star Cut| AND |@Star Sizzle|) OR |Extra Planet Beta| OR (|Extra Planet Delta| AND |@Ally|)"
+      "requires": "|Green Gardens| AND (|@Cut| OR (|@Bluster| AND |Marx Get|) OR (|@Blizzard| AND |Water Get|)) OR |Fruity Forest| OR (|Clash at Castle Dedede| AND (({throwBlockClean()}) OR |@Cold|)) OR (|Extra Eclair| AND ({ropeCommon()})) OR (|Sacred Square| AND |Friend Star|) OR |Planet Earthfall| OR |Planet Misteen| OR (|Grott Moon| AND |Friend Star| AND |@Star Cut| AND |@Star Sizzle|) OR |Extra Planet Beta| OR (|Extra Planet Delta| AND |Friendship Access|)"
     },
     {
       "name": "Roast Chicken",
@@ -9492,7 +9492,7 @@
       "category": [
         "Gourmet Sanity"
       ],
-      "requires": "|Fruity Forest| OR (|Friendly Field| AND |@Bluster|) OR (|Eastern Wall| AND |Friend Bridge|) OR |Planet Caverna| OR (|Grott Moon| AND |Friend Star| AND |@Star Cut|) OR (|Extra Planet Delta| AND |@Ally| AND |Friend Star|)"
+      "requires": "|Fruity Forest| OR (|Friendly Field| AND |@Bluster|) OR (|Eastern Wall| AND |Friend Bridge|) OR |Planet Caverna| OR (|Grott Moon| AND |Friend Star| AND |@Star Cut|) OR (|Extra Planet Delta| AND |Friendship Access| AND |Friend Star|)"
     },
     {
       "name": "Soft-Serve Ice Cream Cone",
@@ -9500,7 +9500,7 @@
       "category": [
         "Gourmet Sanity"
       ],
-      "requires": "(|Donut Dome| AND ({geoCurling()}) OR (({throwBlockCommon()}) AND |@Side Stake|)) OR |Extra Eclair| OR |Echo's Edge| OR (|Duplex Dream| AND (|@Sizzle| OR |Cook|)) OR |Sector A| OR |Planet Frostak| OR (|Planet Towara| AND ({tallGrassCommon()})) OR (|Extra Planet Delta| AND |@Ally| AND |Friend Star|)"
+      "requires": "(|Donut Dome| AND ({geoCurling()}) OR (({throwBlockCommon()}) AND |@Side Stake|)) OR |Extra Eclair| OR |Echo's Edge| OR (|Duplex Dream| AND (|@Sizzle| OR |Cook Get|)) OR |Sector A| OR |Planet Frostak| OR (|Planet Towara| AND ({tallGrassCommon()})) OR (|Extra Planet Delta| AND |Friendship Access| AND |Friend Star|)"
     },
     {
       "name": "Strawberry Shortcake",
@@ -9508,7 +9508,7 @@
       "category": [
         "Gourmet Sanity"
       ],
-      "requires": "(|Clash at Castle Dedede| AND |@Ally|) OR |Extra Eclair| OR |Gatehouse Road| OR (|Eastern Wall| AND |Friend Bridge|) OR (|Western Outer Wall| AND |@Ally|) OR (|Sector C| AND |@Paint|) OR (|Extra Planet Gamma| AND ({burningChain()})) OR (|Extra Planet Delta| AND |@Ally| AND |Friend Star|)"
+      "requires": "(|Clash at Castle Dedede| AND |Friendship Access|) OR |Extra Eclair| OR |Gatehouse Road| OR (|Eastern Wall| AND |Friend Bridge|) OR (|Western Outer Wall| AND |Friendship Access|) OR (|Sector C| AND |@Paint|) OR (|Extra Planet Gamma| AND ({burningChain()})) OR (|Extra Planet Delta| AND |Friendship Access| AND |Friend Star|)"
     },
     {
       "name": "Sushi",
@@ -9516,7 +9516,7 @@
       "category": [
         "Gourmet Sanity"
       ],
-      "requires": "(|Sacred Square| AND |Friend Star| AND |@Star Cold| AND |@Star Cut|) OR (|Longview Corridor| AND (|@Zap| AND (({geoKinesis()}) OR |@Side Stake| OR |Susie|))) OR (|Extra Planet Alpha| AND (|@Sizzle| OR |Cook|) AND ({zapStake()})) OR (|Extra Planet Delta| AND |@Ally| AND |Friend Star|)"
+      "requires": "(|Sacred Square| AND |Friend Star| AND |@Star Cold| AND |@Star Cut|) OR (|Longview Corridor| AND (|@Zap| AND (({geoKinesis()}) OR |@Side Stake| OR |Susie Get|))) OR (|Extra Planet Alpha| AND (|@Sizzle| OR |Cook Get|) AND ({zapStake()})) OR (|Extra Planet Delta| AND |Friendship Access| AND |Friend Star|)"
     },
     {
       "name": "Takoyaki",
@@ -9524,7 +9524,7 @@
       "category": [
         "Gourmet Sanity"
       ],
-      "requires": "|Nature's Navel| OR |Duplex Dream| OR (|Longview Corridor| AND (|@Zap| AND (({geoKinesis()}) OR |@Side Stake| OR |Susie|))) OR (|Extra Planet Delta| AND |@Ally|)"
+      "requires": "|Nature's Navel| OR |Duplex Dream| OR (|Longview Corridor| AND (|@Zap| AND (({geoKinesis()}) OR |@Side Stake| OR |Susie Get|))) OR (|Extra Planet Delta| AND |Friendship Access|)"
     },
     {
       "name": "Tomato",
@@ -9540,7 +9540,7 @@
       "category": [
         "Gourmet Sanity"
       ],
-      "requires": "|Fruity Forest| OR (|Clash at Castle Dedede| AND |@Ally|) OR |Reef Resort| OR |Planet Earthfall| OR (|Falluna Moon| AND |@Cold|) OR (|Planet Misteen| AND ({zapStake()}) AND |Friend Bridge|) OR (|Extra Planet Alpha| AND ({tallGrassCommon()})) OR |Extra Planet Beta| OR (|Extra Planet Delta| AND |@Ally| AND |Friend Star|)"
+      "requires": "|Fruity Forest| OR (|Clash at Castle Dedede| AND |Friendship Access|) OR |Reef Resort| OR |Planet Earthfall| OR (|Falluna Moon| AND |@Cold|) OR (|Planet Misteen| AND ({zapStake()}) AND |Friend Bridge|) OR (|Extra Planet Alpha| AND ({tallGrassCommon()})) OR |Extra Planet Beta| OR (|Extra Planet Delta| AND |Friendship Access| AND |Friend Star|)"
     },
     {
       "name": "Onigiri",
@@ -9593,7 +9593,7 @@
       "category": [
         "Gourmet Sanity"
       ],
-      "requires": "|Fruity Forest| OR (|Reef Resort| AND |@Ally|) OR (|Planet Earthfall| AND ({leafPile()})) OR (|Grott Moon| AND |Friend Star| AND |@Star Cut|)"
+      "requires": "|Fruity Forest| OR (|Reef Resort| AND |Friendship Access|) OR (|Planet Earthfall| AND ({leafPile()})) OR (|Grott Moon| AND |Friend Star| AND |@Star Cut|)"
     }
   ]
 }

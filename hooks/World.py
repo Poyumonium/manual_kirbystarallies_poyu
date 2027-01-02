@@ -196,6 +196,9 @@ def before_create_items_starting(item_pool: list, world: World, multiworld: Mult
     hiadStages: list[str] = [
             "Dimension I","Dimension II","Dimension III","Dimension IV"
         ]
+    allyLobbies: list[str] = [
+            "Ability Planet", "Dream Palace", "Final Dimension (Lobby)"
+        ]
     if world.options.unify_planets_and_moons.value == False:
         for m in moonStages:
             stageList.append(m)
@@ -209,6 +212,9 @@ def before_create_items_starting(item_pool: list, world: World, multiworld: Mult
     shuffle(stageList)
     startStageList: list[str] = stageList.copy()
     del startStageList[world.options.starting_stage_count:]
+    if world.options.logic_difficulty.value == False or world.options.shuffle_ability_lobbies.value == False:
+        for l in allyLobbies:
+            startStageList.append(l)
     # Add shuffled stages to starting pool
     for s in startStageList:
         item = next(i for i in item_pool if i.name == s)

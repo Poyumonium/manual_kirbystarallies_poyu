@@ -372,9 +372,9 @@
             "default": false,
             "group": "Challenge Settings" 
         },
-        "shuffle_friend_abilities":{
+        "shuffle_ability_lobbies":{
             "description": [
-                "Prevents the use of Friend Abilities until their corresponding multiworld items are collected.",
+                "Areas normally available from the start, such as Ability Planet or Final Dimension's lobby, will be shuffled into the item pool",
                 "Can only be enabled on Wild Logic."
             ],
             "type": "Toggle",

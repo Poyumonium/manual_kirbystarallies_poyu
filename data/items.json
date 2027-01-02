@@ -469,7 +469,6 @@
       "count": 1,
       "name": "Ability Planet",
       "category": [
-        "Stage",
         "Far-Flung Starlight Heroes Stage",
         "Ally Lobby"
       ],
@@ -479,7 +478,6 @@
       "count": 1,
       "name": "Dream Palace",
       "category": [
-        "Stage",
         "Dream Land Stage",
         "Pop Star Stage",
         "Jambastion Stage",
@@ -528,7 +526,6 @@
       "count": 1,
       "name": "Final Dimension (Lobby)",
       "category": [
-        "Stage",
         "Heroes in Another Dimension Stage",
         "Ally Lobby"
       ],
