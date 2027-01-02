@@ -176,5 +176,17 @@
     },
     "Character Snack": {
         "hidden": true
+    },
+    "Ability Get": {
+        "hidden": true
+    },
+    "Ally Get": {
+        "hidden": true
+    },
+    "Copy Power": {
+        "hidden": true
+    },
+    "Ally Lobby": {
+        "hidden": true
     }
 }

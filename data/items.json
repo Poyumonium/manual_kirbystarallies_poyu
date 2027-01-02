@@ -466,6 +466,29 @@
       "progression": true
     },
     {
+      "count": 1,
+      "name": "Ability Planet",
+      "category": [
+        "Stage",
+        "Far-Flung Starlight Heroes Stage",
+        "Ally Lobby"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Dream Palace",
+      "category": [
+        "Stage",
+        "Dream Land Stage",
+        "Pop Star Stage",
+        "Jambastion Stage",
+        "Far-Flung Starlight Heroes Stage",
+        "Ally Lobby"
+      ],
+      "progression": true
+    },
+    {
       "count": 0,
       "name": "Dimension I",
       "category": [
@@ -503,12 +526,20 @@
     },
     {
       "count": 1,
+      "name": "Final Dimension (Lobby)",
+      "category": [
+        "Stage",
+        "Heroes in Another Dimension Stage",
+        "Ally Lobby"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
       "name": "Beam",
       "category": [
         "Copy Ability",
-        "Ally",
-        "Zap",
-        "Star Zap"
+        "Ally"
       ],
       "progression": true
     },
@@ -517,10 +548,7 @@
       "name": "Beetle",
       "category": [
         "Copy Ability",
-        "Ally",
-        "Cut",
-        "Stake",
-        "Friend Throw"
+        "Ally"
       ],
       "progression": true
     },
@@ -538,12 +566,7 @@
       "name": "Cleaning",
       "category": [
         "Copy Ability",
-        "Ally",
-        "Splash",
-        "Bluster",
-        "Cold",
-        "Friend Throw",
-        "Star Cold"
+        "Ally"
       ],
       "progression": true
     },
@@ -552,9 +575,7 @@
       "name": "Cook",
       "category": [
         "Copy Ability",
-        "Ally",
-        "Friend Throw",
-        "Screen Clear"
+        "Ally"
       ],
       "progression": true
     },
@@ -572,10 +593,7 @@
       "name": "Cutter",
       "category": [
         "Copy Ability",
-        "Ally",
-        "Cut",
-        "Elemental Cut",
-        "Star Cut"
+        "Ally"
       ],
       "progression": true
     },
@@ -584,9 +602,7 @@
       "name": "ESP",
       "category": [
         "Copy Ability",
-        "Ally",
-        "Zap",
-        "Star Zap"
+        "Ally"
       ],
       "progression": true
     },
@@ -595,9 +611,7 @@
       "name": "Fighter",
       "category": [
         "Copy Ability",
-        "Ally",
-        "Sizzle",
-        "Friend Throw"
+        "Ally"
       ],
       "progression": true
     },
@@ -606,9 +620,7 @@
       "name": "Fire",
       "category": [
         "Copy Ability",
-        "Ally",
-        "Sizzle",
-        "Star Sizzle"
+        "Ally"
       ],
       "progression": true
     },
@@ -617,9 +629,7 @@
       "name": "Hammer",
       "category": [
         "Copy Ability",
-        "Ally",
-        "Stake",
-        "Side Stake"
+        "Ally"
       ],
       "progression": true
     },
@@ -628,10 +638,7 @@
       "name": "Ice",
       "category": [
         "Copy Ability",
-        "Ally",
-        "Cold",
-        "Blizzard",
-        "Star Cold"
+        "Ally"
       ],
       "progression": true
     },
@@ -649,10 +656,7 @@
       "name": "Ninja",
       "category": [
         "Copy Ability",
-        "Ally",
-        "Cut",
-        "Elemental Cut",
-        "Star Cut"
+        "Ally"
       ],
       "progression": true
     },
@@ -661,9 +665,7 @@
       "name": "Parasol",
       "category": [
         "Copy Ability",
-        "Ally",
-        "Cold",
-        "Splash"
+        "Ally"
       ],
       "progression": true
     },
@@ -672,9 +674,7 @@
       "name": "Plasma",
       "category": [
         "Copy Ability",
-        "Ally",
-        "Zap",
-        "Star Zap"
+        "Ally"
       ],
       "progression": true
     },
@@ -691,9 +691,7 @@
       "name": "Stone",
       "category": [
         "Copy Ability",
-        "Ally",
-        "Geo",
-        "Stake"
+        "Ally"
       ],
       "progression": true
     },
@@ -702,9 +700,7 @@
       "name": "Suplex",
       "category": [
         "Copy Ability",
-        "Ally",
-        "Cut",
-        "Friend Throw"
+        "Ally"
       ],
       "progression": true
     },
@@ -713,10 +709,7 @@
       "name": "Sword",
       "category": [
         "Copy Ability",
-        "Ally",
-        "Cut",
-        "Elemental Cut",
-        "Star Cut"
+        "Ally"
       ],
       "progression": true
     },
@@ -725,10 +718,7 @@
       "name": "Water",
       "category": [
         "Copy Ability",
-        "Ally",
-        "Cold",
-        "Splash",
-        "Star Cold"
+        "Ally"
       ],
       "progression": true
     },
@@ -737,8 +727,7 @@
       "name": "Whip",
       "category": [
         "Copy Ability",
-        "Ally",
-        "Long"
+        "Ally"
       ],
       "progression": true
     },
@@ -747,11 +736,7 @@
       "name": "Wing",
       "category": [
         "Copy Ability",
-        "Ally",
-        "Cut",
-        "Cold",
-        "Bluster",
-        "Star Cold"
+        "Ally"
       ],
       "progression": true
     },
@@ -760,8 +745,7 @@
       "name": "Yo-Yo",
       "category": [
         "Copy Ability",
-        "Ally",
-        "Long"
+        "Ally"
       ],
       "progression": true
     },
@@ -770,10 +754,7 @@
       "name": "Artist",
       "category": [
         "Copy Ability",
-        "Ally",
-        "Paint",
-        "Stake",
-        "Screen Clear"
+        "Ally"
       ],
       "progression": true
     },
@@ -800,8 +781,7 @@
       "name": "Staff",
       "category": [
         "Copy Ability",
-        "Ally",
-        "Long"
+        "Ally"
       ],
       "progression": true
     },
@@ -850,11 +830,7 @@
       "name": "Bandana Waddle Dee",
       "category": [
         "Ally",
-        "Dream Friend",
-        "Cut",
-        "Elemental Cut",
-        "Star Cut",
-        "Long"
+        "Dream Friend"
       ],
       "progression": true
     },
@@ -863,9 +839,7 @@
       "name": "King Dedede",
       "category": [
         "Ally",
-        "Dream Friend",
-        "Stake",
-        "Side Stake"
+        "Dream Friend"
       ],
       "progression": true
     },
@@ -874,10 +848,7 @@
       "name": "Meta Knight",
       "category": [
         "Ally",
-        "Dream Friend",
-        "Cut",
-        "Elemental Cut",
-        "Star Cut"
+        "Dream Friend"
       ],
       "progression": true
     },
@@ -886,14 +857,7 @@
       "name": "Rick & Kine & Coo",
       "category": [
         "Ally",
-        "Dream Friend",
-        "Cut",
-        "Sizzle",
-        "Star Sizzle",
-        "Splash",
-        "Bluster",
-        "Geo",
-        "Stake"
+        "Dream Friend"
       ],
       "progression": true
     },
@@ -902,8 +866,7 @@
       "name": "Marx",
       "category": [
         "Ally",
-        "Dream Friend",
-        "Teleport"
+        "Dream Friend"
       ],
       "progression": true
     },
@@ -912,14 +875,7 @@
       "name": "Gooey",
       "category": [
         "Ally",
-        "Dream Friend",
-        "Stake",
-        "Splash",
-        "Sizzle",
-        "Cold",
-        "Star Cold",
-        "Geo",
-        "Friend Throw"
+        "Dream Friend"
       ],
       "progression": true
     },
@@ -928,13 +884,7 @@
       "name": "Adeleine & Ribbon",
       "category": [
         "Ally",
-        "Dream Friend",
-        "Zap",
-        "Blizzard",
-        "Cut",
-        "Cold",
-        "Paint",
-        "Stake"
+        "Dream Friend"
       ],
       "progression": true
     },
@@ -943,11 +893,7 @@
       "name": "Dark Meta Knight",
       "category": [
         "Ally",
-        "Dream Friend",
-        "Cut",
-        "Elemental Cut",
-        "Star Cut",
-        "Long"
+        "Dream Friend"
       ],
       "progression": true
     },
@@ -956,14 +902,7 @@
       "name": "Daroach",
       "category": [
         "Ally",
-        "Dream Friend",
-        "Stake",
-        "Zap",
-        "Blizzard",
-        "Cut",
-        "Cold",
-        "Star Cold",
-        "Sizzle"
+        "Dream Friend"
       ],
       "progression": true
     },
@@ -972,15 +911,7 @@
       "name": "Magolor",
       "category": [
         "Ally",
-        "Dream Friend",
-        "Bluster",
-        "Sizzle",
-        "Zap",
-        "Star Zap",
-        "Cut",
-        "Cold",
-        "Friend Throw",
-        "Teleport"
+        "Dream Friend"
       ],
       "progression": true
     },
@@ -989,8 +920,7 @@
       "name": "Taranza",
       "category": [
         "Ally",
-        "Dream Friend",
-        "Zap"
+        "Dream Friend"
       ],
       "progression": true
     },
@@ -999,11 +929,7 @@
       "name": "Susie",
       "category": [
         "Ally",
-        "Dream Friend",
-        "Cut",
-        "Elemental Cut",
-        "Stake",
-        "Long"
+        "Dream Friend"
       ],
       "progression": true
     },
@@ -1012,21 +938,7 @@
       "name": "The Three Mage-Sisters",
       "category": [
         "Ally",
-        "Dream Friend",
-        "Cut",
-        "Elemental Cut",
-        "Long",
-        "Sizzle",
-        "Star Sizzle",
-        "Blizzard",
-        "Star Cold",
-        "Zap",
-        "Star Zap",
-        "Cold",
-        "Splash",
-        "Friend Throw",
-        "Teleport",
-        "Screen Clear"
+        "Dream Friend"
       ],
       "progression": true
     },
@@ -1107,6 +1019,32 @@
       "name": "Extraordinary Component - D-Pad",
       "category": [
         "Extraordinary Device"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Flying",
+      "category": [
+        "Shuffled Skills"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Swallowing",
+      "category": [
+        "Shuffled Skills",
+        "Copy Power"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Befriending",
+      "category": [
+        "Shuffled Skills",
+        "Copy Power"
       ],
       "progression": true
     },

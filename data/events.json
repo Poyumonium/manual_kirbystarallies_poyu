@@ -20,6 +20,496 @@
       "name": "Fourth Heart Spear",
       "copy_location": "Fourth Heart Spear Complete",
       "visible": true
+    },
+    {
+      "name": "Beam Get",
+      "category": [
+        "Ability Get",
+        "Ally Get",
+        "Zap",
+        "Star Zap"
+      ],
+      "requires": "|Beam| AND (|Ability Planet| OR ({OptOne(|@Copy Power:1|)} AND ((|Green Gardens| AND |@Ally|) OR (|Fruity Forest| AND |Trip Ticket No. 86|) OR |Clash at Castle Dedede| OR |Echo's Edge| OR |Duplex Dream| OR (|Sacred Square| AND |Friend Star| AND |@Ally|) OR |Gatehouse Road| OR |Eastern Wall| OR |Sector C| OR |Heavenly Hall| OR |Falluna Moon| OR |Planet Misteen| OR |Mareen Moon| OR |Gabbel Moon| OR |Extra Planet Alpha| OR (|Jambandra Base| AND |Friend Circle| AND |@Ally|) OR |The Divine Terminus|)))",
+      "visible": false
+    },
+    {
+      "name": "Beetle Get",
+      "category": [
+        "Ability Get",
+        "Ally Get",
+        "Cut",
+        "Stake",
+        "Friend Throw"
+      ],
+      "requires": "|Beetle| AND (|Ability Planet| OR ({OptOne(|@Copy Power:1|)} AND (|Sacred Square| OR |Eastern Wall| OR |Heavenly Hall| OR |Planet Earthfall| OR |Falluna Moon| OR |The Divine Terminus|)))",
+      "visible": false
+    },
+    {
+      "name": "Bomb Get",
+      "category": [
+        "Ability Get",
+        "Ally Get"
+      ],
+      "requires": "|Bomb| AND (|Ability Planet| OR ({OptOne(|@Copy Power:1|)} AND ((|Green Gardens| AND |@Ally|) OR |Donut Dome| OR |Fruity Forest| OR |Friendly Field| OR |Inside Islands| OR |Sacred Square| OR |Inner Sanctum| OR |Heavenly Hall| OR |Planet Earthfall| OR |Blizzno Moon| OR |Star Lavadom| OR (|Extra Planet Delta| AND |@Ally| AND |Friend Star|) OR |Jambandra Base| OR |The Divine Terminus|)))",
+      "visible": false
+    },
+    {
+      "name": "Cleaning Get",
+      "category": [
+        "Ability Get",
+        "Ally Get",
+        "Splash",
+        "Bluster",
+        "Cold",
+        "Friend Throw",
+        "Star Cold"
+      ],
+      "requires": "|Cleaning| AND (|Ability Planet| OR ({OptOne(|@Copy Power:1|)} AND ((|Fruity Forest| AND |Trip Ticket No. 86|) OR |Friendly Field| OR |Echo's Edge| OR |Nature's Navel| OR |Duplex Dream| OR |Sector B| OR |Planet Earthfall| OR |Star Lavadom| OR |Extra Planet Alpha| OR |Extra Planet Beta| OR |Extra Planet Delta| OR (|Jambandra Base| AND |Friend Circle| AND |@Ally|) OR |The Divine Terminus|)))",
+      "visible": false
+    },
+    {
+      "name": "Cook Get",
+      "category": [
+        "Ability Get",
+        "Ally Get",
+        "Cut",
+        "Friend Throw",
+        "Screen Clear"
+      ],
+      "requires": "|Cook| AND (|Ability Planet| OR (((|Reef Resort| AND |@Ally|) OR |Duplex Dream| OR (|Sector B| AND |Friend Train| AND |@Ally|) OR (|Extra Planet Delta| AND |@Ally|) OR |Planet Caverna| OR |Star Lavadom| OR |Extra Planet Alpha|)))",
+      "visible": false
+    },
+    {
+      "name": "Crash Get",
+      "category": [
+        "Ability Get",
+        "Screen Clear"
+      ],
+      "requires": "|Crash| AND (|Ability Planet| OR ({OptOne(|@Copy Power:1|)} AND (|Inside Islands| OR |Western Outer Wall| OR |Falluna Moon| OR (|Planet Caverna| AND |Caverna Back Road Pass|) OR |Extra Planet Alpha| OR (|Extra Planet Delta| AND |@Ally|) OR |Jambandra Base|)))",
+      "visible": false
+    },
+    {
+      "name": "Cutter Get",
+      "category": [
+        "Ability Get",
+        "Ally Get",
+        "Cut",
+        "Elemental Cut",
+        "Star Cut"
+      ],
+      "requires": "|Cutter| AND (|Ability Planet| OR ({OptOne(|@Copy Power:1|)} AND (|Green Gardens| OR |Donut Dome| OR |Clash at Castle Dedede| OR |Friendly Field| OR |Echo's Edge| OR |Nature's Navel| OR (|Sacred Square| AND |Friend Star| AND |@Ally|) OR (|Sector B| AND |Friend Train| AND |@Ally| AND ({sectorBRangers()})) OR |Planet Caverna| OR |Grott Moon| OR |Planet Frostak| OR |Planet Towara| OR |Sizzlai Moon| OR (|Jambandra Base| AND |Friend Circle| AND |@Ally|) OR |The Divine Terminus|)))",
+      "visible": false
+    },
+    {
+      "name": "ESP Get",
+      "category": [
+        "Ability Get",
+        "Ally Get",
+        "Zap",
+        "Star Zap"
+      ],
+      "requires": "|ESP| AND (|Ability Planet| OR ({OptOne(|@Copy Power:1|)} AND (|Gatehouse Road| OR |Longview Corridor| OR |Sector C| OR |Planet Misteen| OR |Blizzno Moon| OR |Sizzlai Moon| OR (|Extra Planet Beta| AND (|@Side Stake| OR ({geoCurling()}))) OR |Extra Planet Gamma| OR |Jambandra Base| OR |The Divine Terminus|)))",
+      "visible": false
+    },
+    {
+      "name": "Fighter Get",
+      "category": [
+        "Ability Get",
+        "Ally Get",
+        "Sizzle",
+        "Friend Throw"
+      ],
+      "requires": "|Fighter| AND (|Ability Planet| OR ({OptOne(|@Copy Power:1|)} AND (|Clash at Castle Dedede| OR |Nature's Navel| OR (|Eastern Wall| AND |Friend Bridge| AND |@Ally|) OR (|Sector B| AND |Friend Train| AND |@Ally|) OR |Planet Earthfall| OR |Planet Caverna| OR |Planet Frostak| OR |Sizzlai Moon| OR (|Jambandra Base| AND |Friend Circle| AND |@Ally|) OR |The Divine Terminus|)))",
+      "visible": false
+    },
+    {
+      "name": "Fire Get",
+      "category": [
+        "Ability Get",
+        "Ally Get",
+        "Sizzle",
+        "Star Sizzle"
+      ],
+      "requires": "|Fire| AND (|Ability Planet| OR ({OptOne(|@Copy Power:1|)} AND ((|Green Gardens| AND |@Ally|) OR |Honey Hill| OR |Fruity Forest| OR (|Clash at Castle Dedede| AND |@Ally|) OR |Extra Eclair| OR |Reef Resort| OR |Echo's Edge| OR |Duplex Dream| OR (|Sacred Square| AND |Friend Star| AND |@Ally|) OR |Sector A| OR |Longview Corridor| OR |Heavenly Hall| OR |Falluna Moon| OR |Grott Moon| OR |Planet Frostak| OR |Planet Towara| OR (|Extra Planet Delta| AND |@Ally|) OR (|Jambandra Base| AND |Friend Circle| AND |@Ally|) OR |The Divine Terminus|)))",
+      "visible": false
+    },
+    {
+      "name": "Hammer Get",
+      "category": [
+        "Ability Get",
+        "Ally Get",
+        "Stake",
+        "Side Stake"
+      ],
+      "requires": "|Hammer| AND (|Ability Planet| OR ((|Extra Eclair| OR |Echo's Edge| OR (|Extra Planet Delta| AND |@Ally| AND |Friend Star|) OR (|Clash at Castle Dedede| AND |@Ally|) OR |Planet Misteen| OR |Planet Caverna| OR |Extra Planet Beta|)))",
+      "visible": false
+    },
+    {
+      "name": "Ice Get",
+      "category": [
+        "Ability Get",
+        "Ally Get",
+        "Cold",
+        "Blizzard",
+        "Star Cold"
+      ],
+      "requires": "|Ice| AND (|Ability Planet| OR ({OptOne(|@Copy Power:1|)} AND ((|Green Gardens| AND |@Ally|) OR |Donut Dome| OR |Fruity Forest| OR (|Echo's Edge| AND |Friend Bridge| AND |@Ally|) OR |Nature's Navel| OR (|Sacred Square| AND |Friend Star| AND |@Ally|) OR |Gatehouse Road| OR |Sector A| OR |Inner Sanctum| OR (|Heavenly Hall| AND |Friend Circle| AND |@Ally|) OR |Falluna Moon| OR (|Grott Moon| AND |Friend Star| AND |@Star Cut| AND |@Star Sizzle|) OR |Planet Frostak| OR |Blizzno Moon| OR |Planet Towara| OR |Gabbel Moon| OR |Extra Planet Gamma| OR (|Extra Planet Delta| AND |@Ally| AND |Friend Star|) OR (|Jambandra Base| AND |Friend Circle| AND (|@Elemental Cut| AND |@Sizzle|)) OR |The Divine Terminus|)))",
+      "visible": false
+    },
+    {
+      "name": "Mike Get",
+      "category": [
+        "Ability Get",
+        "Screen Clear"
+      ],
+      "requires": "|Mike| AND (|Ability Planet| OR ({OptOne(|@Copy Power:1|)} AND ((|Echo's Edge| AND (|@Sizzle| OR |@Screen Clear|)) OR |Gatehouse Road| OR (|Heavenly Hall| AND |Friend Circle| AND |@Ally|) OR |Gabbel Moon| OR |Extra Planet Alpha| OR (|Jambandra Base| AND |Friend Circle| AND (|@Elemental Cut| AND |@Sizzle|) AND (|@Side Stake| OR ({geoCurling()}))))))",
+      "visible": false
+    },
+    {
+      "name": "Ninja Get",
+      "category": [
+        "Ability Get",
+        "Ally Get",
+        "Cut",
+        "Elemental Cut",
+        "Star Cut"
+      ],
+      "requires": "|Ninja| AND (|Ability Planet| OR ({OptOne(|@Copy Power:1|)} AND (|Extra Eclair| OR |Nature's Navel| OR |Duplex Dream| OR |Heavenly Hall| OR |Planet Misteen| OR |Mareen Moon| OR (|Planet Caverna| AND |Caverna Back Road Pass|) OR (|Grott Moon| AND |Friend Star| AND |@Star Cut| AND |@Star Sizzle|) OR |Planet Frostak| OR |Extra Planet Alpha| OR |Extra Planet Gamma| OR |The Divine Terminus|)))",
+      "visible": false
+    },
+    {
+      "name": "Parasol Get",
+      "category": [
+        "Ability Get",
+        "Ally Get",
+        "Cold",
+        "Splash"
+      ],
+      "requires": "|Parasol| AND (|Ability Planet| OR ({OptOne(|@Copy Power:1|)} AND (|Fruity Forest| OR |Extra Eclair| OR |Reef Resort| OR (|Sector B| AND |Friend Train| AND |@Ally|) OR |Planet Earthfall| OR |Mareen Moon| OR |Planet Frostak| OR |Blizzno Moon| OR |Planet Towara| OR |Gabbel Moon| OR |Star Lavadom| OR |Extra Planet Beta| OR (|Jambandra Base| AND |Friend Circle| AND |@Ally|) OR |The Divine Terminus|)))",
+      "visible": false
+    },
+    {
+      "name": "Plasma Get",
+      "category": [
+        "Ability Get",
+        "Ally Get",
+        "Zap",
+        "Star Zap"
+      ],
+      "requires": "|Plasma| AND (|Ability Planet| OR ({OptOne(|@Copy Power:1|)} AND (|Clash at Castle Dedede| OR (|Reef Resort| AND |@Ally|) OR |Inside Islands| OR (|Sacred Square| AND |Friend Star| AND |@Star Cold| AND |@Star Cut|) OR |Eastern Wall| OR |Longview Corridor| OR (|Sector B| AND |Friend Train| AND |@Ally|) OR |Inner Sanctum| OR |Sector C| OR (|Heavenly Hall| AND |Friend Circle| AND |@Ally|) OR |Planet Misteen| OR |Planet Caverna| OR (|Extra Planet Delta| AND |@Ally|) OR |The Divine Terminus|)))",
+      "visible": false
+    },
+    {
+      "name": "Stone Get",
+      "category": [
+        "Ability Get",
+        "Ally Get",
+        "Geo",
+        "Stake"
+      ],
+      "requires": "|Stone| AND (|Ability Planet| OR ({OptOne(|@Copy Power:1|)} AND (|Donut Dome| OR |Nature's Navel| OR |Sacred Square| OR |Longview Corridor| OR (|Sector B| AND |Friend Train| AND |@Ally|) OR |Sector C| OR |Falluna Moon| OR |Star Lavadom| OR (|Extra Planet Delta| AND |@Ally| AND |Friend Star|) OR (|Jambandra Base| AND |Friend Circle| AND |@Ally|) OR |The Divine Terminus|)))",
+      "visible": false
+    },
+    {
+      "name": "Suplex Get",
+      "category": [
+        "Ability Get",
+        "Ally Get",
+        "Cut",
+        "Friend Throw"
+      ],
+      "requires": "|Suplex| AND (|Ability Planet| OR ((|Clash at Castle Dedede| OR |Inside Islands| OR |Eastern Wall| OR (|Extra Planet Delta| AND |@Ally| AND |Friend Star|) OR |Planet Earthfall| OR |Planet Caverna| OR |Extra Planet Gamma|))}",
+      "visible": false
+    },
+    {
+      "name": "Sword Get",
+      "category": [
+        "Ability Get",
+        "Ally Get",
+        "Cut",
+        "Elemental Cut",
+        "Star Cut"
+      ],
+      "requires": "|Sword| AND (|Ability Planet| OR ({OptOne(|@Copy Power:1|)} AND (|Green Gardens| OR |Donut Dome| OR |Fruity Forest| OR |Extra Eclair| OR |Friendly Field| OR |Reef Resort| OR (|Echo's Edge| AND |Friend Bridge| AND |@Ally|) OR (|Sector B| AND |Friend Train| AND |@Ally| AND ({sectorBRangers()})) OR |Inner Sanctum| OR (|Heavenly Hall| AND |Friend Circle| AND |@Ally|) OR |Falluna Moon| OR |Planet Misteen| OR |Mareen Moon| OR |Grott Moon| OR |Planet Frostak| OR |Extra Planet Alpha| OR |Extra Planet Gamma| OR |Jambandra Base| OR |The Divine Terminus|)))",
+      "visible": false
+    },
+    {
+      "name": "Water Get",
+      "category": [
+        "Ability Get",
+        "Ally Get",
+        "Cold",
+        "Splash",
+        "Star Cold"
+      ],
+      "requires": "|Water| AND (|Ability Planet| OR ({OptOne(|@Copy Power:1|)} AND (|Donut Dome| OR (|Clash at Castle Dedede| AND |@Ally|) OR |Extra Eclair| OR |Reef Resort| OR |Inside Islands| OR |Nature's Navel| OR (|Sacred Square| AND |Friend Star| AND |@Star Cold| AND |@Star Cut|) OR |Sector A| OR |Sector C| OR |Heavenly Hall| OR |Falluna Moon| OR |Mareen Moon| OR |Star Lavadom| OR |Extra Planet Gamma| OR (|Extra Planet Delta| AND |@Ally|) OR |The Divine Terminus|)))",
+      "visible": false
+    },
+    {
+      "name": "Whip Get",
+      "category": [
+        "Ability Get",
+        "Ally Get",
+        "Long"
+      ],
+      "requires": "|Whip| AND (|Ability Planet| OR ({OptOne(|@Copy Power:1|)} AND ((|Honey Hill| AND |@Ally|) OR |Fruity Forest| OR |Inside Islands| OR |Duplex Dream| OR |Sacred Square| OR |Gatehouse Road| OR |Eastern Wall| OR |Western Outer Wall| OR |Planet Earthfall| OR |Gabbel Moon| OR (|Extra Planet Delta| AND |@Ally|) OR |Jambandra Base| OR |The Divine Terminus|)))",
+      "visible": false
+    },
+    {
+      "name": "Wing Get",
+      "category": [
+        "Ability Get",
+        "Ally Get",
+        "Cut",
+        "Cold",
+        "Bluster",
+        "Star Cold"
+      ],
+      "requires": "|Wing| AND (|Ability Planet| OR ({OptOne(|@Copy Power:1|)} AND (|Nature's Navel| OR (|Sacred Square| AND |Friend Star| AND |@Star Cold| AND |@Star Cut|) OR |Sector A| OR |Western Outer Wall| OR (|Planet Earthfall| AND ({throwBlockCommon()})) OR |Planet Frostak| OR |Gabbel Moon| OR |Sizzlai Moon| OR |Extra Planet Alpha| OR |Extra Planet Gamma| OR (|Jambandra Base| AND |Friend Circle| AND |@Ally|) OR |The Divine Terminus|)))",
+      "visible": false
+    },
+    {
+      "name": "Yo-Yo Get",
+      "category": [
+        "Ability Get",
+        "Ally Get",
+        "Long"
+      ],
+      "requires": "|Yo-Yo| AND (|Ability Planet| OR ({OptOne(|@Copy Power:1|)} AND (|Honey Hill| OR |Fruity Forest| OR |Echo's Edge| OR |Gatehouse Road| OR |Eastern Wall| OR |Sector C| OR |Falluna Moon| OR |Planet Misteen| OR (|Planet Caverna| AND |Caverna Back Road Pass|) OR |Planet Towara| OR |Extra Planet Beta| OR |Extra Planet Gamma| OR |Extra Planet Delta| OR (|Jambandra Base| AND |Friend Circle| AND |@Ally|) OR |The Divine Terminus|)))",
+      "visible": false
+    },
+    {
+      "name": "Artist Get",
+      "category": [
+        "Ability Get",
+        "Ally Get",
+        "Paint",
+        "Stake",
+        "Screen Clear"
+      ],
+      "requires": "|Artist| AND (|Ability Planet| OR ((|Extra Eclair| OR |Duplex Dream| OR |Western Outer Wall| OR |Sector C| OR (|Extra Planet Delta| AND |@Ally| AND |Friend Star|) OR |Planet Earthfall| OR |Planet Caverna| OR |Extra Planet Gamma|)))",
+      "visible": false
+    },
+    {
+      "name": "Festival Get",
+      "category": [
+        "Ability Get",
+        "Screen Clear"
+      ],
+      "requires": "|Festival| AND (|Ability Planet| OR ({OptOne(|@Copy Power:1|)} AND (|Donut Dome| OR (|Clash at Castle Dedede| AND |@Ally|) OR (|Duplex Dream| AND (|@Sizzle| OR |Cook|)) OR (|Planet Caverna| AND |Caverna Back Road Pass|) OR |Planet Frostak| OR |Extra Planet Gamma| OR (|Extra Planet Delta| AND |@Ally| AND |Friend Star|) OR (|Jambandra Base| AND |Friend Circle| AND |@Ally| AND |Trip Ticket No. 86|))))",
+      "visible": false
+    },
+    {
+      "name": "Spider Get",
+      "category": [
+        "Ability Get",
+        "Ally Get"
+      ],
+      "requires": "|Spider| AND (|Ability Planet| OR ({OptOne(|@Copy Power:1|)} AND (|Inside Islands| OR (|Echo's Edge| AND |Friend Bridge| AND |@Ally|) OR |Gatehouse Road| OR |Inner Sanctum| OR (|Heavenly Hall| AND |Friend Circle| AND |@Ally|) OR |Falluna Moon| OR (|Planet Caverna| AND |Caverna Back Road Pass|) OR |Planet Frostak| OR |Gabbel Moon| OR |Star Lavadom| OR |Extra Planet Beta| OR |Extra Planet Gamma| OR (|Extra Planet Delta| AND |@Ally| AND |Friend Star|))))",
+      "visible": false
+    },
+    {
+      "name": "Staff Get",
+      "category": [
+        "Ability Get",
+        "Ally Get",
+        "Long"
+      ],
+      "requires": "|Staff| AND (|Ability Planet| OR ({OptOne(|@Copy Power:1|)} AND (|Eastern Wall| OR |Sector A| OR |Longview Corridor| OR |Western Outer Wall| OR |Sector B| OR |Sector C| OR |Heavenly Hall| OR |Planet Earthfall| OR |Falluna Moon| OR |Mareen Moon| OR (|Planet Caverna| AND |Caverna Back Road Pass|) OR |Planet Towara| OR |Star Lavadom| OR |Extra Planet Gamma| OR (|Extra Planet Delta| AND |@Ally|) OR |Jambandra Base| OR |The Divine Terminus|)))",
+      "visible": false
+    },
+    {
+      "name": "Friendship Access",
+      "category": [
+        "Ability Get"
+      ],
+      "requires": "{OptOne(|Befriending|)} AND |@Ally Get|",
+      "visible": false
+    },
+    {
+      "name": "Bandana Waddle Dee Get",
+      "category": [
+        "Ability Get",
+        "Ally Get",
+        "Cut",
+        "Elemental Cut",
+        "Star Cut",
+        "Long"
+      ],
+      "requires": "|Bandana Waddle Dee| AND (|Dream Palace| AND {OptOne(|Befriending|)})",
+      "visible": false
+    },
+    {
+      "name": "King Dedede Get",
+      "category": [
+        "Ability Get",
+        "Ally Get",
+        "Stake",
+        "Side Stake"
+      ],
+      "requires": "|King Dedede| AND ((|Dream Palace| OR |Clash at Castle Dedede|) AND {OptOne(|Befriending|)})",
+      "visible": false
+    },
+    {
+      "name": "Meta Knight Get",
+      "category": [
+        "Ability Get",
+        "Ally Get",
+        "Cut",
+        "Elemental Cut",
+        "Star Cut"
+      ],
+      "requires": "|Meta Knight| AND (|Dream Palace| AND {OptOne(|Befriending|)})",
+      "visible": false
+    },
+    {
+      "name": "Rick & Kine & Coo Get",
+      "category": [
+        "Ability Get",
+        "Ally Get",
+        "Cut",
+        "Sizzle",
+        "Star Sizzle",
+        "Splash",
+        "Bluster",
+        "Geo",
+        "Stake"
+      ],
+      "requires": "|Rick & Kine & Coo| AND (|Dream Palace| AND {OptOne(|Befriending|)})",
+      "visible": false
+    },
+    {
+      "name": "Marx Get",
+      "category": [
+        "Ability Get",
+        "Ally Get",
+        "Teleport"
+      ],
+      "requires": "|Marx| AND (|Dream Palace| AND {OptOne(|Befriending|)})",
+      "visible": false
+    },
+    {
+      "name": "Gooey Get",
+      "category": [
+        "Ability Get",
+        "Ally Get",
+        "Stake",
+        "Splash",
+        "Sizzle",
+        "Cold",
+        "Star Cold",
+        "Geo",
+        "Friend Throw"
+      ],
+      "requires": "|Gooey| AND (|Dream Palace| AND {OptOne(|Befriending|)})",
+      "visible": false
+    },
+    {
+      "name": "Adeleine & Ribbon Get",
+      "category": [
+        "Ability Get",
+        "Ally Get",
+        "Zap",
+        "Blizzard",
+        "Cut",
+        "Cold",
+        "Paint",
+        "Stake"
+      ],
+      "requires": "|Adeleine & Ribbon| AND (|Dream Palace| AND {OptOne(|Befriending|)})",
+      "visible": false
+    },
+    {
+      "name": "Dark Meta Knight Get",
+      "category": [
+        "Ability Get",
+        "Ally Get",
+        "Cut",
+        "Elemental Cut",
+        "Star Cut",
+        "Long"
+      ],
+      "requires": "|Dark Meta Knight| AND (|Dream Palace| AND {OptOne(|Befriending|)})",
+      "visible": false
+    },
+    {
+      "name": "Daroach Get",
+      "category": [
+        "Ability Get",
+        "Ally Get",
+        "Stake",
+        "Zap",
+        "Blizzard",
+        "Cut",
+        "Cold",
+        "Star Cold",
+        "Sizzle"
+      ],
+      "requires": "|Daroach| AND (|Dream Palace| AND {OptOne(|Befriending|)})",
+      "visible": false
+    },
+    {
+      "name": "Magolor Get",
+      "category": [
+        "Ability Get",
+        "Ally Get",
+        "Bluster",
+        "Sizzle",
+        "Zap",
+        "Star Zap",
+        "Cut",
+        "Cold",
+        "Friend Throw",
+        "Teleport"
+      ],
+      "requires": "|Magolor| AND (|Dream Palace| AND {OptOne(|Befriending|)})",
+      "visible": false
+    },
+    {
+      "name": "Taranza Get",
+      "category": [
+        "Ability Get",
+        "Ally Get",
+        "Zap"
+      ],
+      "requires": "|Taranza| AND (|Dream Palace| AND {OptOne(|Befriending|)})",
+      "visible": false
+    },
+    {
+      "name": "Susie Get",
+      "category": [
+        "Ability Get",
+        "Ally Get",
+        "Cut",
+        "Elemental Cut",
+        "Stake",
+        "Long"
+      ],
+      "requires": "|Susie| AND (|Dream Palace| AND {OptOne(|Befriending|)})",
+      "visible": false
+    },
+    {
+      "name": "The Three Mage-Sisters Get",
+      "category": [
+        "Ability Get",
+        "Ally Get",
+        "Cut",
+        "Elemental Cut",
+        "Long",
+        "Sizzle",
+        "Star Sizzle",
+        "Blizzard",
+        "Star Cold",
+        "Zap",
+        "Star Zap",
+        "Cold",
+        "Splash",
+        "Friend Throw",
+        "Teleport",
+        "Screen Clear"
+      ],
+      "requires": "|The Three Mage-Sisters| AND (|Dream Palace| AND {OptOne(|Befriending|)})",
+      "visible": false
     }
   ]
 }
