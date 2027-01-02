@@ -9152,7 +9152,7 @@
     },
     {
       "name": "Punished Void Soul (First Movement)",
-      "region": "Story Mode",
+      "region": "Soul Melter",
       "category": [
         "Enemy Sanity",
         "Blocked Soul Melter"
@@ -9161,7 +9161,7 @@
     },
     {
       "name": "Punished Void Soul (Second Movement)",
-      "region": "Story Mode",
+      "region": "Soul Melter",
       "category": [
         "Enemy Sanity",
         "Blocked Soul Melter"
@@ -9170,7 +9170,7 @@
     },
     {
       "name": "Punished Void Soul (Third Movement)",
-      "region": "Story Mode",
+      "region": "Soul Melter",
       "category": [
         "Enemy Sanity",
         "Blocked Soul Melter"
@@ -9179,7 +9179,7 @@
     },
     {
       "name": "Punished Void Soul (Fourth Movement)",
-      "region": "Story Mode",
+      "region": "Soul Melter",
       "category": [
         "Enemy Sanity",
         "Blocked Soul Melter"
@@ -9240,11 +9240,11 @@
       "category": [
         "Enemy Sanity"
       ],
-      "requires": "(({allSpearsAssembled()}) AND ({OptionCount(Friend Heart, friend_heart_amount)}) AND ({heartPiercer()})) OR (|Ultimate Spice Level UP:9| AND ({completeExDevice()}))"
+      "requires": "(({allSpearsAssembled()}) AND ({OptionCount(Friend Heart, friend_heart_amount)}) AND ({heartPiercer()})) OR (|Ultimate Spice Level UP:9| AND ({hasMain()}) AND ({completeExDevice()}))"
     },
     {
       "name": "Punished Francisca (Ultimate)",
-      "region": "Story Mode",
+      "region": "Soul Melter EX",
       "category": [
         "Enemy Sanity",
         "Blocked Soul Melter EX"
@@ -9253,7 +9253,7 @@
     },
     {
       "name": "Punished Flamberge (Ultimate)",
-      "region": "Story Mode",
+      "region": "Soul Melter EX",
       "category": [
         "Enemy Sanity",
         "Blocked Soul Melter EX"
@@ -9262,7 +9262,7 @@
     },
     {
       "name": "Punished Zan Partizanne (Ultimate)",
-      "region": "Story Mode",
+      "region": "Soul Melter EX",
       "category": [
         "Enemy Sanity",
         "Blocked Soul Melter EX"
@@ -9271,7 +9271,7 @@
     },
     {
       "name": "Punished Morpho Knight EX",
-      "region": "Story Mode",
+      "region": "Soul Melter EX",
       "category": [
         "Enemy Sanity",
         "Blocked Soul Melter EX"
@@ -9280,7 +9280,7 @@
     },
     {
       "name": "Punished The True Destroyer of Worlds (First Movement)",
-      "region": "Story Mode",
+      "region": "Soul Melter EX",
       "category": [
         "Enemy Sanity",
         "Blocked Soul Melter EX"
@@ -9289,7 +9289,7 @@
     },
     {
       "name": "Punished The True Destroyer of Worlds (Second Movement)",
-      "region": "Story Mode",
+      "region": "Soul Melter EX",
       "category": [
         "Enemy Sanity",
         "Blocked Soul Melter EX"
@@ -9298,7 +9298,7 @@
     },
     {
       "name": "Punished The True Destroyer of Worlds (Third Movement)",
-      "region": "Story Mode",
+      "region": "Soul Melter EX",
       "category": [
         "Enemy Sanity",
         "Blocked Soul Melter EX"
@@ -9307,7 +9307,7 @@
     },
     {
       "name": "Punished Void (Final Movement)",
-      "region": "Story Mode",
+      "region": "Soul Melter EX",
       "category": [
         "Enemy Sanity",
         "Blocked Soul Melter EX"
