@@ -358,11 +358,11 @@
             "default": 1,
             "group": "The Ultimate Choice" 
         },
-        "logic_difficulty":{
+        "enable_wild_logic":{
             "description": [
                 "How difficult should the manual be?",
-                "Breezy Logic: All locations are reachable with intended or easily deducable solutions.",
-                "Wild Logic: Locations may require intimate game knowledge or complex strategies to reach, including exceptionally difficult ones."
+                "False: Breezy Logic -  All locations are reachable with intended or easily deducable solutions.",
+                "True: Wild Logic - Locations may require intimate game knowledge or complex strategies to reach, including exceptionally difficult ones."
             ],
             "type": "Toggle",
             "values": {

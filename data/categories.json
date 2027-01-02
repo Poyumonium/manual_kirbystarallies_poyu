@@ -183,6 +183,10 @@
     "Ally Get": {
         "hidden": true
     },
+    "Shuffled Skills": {
+        "yaml_option": ["shuffle_key_actions"],
+        "hidden": false
+    },
     "Copy Power": {
         "hidden": true
     },
